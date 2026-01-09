@@ -1,0 +1,4502 @@
+[
+  {
+    "qid": "q1",
+    "doc_id": "doc_09319.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q1",
+    "doc_id": "doc_04201.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q1",
+    "doc_id": "doc_04187.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q1",
+    "doc_id": "doc_01592.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q1",
+    "doc_id": "doc_09502.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q1",
+    "doc_id": "doc_09475.txt",
+    "relevance": 0
+  },
+  {
+    "qid": "q1",
+    "doc_id": "doc_03185.txt",
+    "relevance": 0
+  },
+  {
+    "qid": "q1",
+    "doc_id": "doc_00094.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q1",
+    "doc_id": "doc_00606.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q1",
+    "doc_id": "doc_01325.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q1",
+    "doc_id": "doc_09495.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q1",
+    "doc_id": "doc_09372.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q1",
+    "doc_id": "doc_00292.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q1",
+    "doc_id": "doc_06517.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q1",
+    "doc_id": "doc_09615.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q1",
+    "doc_id": "doc_09651.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q1",
+    "doc_id": "doc_09689.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q1",
+    "doc_id": "doc_09851.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q1",
+    "doc_id": "doc_09299.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q1",
+    "doc_id": "doc_09731.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q1",
+    "doc_id": "doc_09768.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q1",
+    "doc_id": "doc_09892.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q1",
+    "doc_id": "doc_06715.txt",
+    "relevance": 0
+  },
+  {
+    "qid": "q1",
+    "doc_id": "doc_04615.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q1",
+    "doc_id": "doc_01326.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q1",
+    "doc_id": "doc_09423.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q1",
+    "doc_id": "doc_06695.txt",
+    "relevance": 0
+  },
+  {
+    "qid": "q1",
+    "doc_id": "doc_06768.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q1",
+    "doc_id": "doc_09357.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q1",
+    "doc_id": "doc_09510.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q1",
+    "doc_id": "doc_03199.txt",
+    "relevance": 0
+  },
+  {
+    "qid": "q1",
+    "doc_id": "doc_00838.txt",
+    "relevance": 0
+  },
+  {
+    "qid": "q1",
+    "doc_id": "doc_01134.txt",
+    "relevance": 0
+  },
+  {
+    "qid": "q1",
+    "doc_id": "doc_03198.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q1",
+    "doc_id": "doc_09393.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q1",
+    "doc_id": "doc_03201.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q1",
+    "doc_id": "doc_09302.txt",
+    "relevance": 0
+  },
+  {
+    "qid": "q1",
+    "doc_id": "doc_03693.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q1",
+    "doc_id": "doc_04297.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q1",
+    "doc_id": "doc_09350.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q1",
+    "doc_id": "doc_00071.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q1",
+    "doc_id": "doc_04754.txt",
+    "relevance": 0
+  },
+  {
+    "qid": "q1",
+    "doc_id": "doc_03031.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q1",
+    "doc_id": "doc_02955.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q1",
+    "doc_id": "doc_01372.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q1",
+    "doc_id": "doc_04502.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q1",
+    "doc_id": "doc_08015.txt",
+    "relevance": 0
+  },
+  {
+    "qid": "q1",
+    "doc_id": "doc_09275.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q1",
+    "doc_id": "doc_01394.txt",
+    "relevance": 0
+  },
+  {
+    "qid": "q1",
+    "doc_id": "doc_06339.txt",
+    "relevance": 0
+  },
+  {
+    "qid": "q1",
+    "doc_id": "doc_06818.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q1",
+    "doc_id": "doc_09240.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q1",
+    "doc_id": "doc_09274.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q1",
+    "doc_id": "doc_08627.txt",
+    "relevance": 0
+  },
+  {
+    "qid": "q1",
+    "doc_id": "doc_03664.txt",
+    "relevance": 0
+  },
+  {
+    "qid": "q1",
+    "doc_id": "doc_08617.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q1",
+    "doc_id": "doc_03923.txt",
+    "relevance": 0
+  },
+  {
+    "qid": "q1",
+    "doc_id": "doc_03200.txt",
+    "relevance": 0
+  },
+  {
+    "qid": "q1",
+    "doc_id": "doc_01464.txt",
+    "relevance": 0
+  },
+  {
+    "qid": "q1",
+    "doc_id": "doc_05706.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q1",
+    "doc_id": "doc_03479.txt",
+    "relevance": 0
+  },
+  {
+    "qid": "q1",
+    "doc_id": "doc_04256.txt",
+    "relevance": 0
+  },
+  {
+    "qid": "q1",
+    "doc_id": "doc_02420.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q1",
+    "doc_id": "doc_04767.txt",
+    "relevance": 0
+  },
+  {
+    "qid": "q1",
+    "doc_id": "doc_09250.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q1",
+    "doc_id": "doc_09245.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q1",
+    "doc_id": "doc_04564.txt",
+    "relevance": 0
+  },
+  {
+    "qid": "q1",
+    "doc_id": "doc_06739.txt",
+    "relevance": 0
+  },
+  {
+    "qid": "q1",
+    "doc_id": "doc_09503.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q1",
+    "doc_id": "doc_02364.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q1",
+    "doc_id": "doc_08632.txt",
+    "relevance": 0
+  },
+  {
+    "qid": "q1",
+    "doc_id": "doc_09260.txt",
+    "relevance": 0
+  },
+  {
+    "qid": "q1",
+    "doc_id": "doc_05763.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q1",
+    "doc_id": "doc_01320.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q1",
+    "doc_id": "doc_04956.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q1",
+    "doc_id": "doc_09256.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q1",
+    "doc_id": "doc_05452.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q1",
+    "doc_id": "doc_09507.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q1",
+    "doc_id": "doc_03325.txt",
+    "relevance": 0
+  },
+  {
+    "qid": "q1",
+    "doc_id": "doc_01143.txt",
+    "relevance": 0
+  },
+  {
+    "qid": "q1",
+    "doc_id": "doc_06834.txt",
+    "relevance": 0
+  },
+  {
+    "qid": "q1",
+    "doc_id": "doc_06535.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q1",
+    "doc_id": "doc_09318.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q1",
+    "doc_id": "doc_09033.txt",
+    "relevance": 0
+  },
+  {
+    "qid": "q1",
+    "doc_id": "doc_01328.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q1",
+    "doc_id": "doc_00032.txt",
+    "relevance": 0
+  },
+  {
+    "qid": "q1",
+    "doc_id": "doc_01364.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q1",
+    "doc_id": "doc_01305.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q1",
+    "doc_id": "doc_09262.txt",
+    "relevance": 0
+  },
+  {
+    "qid": "q1",
+    "doc_id": "doc_00889.txt",
+    "relevance": 0
+  },
+  {
+    "qid": "q1",
+    "doc_id": "doc_09837.txt",
+    "relevance": 0
+  },
+  {
+    "qid": "q1",
+    "doc_id": "doc_00888.txt",
+    "relevance": 0
+  },
+  {
+    "qid": "q1",
+    "doc_id": "doc_09298.txt",
+    "relevance": 0
+  },
+  {
+    "qid": "q1",
+    "doc_id": "doc_09718.txt",
+    "relevance": 0
+  },
+  {
+    "qid": "q1",
+    "doc_id": "doc_02416.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q1",
+    "doc_id": "doc_05895.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q1",
+    "doc_id": "doc_01977.txt",
+    "relevance": 0
+  },
+  {
+    "qid": "q1",
+    "doc_id": "doc_09754.txt",
+    "relevance": 0
+  },
+  {
+    "qid": "q1",
+    "doc_id": "doc_09281.txt",
+    "relevance": 0
+  },
+  {
+    "qid": "q1",
+    "doc_id": "doc_02736.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q2",
+    "doc_id": "doc_07291.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q2",
+    "doc_id": "doc_07855.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q2",
+    "doc_id": "doc_07859.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q2",
+    "doc_id": "doc_07861.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q2",
+    "doc_id": "doc_07290.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q2",
+    "doc_id": "doc_00002.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q2",
+    "doc_id": "doc_04306.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q2",
+    "doc_id": "doc_07856.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q2",
+    "doc_id": "doc_02627.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q2",
+    "doc_id": "doc_03343.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q2",
+    "doc_id": "doc_06854.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q2",
+    "doc_id": "doc_05655.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q2",
+    "doc_id": "doc_07858.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q2",
+    "doc_id": "doc_00301.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q2",
+    "doc_id": "doc_00657.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q2",
+    "doc_id": "doc_04701.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q2",
+    "doc_id": "doc_08281.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q2",
+    "doc_id": "doc_00245.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q2",
+    "doc_id": "doc_00680.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q2",
+    "doc_id": "doc_04724.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q2",
+    "doc_id": "doc_08310.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q2",
+    "doc_id": "doc_05657.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q2",
+    "doc_id": "doc_03921.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q2",
+    "doc_id": "doc_03603.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q2",
+    "doc_id": "doc_02924.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q2",
+    "doc_id": "doc_03049.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q2",
+    "doc_id": "doc_09793.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q2",
+    "doc_id": "doc_01307.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q2",
+    "doc_id": "doc_08591.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q2",
+    "doc_id": "doc_02946.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q2",
+    "doc_id": "doc_00659.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q2",
+    "doc_id": "doc_05640.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q2",
+    "doc_id": "doc_04859.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q2",
+    "doc_id": "doc_04866.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q2",
+    "doc_id": "doc_04703.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q2",
+    "doc_id": "doc_08283.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q2",
+    "doc_id": "doc_05680.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q2",
+    "doc_id": "doc_09842.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q2",
+    "doc_id": "doc_08879.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q2",
+    "doc_id": "doc_08620.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q2",
+    "doc_id": "doc_06065.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q2",
+    "doc_id": "doc_02128.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q2",
+    "doc_id": "doc_02878.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q2",
+    "doc_id": "doc_02458.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q2",
+    "doc_id": "doc_08959.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q2",
+    "doc_id": "doc_02927.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q2",
+    "doc_id": "doc_00650.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q2",
+    "doc_id": "doc_00640.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q2",
+    "doc_id": "doc_04266.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q2",
+    "doc_id": "doc_00644.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q2",
+    "doc_id": "doc_04033.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q2",
+    "doc_id": "doc_04694.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q2",
+    "doc_id": "doc_08274.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q2",
+    "doc_id": "doc_04684.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q2",
+    "doc_id": "doc_08264.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q2",
+    "doc_id": "doc_04688.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q2",
+    "doc_id": "doc_08268.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q2",
+    "doc_id": "doc_00664.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q2",
+    "doc_id": "doc_04708.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q2",
+    "doc_id": "doc_08288.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q2",
+    "doc_id": "doc_09795.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q2",
+    "doc_id": "doc_08594.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q2",
+    "doc_id": "doc_00678.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q2",
+    "doc_id": "doc_04722.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q2",
+    "doc_id": "doc_08302.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q2",
+    "doc_id": "doc_02640.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q2",
+    "doc_id": "doc_03718.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q2",
+    "doc_id": "doc_01135.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q2",
+    "doc_id": "doc_03600.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q2",
+    "doc_id": "doc_07860.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q2",
+    "doc_id": "doc_04208.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q2",
+    "doc_id": "doc_07862.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q2",
+    "doc_id": "doc_08881.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q2",
+    "doc_id": "doc_02917.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q2",
+    "doc_id": "doc_02910.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q2",
+    "doc_id": "doc_03719.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q2",
+    "doc_id": "doc_02931.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q2",
+    "doc_id": "doc_02682.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q2",
+    "doc_id": "doc_04402.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q2",
+    "doc_id": "doc_08301.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q2",
+    "doc_id": "doc_08273.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q2",
+    "doc_id": "doc_09786.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q2",
+    "doc_id": "doc_09777.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q2",
+    "doc_id": "doc_01630.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q2",
+    "doc_id": "doc_06844.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q2",
+    "doc_id": "doc_08584.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q2",
+    "doc_id": "doc_08573.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q2",
+    "doc_id": "doc_09799.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q2",
+    "doc_id": "doc_08579.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q2",
+    "doc_id": "doc_08599.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q2",
+    "doc_id": "doc_09813.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q2",
+    "doc_id": "doc_06241.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q2",
+    "doc_id": "doc_04401.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q2",
+    "doc_id": "doc_08613.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q2",
+    "doc_id": "doc_01309.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q2",
+    "doc_id": "doc_01400.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q2",
+    "doc_id": "doc_02872.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q2",
+    "doc_id": "doc_08872.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q2",
+    "doc_id": "doc_08861.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q2",
+    "doc_id": "doc_08867.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q3",
+    "doc_id": "doc_08024.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q3",
+    "doc_id": "doc_08371.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q3",
+    "doc_id": "doc_07070.txt",
+    "relevance": 0
+  },
+  {
+    "qid": "q3",
+    "doc_id": "doc_09535.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q3",
+    "doc_id": "doc_09532.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q3",
+    "doc_id": "doc_09523.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q3",
+    "doc_id": "doc_09513.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q3",
+    "doc_id": "doc_09525.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q3",
+    "doc_id": "doc_09530.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q3",
+    "doc_id": "doc_09539.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q3",
+    "doc_id": "doc_02518.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q3",
+    "doc_id": "doc_09531.txt",
+    "relevance": 0
+  },
+  {
+    "qid": "q3",
+    "doc_id": "doc_09540.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q3",
+    "doc_id": "doc_09537.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q3",
+    "doc_id": "doc_07086.txt",
+    "relevance": 0
+  },
+  {
+    "qid": "q3",
+    "doc_id": "doc_08372.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q3",
+    "doc_id": "doc_07991.txt",
+    "relevance": 0
+  },
+  {
+    "qid": "q3",
+    "doc_id": "doc_09515.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q3",
+    "doc_id": "doc_01114.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q3",
+    "doc_id": "doc_09526.txt",
+    "relevance": 0
+  },
+  {
+    "qid": "q3",
+    "doc_id": "doc_07084.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q3",
+    "doc_id": "doc_01012.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q3",
+    "doc_id": "doc_09520.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q3",
+    "doc_id": "doc_02077.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q3",
+    "doc_id": "doc_00843.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q3",
+    "doc_id": "doc_09533.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q3",
+    "doc_id": "doc_09536.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q3",
+    "doc_id": "doc_09519.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q3",
+    "doc_id": "doc_08320.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q3",
+    "doc_id": "doc_03979.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q3",
+    "doc_id": "doc_08046.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q3",
+    "doc_id": "doc_02080.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q3",
+    "doc_id": "doc_08026.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q3",
+    "doc_id": "doc_02095.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q3",
+    "doc_id": "doc_09542.txt",
+    "relevance": 0
+  },
+  {
+    "qid": "q3",
+    "doc_id": "doc_02104.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q3",
+    "doc_id": "doc_02086.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q3",
+    "doc_id": "doc_02072.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q3",
+    "doc_id": "doc_02111.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q3",
+    "doc_id": "doc_09517.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q3",
+    "doc_id": "doc_02176.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q3",
+    "doc_id": "doc_09524.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q3",
+    "doc_id": "doc_08022.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q3",
+    "doc_id": "doc_03171.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q3",
+    "doc_id": "doc_08333.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q3",
+    "doc_id": "doc_09538.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q3",
+    "doc_id": "doc_08111.txt",
+    "relevance": 0
+  },
+  {
+    "qid": "q3",
+    "doc_id": "doc_07075.txt",
+    "relevance": 0
+  },
+  {
+    "qid": "q3",
+    "doc_id": "doc_07990.txt",
+    "relevance": 0
+  },
+  {
+    "qid": "q3",
+    "doc_id": "doc_07076.txt",
+    "relevance": 0
+  },
+  {
+    "qid": "q3",
+    "doc_id": "doc_01466.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q3",
+    "doc_id": "doc_07056.txt",
+    "relevance": 0
+  },
+  {
+    "qid": "q3",
+    "doc_id": "doc_09518.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q3",
+    "doc_id": "doc_01606.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q3",
+    "doc_id": "doc_01602.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q3",
+    "doc_id": "doc_02307.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q3",
+    "doc_id": "doc_02781.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q3",
+    "doc_id": "doc_01445.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q3",
+    "doc_id": "doc_09511.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q3",
+    "doc_id": "doc_09534.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q3",
+    "doc_id": "doc_06860.txt",
+    "relevance": 0
+  },
+  {
+    "qid": "q3",
+    "doc_id": "doc_04731.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q3",
+    "doc_id": "doc_09512.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q3",
+    "doc_id": "doc_09529.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q3",
+    "doc_id": "doc_01581.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q3",
+    "doc_id": "doc_09521.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q3",
+    "doc_id": "doc_09522.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q3",
+    "doc_id": "doc_01703.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q3",
+    "doc_id": "doc_09514.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q3",
+    "doc_id": "doc_02346.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q3",
+    "doc_id": "doc_01583.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q3",
+    "doc_id": "doc_03533.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q3",
+    "doc_id": "doc_04038.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q3",
+    "doc_id": "doc_07288.txt",
+    "relevance": 0
+  },
+  {
+    "qid": "q3",
+    "doc_id": "doc_07234.txt",
+    "relevance": 0
+  },
+  {
+    "qid": "q3",
+    "doc_id": "doc_03832.txt",
+    "relevance": 0
+  },
+  {
+    "qid": "q3",
+    "doc_id": "doc_04112.txt",
+    "relevance": 0
+  },
+  {
+    "qid": "q3",
+    "doc_id": "doc_02292.txt",
+    "relevance": 0
+  },
+  {
+    "qid": "q3",
+    "doc_id": "doc_03835.txt",
+    "relevance": 0
+  },
+  {
+    "qid": "q3",
+    "doc_id": "doc_00945.txt",
+    "relevance": 0
+  },
+  {
+    "qid": "q3",
+    "doc_id": "doc_07036.txt",
+    "relevance": 0
+  },
+  {
+    "qid": "q3",
+    "doc_id": "doc_02665.txt",
+    "relevance": 0
+  },
+  {
+    "qid": "q3",
+    "doc_id": "doc_03836.txt",
+    "relevance": 0
+  },
+  {
+    "qid": "q3",
+    "doc_id": "doc_03444.txt",
+    "relevance": 0
+  },
+  {
+    "qid": "q3",
+    "doc_id": "doc_01924.txt",
+    "relevance": 0
+  },
+  {
+    "qid": "q3",
+    "doc_id": "doc_00440.txt",
+    "relevance": 0
+  },
+  {
+    "qid": "q3",
+    "doc_id": "doc_03209.txt",
+    "relevance": 0
+  },
+  {
+    "qid": "q3",
+    "doc_id": "doc_01539.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q3",
+    "doc_id": "doc_03235.txt",
+    "relevance": 0
+  },
+  {
+    "qid": "q3",
+    "doc_id": "doc_00301.txt",
+    "relevance": 0
+  },
+  {
+    "qid": "q3",
+    "doc_id": "doc_03216.txt",
+    "relevance": 0
+  },
+  {
+    "qid": "q3",
+    "doc_id": "doc_03806.txt",
+    "relevance": 0
+  },
+  {
+    "qid": "q3",
+    "doc_id": "doc_01864.txt",
+    "relevance": 0
+  },
+  {
+    "qid": "q3",
+    "doc_id": "doc_03232.txt",
+    "relevance": 0
+  },
+  {
+    "qid": "q3",
+    "doc_id": "doc_00138.txt",
+    "relevance": 0
+  },
+  {
+    "qid": "q3",
+    "doc_id": "doc_06378.txt",
+    "relevance": 0
+  },
+  {
+    "qid": "q3",
+    "doc_id": "doc_02244.txt",
+    "relevance": 0
+  },
+  {
+    "qid": "q3",
+    "doc_id": "doc_01258.txt",
+    "relevance": 0
+  },
+  {
+    "qid": "q3",
+    "doc_id": "doc_03700.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q3",
+    "doc_id": "doc_00355.txt",
+    "relevance": 0
+  },
+  {
+    "qid": "q4",
+    "doc_id": "doc_09319.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q4",
+    "doc_id": "doc_00606.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q4",
+    "doc_id": "doc_04187.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q4",
+    "doc_id": "doc_01592.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q4",
+    "doc_id": "doc_09502.txt",
+    "relevance": 0
+  },
+  {
+    "qid": "q4",
+    "doc_id": "doc_00094.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q4",
+    "doc_id": "doc_09495.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q4",
+    "doc_id": "doc_01325.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q4",
+    "doc_id": "doc_04615.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q4",
+    "doc_id": "doc_09372.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q4",
+    "doc_id": "doc_09615.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q4",
+    "doc_id": "doc_09651.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q4",
+    "doc_id": "doc_09689.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q4",
+    "doc_id": "doc_09892.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q4",
+    "doc_id": "doc_09851.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q4",
+    "doc_id": "doc_09731.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q4",
+    "doc_id": "doc_03664.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q4",
+    "doc_id": "doc_00032.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q4",
+    "doc_id": "doc_09768.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q4",
+    "doc_id": "doc_09357.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q4",
+    "doc_id": "doc_09423.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q4",
+    "doc_id": "doc_09299.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q4",
+    "doc_id": "doc_00888.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q4",
+    "doc_id": "doc_04297.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q4",
+    "doc_id": "doc_09510.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q4",
+    "doc_id": "doc_04754.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q4",
+    "doc_id": "doc_04502.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q4",
+    "doc_id": "doc_04211.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q4",
+    "doc_id": "doc_01326.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q4",
+    "doc_id": "doc_06695.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q4",
+    "doc_id": "doc_06697.txt",
+    "relevance": 0
+  },
+  {
+    "qid": "q4",
+    "doc_id": "doc_01196.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q4",
+    "doc_id": "doc_06724.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q4",
+    "doc_id": "doc_09275.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q4",
+    "doc_id": "doc_06099.txt",
+    "relevance": 0
+  },
+  {
+    "qid": "q4",
+    "doc_id": "doc_00838.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q4",
+    "doc_id": "doc_06535.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q4",
+    "doc_id": "doc_06517.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q4",
+    "doc_id": "doc_09503.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q4",
+    "doc_id": "doc_06505.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q4",
+    "doc_id": "doc_09507.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q4",
+    "doc_id": "doc_00071.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q4",
+    "doc_id": "doc_01364.txt",
+    "relevance": 0
+  },
+  {
+    "qid": "q4",
+    "doc_id": "doc_04208.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q4",
+    "doc_id": "doc_01328.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q4",
+    "doc_id": "doc_09544.txt",
+    "relevance": 0
+  },
+  {
+    "qid": "q4",
+    "doc_id": "doc_09322.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q4",
+    "doc_id": "doc_04956.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q4",
+    "doc_id": "doc_05763.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q4",
+    "doc_id": "doc_05452.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q4",
+    "doc_id": "doc_02416.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q4",
+    "doc_id": "doc_09262.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q4",
+    "doc_id": "doc_03031.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q4",
+    "doc_id": "doc_09955.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q4",
+    "doc_id": "doc_00887.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q4",
+    "doc_id": "doc_09837.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q4",
+    "doc_id": "doc_09718.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q4",
+    "doc_id": "doc_09754.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q4",
+    "doc_id": "doc_09318.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q4",
+    "doc_id": "doc_09879.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q4",
+    "doc_id": "doc_06766.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q4",
+    "doc_id": "doc_06539.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q4",
+    "doc_id": "doc_09618.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q4",
+    "doc_id": "doc_09654.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q4",
+    "doc_id": "doc_09692.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q4",
+    "doc_id": "doc_03667.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q4",
+    "doc_id": "doc_02149.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q4",
+    "doc_id": "doc_09895.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q4",
+    "doc_id": "doc_09854.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q4",
+    "doc_id": "doc_00845.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q4",
+    "doc_id": "doc_09734.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q4",
+    "doc_id": "doc_02812.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q4",
+    "doc_id": "doc_09771.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q4",
+    "doc_id": "doc_06768.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q4",
+    "doc_id": "doc_04194.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q4",
+    "doc_id": "doc_04209.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q4",
+    "doc_id": "doc_06812.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q4",
+    "doc_id": "doc_09617.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q4",
+    "doc_id": "doc_09653.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q4",
+    "doc_id": "doc_09691.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q4",
+    "doc_id": "doc_09894.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q4",
+    "doc_id": "doc_00292.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q4",
+    "doc_id": "doc_09853.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q4",
+    "doc_id": "doc_04834.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q4",
+    "doc_id": "doc_09733.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q4",
+    "doc_id": "doc_09770.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q4",
+    "doc_id": "doc_09426.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q4",
+    "doc_id": "doc_06765.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q4",
+    "doc_id": "doc_04201.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q4",
+    "doc_id": "doc_00438.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q4",
+    "doc_id": "doc_07018.txt",
+    "relevance": 0
+  },
+  {
+    "qid": "q4",
+    "doc_id": "doc_09333.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q4",
+    "doc_id": "doc_04049.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q4",
+    "doc_id": "doc_03850.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q4",
+    "doc_id": "doc_04435.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q4",
+    "doc_id": "doc_06781.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q4",
+    "doc_id": "doc_09371.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q4",
+    "doc_id": "doc_06818.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q4",
+    "doc_id": "doc_02617.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q4",
+    "doc_id": "doc_00861.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q5",
+    "doc_id": "doc_06257.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q5",
+    "doc_id": "doc_06142.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q5",
+    "doc_id": "doc_06258.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q5",
+    "doc_id": "doc_01135.txt",
+    "relevance": 0
+  },
+  {
+    "qid": "q5",
+    "doc_id": "doc_06140.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q5",
+    "doc_id": "doc_03938.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q5",
+    "doc_id": "doc_06260.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q5",
+    "doc_id": "doc_01143.txt",
+    "relevance": 0
+  },
+  {
+    "qid": "q5",
+    "doc_id": "doc_03747.txt",
+    "relevance": 0
+  },
+  {
+    "qid": "q5",
+    "doc_id": "doc_06259.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q5",
+    "doc_id": "doc_09365.txt",
+    "relevance": 0
+  },
+  {
+    "qid": "q5",
+    "doc_id": "doc_03936.txt",
+    "relevance": 0
+  },
+  {
+    "qid": "q5",
+    "doc_id": "doc_00349.txt",
+    "relevance": 0
+  },
+  {
+    "qid": "q5",
+    "doc_id": "doc_03719.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q5",
+    "doc_id": "doc_00765.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q5",
+    "doc_id": "doc_00002.txt",
+    "relevance": 0
+  },
+  {
+    "qid": "q5",
+    "doc_id": "doc_04112.txt",
+    "relevance": 0
+  },
+  {
+    "qid": "q5",
+    "doc_id": "doc_04017.txt",
+    "relevance": 0
+  },
+  {
+    "qid": "q5",
+    "doc_id": "doc_02156.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q5",
+    "doc_id": "doc_02640.txt",
+    "relevance": 0
+  },
+  {
+    "qid": "q5",
+    "doc_id": "doc_02994.txt",
+    "relevance": 0
+  },
+  {
+    "qid": "q5",
+    "doc_id": "doc_03049.txt",
+    "relevance": 0
+  },
+  {
+    "qid": "q5",
+    "doc_id": "doc_01134.txt",
+    "relevance": 0
+  },
+  {
+    "qid": "q5",
+    "doc_id": "doc_03935.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q5",
+    "doc_id": "doc_08556.txt",
+    "relevance": 0
+  },
+  {
+    "qid": "q5",
+    "doc_id": "doc_00227.txt",
+    "relevance": 0
+  },
+  {
+    "qid": "q5",
+    "doc_id": "doc_02162.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q5",
+    "doc_id": "doc_06854.txt",
+    "relevance": 0
+  },
+  {
+    "qid": "q5",
+    "doc_id": "doc_05986.txt",
+    "relevance": 0
+  },
+  {
+    "qid": "q5",
+    "doc_id": "doc_07083.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q5",
+    "doc_id": "doc_03921.txt",
+    "relevance": 0
+  },
+  {
+    "qid": "q5",
+    "doc_id": "doc_02292.txt",
+    "relevance": 0
+  },
+  {
+    "qid": "q5",
+    "doc_id": "doc_02458.txt",
+    "relevance": 0
+  },
+  {
+    "qid": "q5",
+    "doc_id": "doc_03917.txt",
+    "relevance": 0
+  },
+  {
+    "qid": "q5",
+    "doc_id": "doc_01307.txt",
+    "relevance": 0
+  },
+  {
+    "qid": "q5",
+    "doc_id": "doc_04037.txt",
+    "relevance": 0
+  },
+  {
+    "qid": "q5",
+    "doc_id": "doc_02150.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q5",
+    "doc_id": "doc_06081.txt",
+    "relevance": 0
+  },
+  {
+    "qid": "q5",
+    "doc_id": "doc_02128.txt",
+    "relevance": 0
+  },
+  {
+    "qid": "q5",
+    "doc_id": "doc_01317.txt",
+    "relevance": 0
+  },
+  {
+    "qid": "q5",
+    "doc_id": "doc_07858.txt",
+    "relevance": 0
+  },
+  {
+    "qid": "q5",
+    "doc_id": "doc_01858.txt",
+    "relevance": 0
+  },
+  {
+    "qid": "q5",
+    "doc_id": "doc_02898.txt",
+    "relevance": 0
+  },
+  {
+    "qid": "q5",
+    "doc_id": "doc_04208.txt",
+    "relevance": 0
+  },
+  {
+    "qid": "q5",
+    "doc_id": "doc_03321.txt",
+    "relevance": 0
+  },
+  {
+    "qid": "q5",
+    "doc_id": "doc_08551.txt",
+    "relevance": 0
+  },
+  {
+    "qid": "q5",
+    "doc_id": "doc_03603.txt",
+    "relevance": 0
+  },
+  {
+    "qid": "q5",
+    "doc_id": "doc_09334.txt",
+    "relevance": 0
+  },
+  {
+    "qid": "q5",
+    "doc_id": "doc_02682.txt",
+    "relevance": 0
+  },
+  {
+    "qid": "q5",
+    "doc_id": "doc_08332.txt",
+    "relevance": 0
+  },
+  {
+    "qid": "q5",
+    "doc_id": "doc_00550.txt",
+    "relevance": 0
+  },
+  {
+    "qid": "q5",
+    "doc_id": "doc_02293.txt",
+    "relevance": 0
+  },
+  {
+    "qid": "q5",
+    "doc_id": "doc_02878.txt",
+    "relevance": 0
+  },
+  {
+    "qid": "q5",
+    "doc_id": "doc_02454.txt",
+    "relevance": 0
+  },
+  {
+    "qid": "q5",
+    "doc_id": "doc_00508.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q5",
+    "doc_id": "doc_06241.txt",
+    "relevance": 0
+  },
+  {
+    "qid": "q5",
+    "doc_id": "doc_04401.txt",
+    "relevance": 0
+  },
+  {
+    "qid": "q5",
+    "doc_id": "doc_04033.txt",
+    "relevance": 0
+  },
+  {
+    "qid": "q5",
+    "doc_id": "doc_01309.txt",
+    "relevance": 0
+  },
+  {
+    "qid": "q5",
+    "doc_id": "doc_08622.txt",
+    "relevance": 0
+  },
+  {
+    "qid": "q5",
+    "doc_id": "doc_03028.txt",
+    "relevance": 0
+  },
+  {
+    "qid": "q5",
+    "doc_id": "doc_03343.txt",
+    "relevance": 0
+  },
+  {
+    "qid": "q5",
+    "doc_id": "doc_07859.txt",
+    "relevance": 0
+  },
+  {
+    "qid": "q5",
+    "doc_id": "doc_03600.txt",
+    "relevance": 0
+  },
+  {
+    "qid": "q5",
+    "doc_id": "doc_09477.txt",
+    "relevance": 0
+  },
+  {
+    "qid": "q5",
+    "doc_id": "doc_03682.txt",
+    "relevance": 0
+  },
+  {
+    "qid": "q5",
+    "doc_id": "doc_03183.txt",
+    "relevance": 0
+  },
+  {
+    "qid": "q5",
+    "doc_id": "doc_03298.txt",
+    "relevance": 0
+  },
+  {
+    "qid": "q5",
+    "doc_id": "doc_04266.txt",
+    "relevance": 0
+  },
+  {
+    "qid": "q5",
+    "doc_id": "doc_04402.txt",
+    "relevance": 0
+  },
+  {
+    "qid": "q5",
+    "doc_id": "doc_06261.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q5",
+    "doc_id": "doc_09197.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q5",
+    "doc_id": "doc_01630.txt",
+    "relevance": 0
+  },
+  {
+    "qid": "q5",
+    "doc_id": "doc_06844.txt",
+    "relevance": 0
+  },
+  {
+    "qid": "q5",
+    "doc_id": "doc_08327.txt",
+    "relevance": 0
+  },
+  {
+    "qid": "q5",
+    "doc_id": "doc_00570.txt",
+    "relevance": 0
+  },
+  {
+    "qid": "q5",
+    "doc_id": "doc_02218.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q5",
+    "doc_id": "doc_07861.txt",
+    "relevance": 0
+  },
+  {
+    "qid": "q5",
+    "doc_id": "doc_09360.txt",
+    "relevance": 0
+  },
+  {
+    "qid": "q5",
+    "doc_id": "doc_01141.txt",
+    "relevance": 0
+  },
+  {
+    "qid": "q5",
+    "doc_id": "doc_08621.txt",
+    "relevance": 0
+  },
+  {
+    "qid": "q5",
+    "doc_id": "doc_02999.txt",
+    "relevance": 0
+  },
+  {
+    "qid": "q5",
+    "doc_id": "doc_08505.txt",
+    "relevance": 0
+  },
+  {
+    "qid": "q5",
+    "doc_id": "doc_00630.txt",
+    "relevance": 0
+  },
+  {
+    "qid": "q5",
+    "doc_id": "doc_07862.txt",
+    "relevance": 0
+  },
+  {
+    "qid": "q5",
+    "doc_id": "doc_01400.txt",
+    "relevance": 0
+  },
+  {
+    "qid": "q5",
+    "doc_id": "doc_02872.txt",
+    "relevance": 0
+  },
+  {
+    "qid": "q5",
+    "doc_id": "doc_03180.txt",
+    "relevance": 0
+  },
+  {
+    "qid": "q5",
+    "doc_id": "doc_04113.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q5",
+    "doc_id": "doc_06924.txt",
+    "relevance": 0
+  },
+  {
+    "qid": "q5",
+    "doc_id": "doc_04400.txt",
+    "relevance": 0
+  },
+  {
+    "qid": "q5",
+    "doc_id": "doc_02247.txt",
+    "relevance": 0
+  },
+  {
+    "qid": "q5",
+    "doc_id": "doc_04159.txt",
+    "relevance": 0
+  },
+  {
+    "qid": "q5",
+    "doc_id": "doc_00707.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q5",
+    "doc_id": "doc_00457.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q5",
+    "doc_id": "doc_02410.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q5",
+    "doc_id": "doc_02632.txt",
+    "relevance": 0
+  },
+  {
+    "qid": "q5",
+    "doc_id": "doc_02462.txt",
+    "relevance": 0
+  },
+  {
+    "qid": "q5",
+    "doc_id": "doc_03534.txt",
+    "relevance": 0
+  },
+  {
+    "qid": "q5",
+    "doc_id": "doc_01616.txt",
+    "relevance": 0
+  },
+  {
+    "qid": "q6",
+    "doc_id": "doc_07216.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q6",
+    "doc_id": "doc_09471.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q6",
+    "doc_id": "doc_01326.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q6",
+    "doc_id": "doc_07270.txt",
+    "relevance": 0
+  },
+  {
+    "qid": "q6",
+    "doc_id": "doc_00100.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q6",
+    "doc_id": "doc_01317.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q6",
+    "doc_id": "doc_05706.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q6",
+    "doc_id": "doc_09297.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q6",
+    "doc_id": "doc_00099.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q6",
+    "doc_id": "doc_09248.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q6",
+    "doc_id": "doc_01327.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q6",
+    "doc_id": "doc_02238.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q6",
+    "doc_id": "doc_09373.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q6",
+    "doc_id": "doc_00071.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q6",
+    "doc_id": "doc_01329.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q6",
+    "doc_id": "doc_09360.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q6",
+    "doc_id": "doc_09236.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q6",
+    "doc_id": "doc_09300.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q6",
+    "doc_id": "doc_09510.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q6",
+    "doc_id": "doc_00072.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q6",
+    "doc_id": "doc_09562.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q6",
+    "doc_id": "doc_09446.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q6",
+    "doc_id": "doc_09434.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q6",
+    "doc_id": "doc_09369.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q6",
+    "doc_id": "doc_09486.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q6",
+    "doc_id": "doc_09406.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q6",
+    "doc_id": "doc_09473.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q6",
+    "doc_id": "doc_09241.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q6",
+    "doc_id": "doc_09491.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q6",
+    "doc_id": "doc_09392.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q6",
+    "doc_id": "doc_09416.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q6",
+    "doc_id": "doc_09487.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q6",
+    "doc_id": "doc_00193.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q6",
+    "doc_id": "doc_09480.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q6",
+    "doc_id": "doc_09328.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q6",
+    "doc_id": "doc_09303.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q6",
+    "doc_id": "doc_02688.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q6",
+    "doc_id": "doc_09439.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q6",
+    "doc_id": "doc_09268.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q6",
+    "doc_id": "doc_01324.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q6",
+    "doc_id": "doc_09365.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q6",
+    "doc_id": "doc_09477.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q6",
+    "doc_id": "doc_09478.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q6",
+    "doc_id": "doc_09319.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q6",
+    "doc_id": "doc_09496.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q6",
+    "doc_id": "doc_02735.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q6",
+    "doc_id": "doc_09235.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q6",
+    "doc_id": "doc_09443.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q6",
+    "doc_id": "doc_09458.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q6",
+    "doc_id": "doc_01318.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q6",
+    "doc_id": "doc_09317.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q6",
+    "doc_id": "doc_09481.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q6",
+    "doc_id": "doc_09299.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q6",
+    "doc_id": "doc_05132.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q6",
+    "doc_id": "doc_09323.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q6",
+    "doc_id": "doc_01325.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q6",
+    "doc_id": "doc_02234.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q6",
+    "doc_id": "doc_09372.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q6",
+    "doc_id": "doc_05554.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q6",
+    "doc_id": "doc_06016.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q6",
+    "doc_id": "doc_05604.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q6",
+    "doc_id": "doc_09600.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q6",
+    "doc_id": "doc_02185.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q6",
+    "doc_id": "doc_09636.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q6",
+    "doc_id": "doc_09672.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q6",
+    "doc_id": "doc_09334.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q6",
+    "doc_id": "doc_09490.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q6",
+    "doc_id": "doc_09342.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q6",
+    "doc_id": "doc_09463.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q6",
+    "doc_id": "doc_09711.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q6",
+    "doc_id": "doc_09489.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q6",
+    "doc_id": "doc_09747.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q6",
+    "doc_id": "doc_09495.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q6",
+    "doc_id": "doc_09485.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q6",
+    "doc_id": "doc_09349.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q6",
+    "doc_id": "doc_09275.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q6",
+    "doc_id": "doc_09956.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q6",
+    "doc_id": "doc_09466.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q6",
+    "doc_id": "doc_09290.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q6",
+    "doc_id": "doc_09325.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q6",
+    "doc_id": "doc_09250.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q6",
+    "doc_id": "doc_09239.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q6",
+    "doc_id": "doc_09352.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q6",
+    "doc_id": "doc_09943.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q6",
+    "doc_id": "doc_09351.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q6",
+    "doc_id": "doc_05711.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q6",
+    "doc_id": "doc_09302.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q6",
+    "doc_id": "doc_09280.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q6",
+    "doc_id": "doc_09965.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q6",
+    "doc_id": "doc_09379.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q6",
+    "doc_id": "doc_09401.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q6",
+    "doc_id": "doc_02730.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q6",
+    "doc_id": "doc_09382.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q6",
+    "doc_id": "doc_09320.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q6",
+    "doc_id": "doc_09964.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q6",
+    "doc_id": "doc_09476.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q6",
+    "doc_id": "doc_02239.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q6",
+    "doc_id": "doc_09602.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q6",
+    "doc_id": "doc_09638.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q6",
+    "doc_id": "doc_09674.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q7",
+    "doc_id": "doc_00505.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q7",
+    "doc_id": "doc_02893.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q7",
+    "doc_id": "doc_04316.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q7",
+    "doc_id": "doc_00504.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q7",
+    "doc_id": "doc_00002.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q7",
+    "doc_id": "doc_07858.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q7",
+    "doc_id": "doc_06854.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q7",
+    "doc_id": "doc_07595.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q7",
+    "doc_id": "doc_03343.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q7",
+    "doc_id": "doc_07859.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q7",
+    "doc_id": "doc_03921.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q7",
+    "doc_id": "doc_03603.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q7",
+    "doc_id": "doc_03049.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q7",
+    "doc_id": "doc_07861.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q7",
+    "doc_id": "doc_01307.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q7",
+    "doc_id": "doc_02458.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q7",
+    "doc_id": "doc_02128.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q7",
+    "doc_id": "doc_02640.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q7",
+    "doc_id": "doc_02878.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q7",
+    "doc_id": "doc_04033.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q7",
+    "doc_id": "doc_07862.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q7",
+    "doc_id": "doc_08531.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q7",
+    "doc_id": "doc_01135.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q7",
+    "doc_id": "doc_03600.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q7",
+    "doc_id": "doc_04208.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q7",
+    "doc_id": "doc_06241.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q7",
+    "doc_id": "doc_04266.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q7",
+    "doc_id": "doc_02872.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q7",
+    "doc_id": "doc_02682.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q7",
+    "doc_id": "doc_04402.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q7",
+    "doc_id": "doc_01630.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q7",
+    "doc_id": "doc_06844.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q7",
+    "doc_id": "doc_03719.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q7",
+    "doc_id": "doc_02462.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q7",
+    "doc_id": "doc_04401.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q7",
+    "doc_id": "doc_01309.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q7",
+    "doc_id": "doc_01400.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q7",
+    "doc_id": "doc_00222.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q7",
+    "doc_id": "doc_06068.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q7",
+    "doc_id": "doc_03028.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q7",
+    "doc_id": "doc_06924.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q7",
+    "doc_id": "doc_04400.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q7",
+    "doc_id": "doc_03472.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q7",
+    "doc_id": "doc_04159.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q7",
+    "doc_id": "doc_02791.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q7",
+    "doc_id": "doc_03917.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q7",
+    "doc_id": "doc_06142.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q7",
+    "doc_id": "doc_04112.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q7",
+    "doc_id": "doc_03183.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q7",
+    "doc_id": "doc_03298.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q7",
+    "doc_id": "doc_06921.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q7",
+    "doc_id": "doc_01075.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q7",
+    "doc_id": "doc_02861.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q7",
+    "doc_id": "doc_01317.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q7",
+    "doc_id": "doc_02292.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q7",
+    "doc_id": "doc_07857.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q7",
+    "doc_id": "doc_02994.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q7",
+    "doc_id": "doc_03204.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q7",
+    "doc_id": "doc_04737.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q7",
+    "doc_id": "doc_02749.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q7",
+    "doc_id": "doc_00945.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q7",
+    "doc_id": "doc_07855.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q7",
+    "doc_id": "doc_04037.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q7",
+    "doc_id": "doc_02958.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q7",
+    "doc_id": "doc_03747.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q7",
+    "doc_id": "doc_02632.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q7",
+    "doc_id": "doc_02833.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q7",
+    "doc_id": "doc_00630.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q7",
+    "doc_id": "doc_02663.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q7",
+    "doc_id": "doc_07856.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q7",
+    "doc_id": "doc_01858.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q7",
+    "doc_id": "doc_03832.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q7",
+    "doc_id": "doc_02898.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q7",
+    "doc_id": "doc_08327.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q7",
+    "doc_id": "doc_01710.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q7",
+    "doc_id": "doc_09360.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q7",
+    "doc_id": "doc_03453.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q7",
+    "doc_id": "doc_00426.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q7",
+    "doc_id": "doc_03822.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q7",
+    "doc_id": "doc_03534.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q7",
+    "doc_id": "doc_02668.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q7",
+    "doc_id": "doc_00550.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q7",
+    "doc_id": "doc_09961.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q7",
+    "doc_id": "doc_08332.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q7",
+    "doc_id": "doc_01084.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q7",
+    "doc_id": "doc_06081.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q7",
+    "doc_id": "doc_03701.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q7",
+    "doc_id": "doc_00008.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q7",
+    "doc_id": "doc_01180.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q7",
+    "doc_id": "doc_02247.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q7",
+    "doc_id": "doc_00538.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q7",
+    "doc_id": "doc_04147.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q7",
+    "doc_id": "doc_01684.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q7",
+    "doc_id": "doc_06432.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q7",
+    "doc_id": "doc_04213.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q7",
+    "doc_id": "doc_02799.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q7",
+    "doc_id": "doc_02633.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q7",
+    "doc_id": "doc_01864.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q7",
+    "doc_id": "doc_02326.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q7",
+    "doc_id": "doc_01158.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q8",
+    "doc_id": "doc_03323.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q8",
+    "doc_id": "doc_09394.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q8",
+    "doc_id": "doc_03019.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q8",
+    "doc_id": "doc_03325.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q8",
+    "doc_id": "doc_00368.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q8",
+    "doc_id": "doc_03712.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q8",
+    "doc_id": "doc_03290.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q8",
+    "doc_id": "doc_02547.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q8",
+    "doc_id": "doc_02773.txt",
+    "relevance": 0
+  },
+  {
+    "qid": "q8",
+    "doc_id": "doc_09292.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q8",
+    "doc_id": "doc_06236.txt",
+    "relevance": 0
+  },
+  {
+    "qid": "q8",
+    "doc_id": "doc_03321.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q8",
+    "doc_id": "doc_01629.txt",
+    "relevance": 0
+  },
+  {
+    "qid": "q8",
+    "doc_id": "doc_03322.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q8",
+    "doc_id": "doc_00461.txt",
+    "relevance": 0
+  },
+  {
+    "qid": "q8",
+    "doc_id": "doc_07915.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q8",
+    "doc_id": "doc_06373.txt",
+    "relevance": 0
+  },
+  {
+    "qid": "q8",
+    "doc_id": "doc_02463.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q8",
+    "doc_id": "doc_02955.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q8",
+    "doc_id": "doc_02216.txt",
+    "relevance": 0
+  },
+  {
+    "qid": "q8",
+    "doc_id": "doc_02425.txt",
+    "relevance": 0
+  },
+  {
+    "qid": "q8",
+    "doc_id": "doc_06190.txt",
+    "relevance": 0
+  },
+  {
+    "qid": "q8",
+    "doc_id": "doc_09398.txt",
+    "relevance": 0
+  },
+  {
+    "qid": "q8",
+    "doc_id": "doc_02692.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q8",
+    "doc_id": "doc_04284.txt",
+    "relevance": 0
+  },
+  {
+    "qid": "q8",
+    "doc_id": "doc_06502.txt",
+    "relevance": 0
+  },
+  {
+    "qid": "q8",
+    "doc_id": "doc_05655.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q8",
+    "doc_id": "doc_03030.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q8",
+    "doc_id": "doc_02548.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q8",
+    "doc_id": "doc_00657.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q8",
+    "doc_id": "doc_04219.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q8",
+    "doc_id": "doc_04701.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q8",
+    "doc_id": "doc_08281.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q8",
+    "doc_id": "doc_09910.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q8",
+    "doc_id": "doc_08354.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q8",
+    "doc_id": "doc_09793.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q8",
+    "doc_id": "doc_03324.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q8",
+    "doc_id": "doc_08591.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q8",
+    "doc_id": "doc_03801.txt",
+    "relevance": 0
+  },
+  {
+    "qid": "q8",
+    "doc_id": "doc_08879.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q8",
+    "doc_id": "doc_02924.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q8",
+    "doc_id": "doc_03309.txt",
+    "relevance": 0
+  },
+  {
+    "qid": "q8",
+    "doc_id": "doc_04285.txt",
+    "relevance": 0
+  },
+  {
+    "qid": "q8",
+    "doc_id": "doc_03088.txt",
+    "relevance": 0
+  },
+  {
+    "qid": "q8",
+    "doc_id": "doc_01100.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q8",
+    "doc_id": "doc_02926.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q8",
+    "doc_id": "doc_03308.txt",
+    "relevance": 0
+  },
+  {
+    "qid": "q8",
+    "doc_id": "doc_03086.txt",
+    "relevance": 0
+  },
+  {
+    "qid": "q8",
+    "doc_id": "doc_07239.txt",
+    "relevance": 0
+  },
+  {
+    "qid": "q8",
+    "doc_id": "doc_03025.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q8",
+    "doc_id": "doc_09794.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q8",
+    "doc_id": "doc_08593.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q8",
+    "doc_id": "doc_02229.txt",
+    "relevance": 0
+  },
+  {
+    "qid": "q8",
+    "doc_id": "doc_06169.txt",
+    "relevance": 0
+  },
+  {
+    "qid": "q8",
+    "doc_id": "doc_08880.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q8",
+    "doc_id": "doc_06216.txt",
+    "relevance": 0
+  },
+  {
+    "qid": "q8",
+    "doc_id": "doc_03063.txt",
+    "relevance": 0
+  },
+  {
+    "qid": "q8",
+    "doc_id": "doc_05656.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q8",
+    "doc_id": "doc_00658.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q8",
+    "doc_id": "doc_04702.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q8",
+    "doc_id": "doc_08282.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q8",
+    "doc_id": "doc_06187.txt",
+    "relevance": 0
+  },
+  {
+    "qid": "q8",
+    "doc_id": "doc_01679.txt",
+    "relevance": 0
+  },
+  {
+    "qid": "q8",
+    "doc_id": "doc_02401.txt",
+    "relevance": 0
+  },
+  {
+    "qid": "q8",
+    "doc_id": "doc_04283.txt",
+    "relevance": 0
+  },
+  {
+    "qid": "q8",
+    "doc_id": "doc_00925.txt",
+    "relevance": 0
+  },
+  {
+    "qid": "q8",
+    "doc_id": "doc_02930.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q8",
+    "doc_id": "doc_07944.txt",
+    "relevance": 0
+  },
+  {
+    "qid": "q8",
+    "doc_id": "doc_02399.txt",
+    "relevance": 0
+  },
+  {
+    "qid": "q8",
+    "doc_id": "doc_06850.txt",
+    "relevance": 0
+  },
+  {
+    "qid": "q8",
+    "doc_id": "doc_02724.txt",
+    "relevance": 0
+  },
+  {
+    "qid": "q8",
+    "doc_id": "doc_03054.txt",
+    "relevance": 0
+  },
+  {
+    "qid": "q8",
+    "doc_id": "doc_00537.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q8",
+    "doc_id": "doc_09290.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q8",
+    "doc_id": "doc_03907.txt",
+    "relevance": 0
+  },
+  {
+    "qid": "q8",
+    "doc_id": "doc_05815.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q8",
+    "doc_id": "doc_05990.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q8",
+    "doc_id": "doc_07211.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q8",
+    "doc_id": "doc_01134.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q8",
+    "doc_id": "doc_09798.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q8",
+    "doc_id": "doc_00927.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q8",
+    "doc_id": "doc_03968.txt",
+    "relevance": 0
+  },
+  {
+    "qid": "q8",
+    "doc_id": "doc_04676.txt",
+    "relevance": 0
+  },
+  {
+    "qid": "q8",
+    "doc_id": "doc_08597.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q8",
+    "doc_id": "doc_04060.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q8",
+    "doc_id": "doc_03307.txt",
+    "relevance": 0
+  },
+  {
+    "qid": "q8",
+    "doc_id": "doc_04282.txt",
+    "relevance": 0
+  },
+  {
+    "qid": "q8",
+    "doc_id": "doc_03080.txt",
+    "relevance": 0
+  },
+  {
+    "qid": "q8",
+    "doc_id": "doc_03854.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q8",
+    "doc_id": "doc_07480.txt",
+    "relevance": 0
+  },
+  {
+    "qid": "q8",
+    "doc_id": "doc_03973.txt",
+    "relevance": 0
+  },
+  {
+    "qid": "q8",
+    "doc_id": "doc_08286.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q8",
+    "doc_id": "doc_01963.txt",
+    "relevance": 0
+  },
+  {
+    "qid": "q8",
+    "doc_id": "doc_07278.txt",
+    "relevance": 0
+  },
+  {
+    "qid": "q8",
+    "doc_id": "doc_09089.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q8",
+    "doc_id": "doc_05820.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q8",
+    "doc_id": "doc_01822.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q8",
+    "doc_id": "doc_03970.txt",
+    "relevance": 0
+  },
+  {
+    "qid": "q8",
+    "doc_id": "doc_03101.txt",
+    "relevance": 0
+  },
+  {
+    "qid": "q8",
+    "doc_id": "doc_01042.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q9",
+    "doc_id": "doc_07155.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q9",
+    "doc_id": "doc_07084.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q9",
+    "doc_id": "doc_07157.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q9",
+    "doc_id": "doc_00907.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q9",
+    "doc_id": "doc_09275.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q9",
+    "doc_id": "doc_07988.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q9",
+    "doc_id": "doc_07337.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q9",
+    "doc_id": "doc_02480.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q9",
+    "doc_id": "doc_06465.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q9",
+    "doc_id": "doc_09546.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q9",
+    "doc_id": "doc_07993.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q9",
+    "doc_id": "doc_07154.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q9",
+    "doc_id": "doc_06789.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q9",
+    "doc_id": "doc_07314.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q9",
+    "doc_id": "doc_08109.txt",
+    "relevance": 0
+  },
+  {
+    "qid": "q9",
+    "doc_id": "doc_06721.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q9",
+    "doc_id": "doc_07913.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q9",
+    "doc_id": "doc_06792.txt",
+    "relevance": 0
+  },
+  {
+    "qid": "q9",
+    "doc_id": "doc_07939.txt",
+    "relevance": 0
+  },
+  {
+    "qid": "q9",
+    "doc_id": "doc_07991.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q9",
+    "doc_id": "doc_05031.txt",
+    "relevance": 0
+  },
+  {
+    "qid": "q9",
+    "doc_id": "doc_05179.txt",
+    "relevance": 0
+  },
+  {
+    "qid": "q9",
+    "doc_id": "doc_05281.txt",
+    "relevance": 0
+  },
+  {
+    "qid": "q9",
+    "doc_id": "doc_08046.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q9",
+    "doc_id": "doc_09489.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q9",
+    "doc_id": "doc_08661.txt",
+    "relevance": 0
+  },
+  {
+    "qid": "q9",
+    "doc_id": "doc_01628.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q9",
+    "doc_id": "doc_09476.txt",
+    "relevance": 0
+  },
+  {
+    "qid": "q9",
+    "doc_id": "doc_07135.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q9",
+    "doc_id": "doc_09293.txt",
+    "relevance": 0
+  },
+  {
+    "qid": "q9",
+    "doc_id": "doc_09536.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q9",
+    "doc_id": "doc_07036.txt",
+    "relevance": 0
+  },
+  {
+    "qid": "q9",
+    "doc_id": "doc_07056.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q9",
+    "doc_id": "doc_06604.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q9",
+    "doc_id": "doc_06925.txt",
+    "relevance": 0
+  },
+  {
+    "qid": "q9",
+    "doc_id": "doc_06448.txt",
+    "relevance": 0
+  },
+  {
+    "qid": "q9",
+    "doc_id": "doc_03616.txt",
+    "relevance": 0
+  },
+  {
+    "qid": "q9",
+    "doc_id": "doc_00882.txt",
+    "relevance": 0
+  },
+  {
+    "qid": "q9",
+    "doc_id": "doc_07992.txt",
+    "relevance": 0
+  },
+  {
+    "qid": "q9",
+    "doc_id": "doc_09554.txt",
+    "relevance": 0
+  },
+  {
+    "qid": "q9",
+    "doc_id": "doc_06455.txt",
+    "relevance": 0
+  },
+  {
+    "qid": "q9",
+    "doc_id": "doc_01004.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q9",
+    "doc_id": "doc_08108.txt",
+    "relevance": 0
+  },
+  {
+    "qid": "q9",
+    "doc_id": "doc_02177.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q9",
+    "doc_id": "doc_02407.txt",
+    "relevance": 0
+  },
+  {
+    "qid": "q9",
+    "doc_id": "doc_09256.txt",
+    "relevance": 0
+  },
+  {
+    "qid": "q9",
+    "doc_id": "doc_06802.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q9",
+    "doc_id": "doc_02550.txt",
+    "relevance": 0
+  },
+  {
+    "qid": "q9",
+    "doc_id": "doc_06457.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q9",
+    "doc_id": "doc_09307.txt",
+    "relevance": 0
+  },
+  {
+    "qid": "q9",
+    "doc_id": "doc_03150.txt",
+    "relevance": 0
+  },
+  {
+    "qid": "q9",
+    "doc_id": "doc_04742.txt",
+    "relevance": 0
+  },
+  {
+    "qid": "q9",
+    "doc_id": "doc_06860.txt",
+    "relevance": 0
+  },
+  {
+    "qid": "q9",
+    "doc_id": "doc_09261.txt",
+    "relevance": 0
+  },
+  {
+    "qid": "q9",
+    "doc_id": "doc_09569.txt",
+    "relevance": 0
+  },
+  {
+    "qid": "q9",
+    "doc_id": "doc_03584.txt",
+    "relevance": 0
+  },
+  {
+    "qid": "q9",
+    "doc_id": "doc_00415.txt",
+    "relevance": 0
+  },
+  {
+    "qid": "q9",
+    "doc_id": "doc_03620.txt",
+    "relevance": 0
+  },
+  {
+    "qid": "q9",
+    "doc_id": "doc_03037.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q9",
+    "doc_id": "doc_00809.txt",
+    "relevance": 0
+  },
+  {
+    "qid": "q9",
+    "doc_id": "doc_05068.txt",
+    "relevance": 0
+  },
+  {
+    "qid": "q9",
+    "doc_id": "doc_01030.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q9",
+    "doc_id": "doc_06594.txt",
+    "relevance": 0
+  },
+  {
+    "qid": "q9",
+    "doc_id": "doc_06803.txt",
+    "relevance": 0
+  },
+  {
+    "qid": "q9",
+    "doc_id": "doc_05892.txt",
+    "relevance": 0
+  },
+  {
+    "qid": "q9",
+    "doc_id": "doc_05220.txt",
+    "relevance": 0
+  },
+  {
+    "qid": "q9",
+    "doc_id": "doc_05322.txt",
+    "relevance": 0
+  },
+  {
+    "qid": "q9",
+    "doc_id": "doc_03614.txt",
+    "relevance": 0
+  },
+  {
+    "qid": "q9",
+    "doc_id": "doc_02886.txt",
+    "relevance": 0
+  },
+  {
+    "qid": "q9",
+    "doc_id": "doc_08709.txt",
+    "relevance": 0
+  },
+  {
+    "qid": "q9",
+    "doc_id": "doc_09545.txt",
+    "relevance": 0
+  },
+  {
+    "qid": "q9",
+    "doc_id": "doc_07994.txt",
+    "relevance": 0
+  },
+  {
+    "qid": "q9",
+    "doc_id": "doc_06556.txt",
+    "relevance": 0
+  },
+  {
+    "qid": "q9",
+    "doc_id": "doc_06559.txt",
+    "relevance": 0
+  },
+  {
+    "qid": "q9",
+    "doc_id": "doc_03619.txt",
+    "relevance": 0
+  },
+  {
+    "qid": "q9",
+    "doc_id": "doc_07990.txt",
+    "relevance": 0
+  },
+  {
+    "qid": "q9",
+    "doc_id": "doc_04818.txt",
+    "relevance": 0
+  },
+  {
+    "qid": "q9",
+    "doc_id": "doc_03612.txt",
+    "relevance": 0
+  },
+  {
+    "qid": "q9",
+    "doc_id": "doc_09474.txt",
+    "relevance": 0
+  },
+  {
+    "qid": "q9",
+    "doc_id": "doc_07152.txt",
+    "relevance": 0
+  },
+  {
+    "qid": "q9",
+    "doc_id": "doc_03886.txt",
+    "relevance": 0
+  },
+  {
+    "qid": "q9",
+    "doc_id": "doc_03593.txt",
+    "relevance": 0
+  },
+  {
+    "qid": "q9",
+    "doc_id": "doc_06596.txt",
+    "relevance": 0
+  },
+  {
+    "qid": "q9",
+    "doc_id": "doc_00810.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q9",
+    "doc_id": "doc_03636.txt",
+    "relevance": 0
+  },
+  {
+    "qid": "q9",
+    "doc_id": "doc_00863.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q9",
+    "doc_id": "doc_04125.txt",
+    "relevance": 0
+  },
+  {
+    "qid": "q9",
+    "doc_id": "doc_06597.txt",
+    "relevance": 0
+  },
+  {
+    "qid": "q9",
+    "doc_id": "doc_03881.txt",
+    "relevance": 0
+  },
+  {
+    "qid": "q9",
+    "doc_id": "doc_03611.txt",
+    "relevance": 0
+  },
+  {
+    "qid": "q9",
+    "doc_id": "doc_06598.txt",
+    "relevance": 0
+  },
+  {
+    "qid": "q9",
+    "doc_id": "doc_09532.txt",
+    "relevance": 0
+  },
+  {
+    "qid": "q9",
+    "doc_id": "doc_02686.txt",
+    "relevance": 0
+  },
+  {
+    "qid": "q9",
+    "doc_id": "doc_01430.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q9",
+    "doc_id": "doc_03613.txt",
+    "relevance": 0
+  },
+  {
+    "qid": "q9",
+    "doc_id": "doc_01003.txt",
+    "relevance": 0
+  },
+  {
+    "qid": "q9",
+    "doc_id": "doc_01500.txt",
+    "relevance": 0
+  },
+  {
+    "qid": "q9",
+    "doc_id": "doc_07908.txt",
+    "relevance": 1
+  },
+  {
+    "qid": "q9",
+    "doc_id": "doc_03885.txt",
+    "relevance": 0
+  },
+  {
+    "qid": "q9",
+    "doc_id": "doc_09242.txt",
+    "relevance": 0
+  }
+]

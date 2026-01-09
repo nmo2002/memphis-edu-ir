@@ -1,0 +1,2 @@
+# Web UI and search backend
+flask>=3.0

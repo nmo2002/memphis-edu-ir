@@ -1,0 +1,245 @@
+============================================================
+q1: Data Science Center director
+ 1. doc_09319.txt  score=0.1812  https://www.memphis.edu/cs/news_and_events/news/2020_memphis_data.php
+ 2. doc_04201.txt  score=0.1728  https://www.memphis.edu/fedex/research/cast/leadership.php
+ 3. doc_04187.txt  score=0.1708  https://www.memphis.edu/fedex/research/data_science/datascience.php
+ 4. doc_01592.txt  score=0.1705  https://www.memphis.edu/datascience/
+ 5. doc_09502.txt  score=0.1698  https://www.memphis.edu/cs/pdfs/2021_flyer_grad_cert_ds.pdf
+ 6. doc_09475.txt  score=0.1659  https://www.memphis.edu/cs/research/research_groups.php
+ 7. doc_03185.txt  score=0.1640  https://www.memphis.edu/indium/leadership/
+ 8. doc_00094.txt  score=0.1624  https://www.memphis.edu/bioinformatics/index.php
+ 9. doc_00606.txt  score=0.1617  https://www.memphis.edu/uofmglobal/degrees/graduate/graduate-computing.php
+10. doc_01325.txt  score=0.1608  https://www.memphis.edu/cs/programs/grad_cert_data_science.php
+11. doc_09495.txt  score=0.1603  https://www.memphis.edu/cs/outreach/ds_workshops.php
+12. doc_09372.txt  score=0.1593  https://www.memphis.edu/cs/news_and_events/news/2017_python_workshop.php
+13. doc_00292.txt  score=0.1565  https://www.memphis.edu/psi/index.php
+14. doc_06517.txt  score=0.1547  https://www.memphis.edu/mediaroom/releases/2020/august/ccre.php
+15. doc_09615.txt  score=0.1541  https://catalog.memphis.edu/preview_course_nopop.php?catoid=34&coid=246981
+16. doc_09651.txt  score=0.1541  https://catalog.memphis.edu/preview_course_nopop.php?catoid=33&coid=238497
+17. doc_09689.txt  score=0.1541  https://catalog.memphis.edu/preview_course_nopop.php?catoid=30&coid=213766
+18. doc_09851.txt  score=0.1531  https://catalog.memphis.edu/preview_course_nopop.php?catoid=17&coid=114751
+19. doc_09299.txt  score=0.1528  https://www.memphis.edu/cs/news_and_events/news/2020_python_workshops_virtual.php
+20. doc_09731.txt  score=0.1528  https://catalog.memphis.edu/preview_course_nopop.php?catoid=26&coid=188968
+21. doc_09768.txt  score=0.1519  https://catalog.memphis.edu/preview_course_nopop.php?catoid=22&coid=155934
+22. doc_09892.txt  score=0.1517  https://catalog.memphis.edu/preview_course_nopop.php?catoid=14&coid=94123
+23. doc_06715.txt  score=0.1517  https://www.memphis.edu/research/researchers/proposal/cayuse_access_roles_and_permissions.pdf
+24. doc_04615.txt  score=0.1507  https://www.memphis.edu/uofmglobal/degrees/graduate/certificate-data-science.php
+25. doc_01326.txt  score=0.1501  https://www.memphis.edu/cs/programs/online.php
+============================================================
+q2: President of the university
+ 1. doc_07291.txt  score=0.1701  https://digitalcommons.memphis.edu/office-president/
+ 2. doc_07855.txt  score=0.1510  https://www.memphis.edu/uofmmagazine/publications/index.php
+ 3. doc_07859.txt  score=0.1327  https://www.memphis.edu/uofmmagazine/publications/2022/index.php
+ 4. doc_07861.txt  score=0.1306  https://www.memphis.edu/uofmmagazine/publications/2020/index.php
+ 5. doc_07290.txt  score=0.1299  https://digitalcommons.memphis.edu/university-administration/
+ 6. doc_00002.txt  score=0.1260  https://www.memphis.edu/search/
+ 7. doc_04306.txt  score=0.1203  https://www.memphis.edu/president/contact/staff.php
+ 8. doc_07856.txt  score=0.1196  https://www.memphis.edu/uofmmagazine/resources/index.php
+ 9. doc_02627.txt  score=0.1185  https://www.memphis.edu/president/student-success/index.php
+10. doc_03343.txt  score=0.1174  https://www.memphis.edu/universityschools/calendar/index.php
+11. doc_06854.txt  score=0.1163  https://www.memphis.edu/artsandhealth/events/index.php
+12. doc_05655.txt  score=0.1154  https://catalog.memphis.edu/content.php?catoid=34&navoid=2146&print
+13. doc_07858.txt  score=0.1150  https://www.memphis.edu/uofmmagazine/publications/2023/index.php
+14. doc_00301.txt  score=0.1141  https://www.memphis.edu/uuc/index.php
+15. doc_00657.txt  score=0.1138  https://catalog.memphis.edu/content.php?catoid=34&navoid=2146
+16. doc_04701.txt  score=0.1137  https://catalog.memphis.edu/content.php?catoid=33&navoid=2029
+17. doc_08281.txt  score=0.1137  https://catalog.memphis.edu/content.php?catoid=30&navoid=1794
+18. doc_00245.txt  score=0.1132  https://www.memphis.edu/president/index.php
+19. doc_00680.txt  score=0.1126  https://catalog.memphis.edu/misc/catalog_list.php?catoid=34
+20. doc_04724.txt  score=0.1125  https://catalog.memphis.edu/misc/catalog_list.php?catoid=33
+21. doc_08310.txt  score=0.1125  https://catalog.memphis.edu/misc/catalog_list.php?catoid=30
+22. doc_05657.txt  score=0.1125  https://catalog.memphis.edu/content.php?catoid=34&navoid=2135&print
+23. doc_03921.txt  score=0.1123  https://www.memphis.edu/careerservices/events/calendar.php
+24. doc_03603.txt  score=0.1122  https://www.memphis.edu/accounting/links.php
+25. doc_02924.txt  score=0.1118  https://catalog.memphis.edu/content.php?catoid=14&navoid=611
+============================================================
+q3: Plagiarism Policy
+ 1. doc_08024.txt  score=0.4065  https://www.memphis.edu/english/pdfs/fyw-pdfs/plagiarism.pdf
+ 2. doc_08371.txt  score=0.2025  https://www.memphis.edu/history/academic_misconduct_policy.php
+ 3. doc_07070.txt  score=0.1699  https://libguides.memphis.edu/citationguide
+ 4. doc_09535.txt  score=0.1610  https://www.memphis.edu/cs/courses/syllabi/4310.pdf
+ 5. doc_09532.txt  score=0.1607  https://www.memphis.edu/cs/courses/syllabi/4270.pdf
+ 6. doc_09523.txt  score=0.1584  https://www.memphis.edu/cs/courses/syllabi/3825.pdf
+ 7. doc_09513.txt  score=0.1495  https://www.memphis.edu/cs/courses/syllabi/1800.pdf
+ 8. doc_09525.txt  score=0.1494  https://www.memphis.edu/cs/courses/syllabi/4005.pdf
+ 9. doc_09530.txt  score=0.1395  https://www.memphis.edu/cs/courses/syllabi/4118.pdf
+10. doc_09539.txt  score=0.1366  https://www.memphis.edu/cs/courses/syllabi/4432.pdf
+11. doc_02518.txt  score=0.1357  https://www.memphis.edu/fcbe/resources/index.php
+12. doc_09531.txt  score=0.1342  https://www.memphis.edu/cs/courses/syllabi/4151.pdf
+13. doc_09540.txt  score=0.1339  https://www.memphis.edu/cs/courses/syllabi/4480.pdf
+14. doc_09537.txt  score=0.1334  https://www.memphis.edu/cs/courses/syllabi/4420.pdf
+15. doc_07086.txt  score=0.1323  https://libguides.memphis.edu/topicguides
+16. doc_08372.txt  score=0.1310  https://www.memphis.edu/history/using_sources.php
+17. doc_07991.txt  score=0.1308  https://www.memphis.edu/english/pdfs/community-page-pdfs/workshop-presentations-2025/talbot-summer-2025-student-perspective.pdf
+18. doc_09515.txt  score=0.1295  https://www.memphis.edu/cs/courses/syllabi/1950.pdf
+19. doc_01114.txt  score=0.1287  https://www.memphis.edu/history/undergraduate/ba_history.php
+20. doc_09526.txt  score=0.1272  https://www.memphis.edu/cs/courses/syllabi/4019.pdf
+21. doc_07084.txt  score=0.1206  https://libguides.memphis.edu/ai
+22. doc_01012.txt  score=0.1187  https://www.memphis.edu/english/undergraduates/first_year_writing/fyw_resources.php
+23. doc_09520.txt  score=0.1179  https://www.memphis.edu/cs/courses/syllabi/3150.pdf
+24. doc_02077.txt  score=0.1098  https://www.memphis.edu/fcbe/resources/education-abroad.php
+25. doc_00843.txt  score=0.1079  https://www.memphis.edu/research/researchers/compliance/responsibleconductofresearch.php
+============================================================
+q4: Learner Data Institute
+ 1. doc_09319.txt  score=0.2253  https://www.memphis.edu/cs/news_and_events/news/2020_memphis_data.php
+ 2. doc_00606.txt  score=0.2155  https://www.memphis.edu/uofmglobal/degrees/graduate/graduate-computing.php
+ 3. doc_04187.txt  score=0.2146  https://www.memphis.edu/fedex/research/data_science/datascience.php
+ 4. doc_01592.txt  score=0.2131  https://www.memphis.edu/datascience/
+ 5. doc_09502.txt  score=0.2060  https://www.memphis.edu/cs/pdfs/2021_flyer_grad_cert_ds.pdf
+ 6. doc_00094.txt  score=0.2040  https://www.memphis.edu/bioinformatics/index.php
+ 7. doc_09495.txt  score=0.1962  https://www.memphis.edu/cs/outreach/ds_workshops.php
+ 8. doc_01325.txt  score=0.1949  https://www.memphis.edu/cs/programs/grad_cert_data_science.php
+ 9. doc_04615.txt  score=0.1946  https://www.memphis.edu/uofmglobal/degrees/graduate/certificate-data-science.php
+10. doc_09372.txt  score=0.1897  https://www.memphis.edu/cs/news_and_events/news/2017_python_workshop.php
+11. doc_09615.txt  score=0.1881  https://catalog.memphis.edu/preview_course_nopop.php?catoid=34&coid=246981
+12. doc_09651.txt  score=0.1880  https://catalog.memphis.edu/preview_course_nopop.php?catoid=33&coid=238497
+13. doc_09689.txt  score=0.1880  https://catalog.memphis.edu/preview_course_nopop.php?catoid=30&coid=213766
+14. doc_09892.txt  score=0.1874  https://catalog.memphis.edu/preview_course_nopop.php?catoid=14&coid=94123
+15. doc_09851.txt  score=0.1868  https://catalog.memphis.edu/preview_course_nopop.php?catoid=17&coid=114751
+16. doc_09731.txt  score=0.1864  https://catalog.memphis.edu/preview_course_nopop.php?catoid=26&coid=188968
+17. doc_03664.txt  score=0.1860  https://www.memphis.edu/its/about/data-admin-services.php
+18. doc_00032.txt  score=0.1856  https://www.memphis.edu/oir/index.php
+19. doc_09768.txt  score=0.1854  https://catalog.memphis.edu/preview_course_nopop.php?catoid=22&coid=155934
+20. doc_09357.txt  score=0.1807  https://www.memphis.edu/cs/news_and_events/news/2018_data_science_workshops.php
+21. doc_09423.txt  score=0.1792  https://www.memphis.edu/cs/news_and_events/news/2016_python_workshop.php
+22. doc_09299.txt  score=0.1751  https://www.memphis.edu/cs/news_and_events/news/2020_python_workshops_virtual.php
+23. doc_00888.txt  score=0.1746  https://www.memphis.edu/oir/about/index.php
+24. doc_04297.txt  score=0.1744  https://www.memphis.edu/datascience/admissions/index.php
+25. doc_09510.txt  score=0.1721  https://www.memphis.edu/cs/courses/online.php
+============================================================
+q5: International student office
+ 1. doc_06257.txt  score=0.1676  https://www.memphis.edu/iss/international_admissions/index.php
+ 2. doc_06142.txt  score=0.1646  https://www.memphis.edu/iss/new_international_students/arriving_to_memphis.php
+ 3. doc_06258.txt  score=0.1587  https://www.memphis.edu/iss/new_international_students/index.php
+ 4. doc_01135.txt  score=0.1565  https://www.memphis.edu/intl/news/index.php
+ 5. doc_06140.txt  score=0.1548  https://www.memphis.edu/iss/current_international_students/scholarships.php
+ 6. doc_03938.txt  score=0.1468  https://www.memphis.edu/cies/donate/index.php
+ 7. doc_06260.txt  score=0.1408  https://www.memphis.edu/iss/resources/index.php
+ 8. doc_01143.txt  score=0.1402  https://www.memphis.edu/intl/contact.php
+ 9. doc_03747.txt  score=0.1394  https://www.memphis.edu/audit/newsletter.php
+10. doc_06259.txt  score=0.1385  https://www.memphis.edu/iss/current_international_students/index.php
+11. doc_09365.txt  score=0.1371  https://www.memphis.edu/cs/news_and_events/news/2018_study_international.php
+12. doc_03936.txt  score=0.1366  https://www.memphis.edu/cies/resources/index.php
+13. doc_00349.txt  score=0.1361  https://www.memphis.edu/intl/index.php
+14. doc_03719.txt  score=0.1351  https://www.memphis.edu/fin/depts.php
+15. doc_00765.txt  score=0.1348  https://www.memphis.edu/iss/
+16. doc_00002.txt  score=0.1345  https://www.memphis.edu/search/
+17. doc_04112.txt  score=0.1332  https://www.memphis.edu/studentemployment/policy.php
+18. doc_04017.txt  score=0.1328  https://www.memphis.edu/iei/iei_students.php
+19. doc_02156.txt  score=0.1326  https://www.memphis.edu/fcbegrad/student_resources/admissions.php
+20. doc_02640.txt  score=0.1324  https://www.memphis.edu/conferences/contactus/index.php
+21. doc_02994.txt  score=0.1322  https://www.memphis.edu/nso/register/schedule.php
+22. doc_03049.txt  score=0.1309  https://www.memphis.edu/planning/future.php
+23. doc_01134.txt  score=0.1305  https://www.memphis.edu/intl/people/index.php
+24. doc_03935.txt  score=0.1302  https://www.memphis.edu/cies/programs/index.php
+25. doc_08556.txt  score=0.1301  https://www.memphis.edu/intl/career-opportunities/university-resources.php
+============================================================
+q6: Computer Science admissions
+ 1. doc_07216.txt  score=0.3434  https://digitalcommons.memphis.edu/cas-cs/
+ 2. doc_09471.txt  score=0.2802  https://www.memphis.edu/cs/financial_aid/index.php
+ 3. doc_01326.txt  score=0.2743  https://www.memphis.edu/cs/programs/online.php
+ 4. doc_07270.txt  score=0.2664  https://digitalcommons.memphis.edu/electrical-computer-engineering/
+ 5. doc_00100.txt  score=0.2512  https://www.memphis.edu/cs/programs/ms_computer_science.php
+ 6. doc_01317.txt  score=0.2507  https://www.memphis.edu/cs/future_students/index.php
+ 7. doc_05706.txt  score=0.2452  https://catalog.memphis.edu/preview_entity.php?catoid=34&ent_oid=1997&returnto=2106
+ 8. doc_09297.txt  score=0.2436  https://www.memphis.edu/cs/news_and_events/news/2021_nsf_cs_ed.php
+ 9. doc_00099.txt  score=0.2430  https://www.memphis.edu/cs/programs/phd_computer_science.php
+10. doc_09248.txt  score=0.2394  https://www.memphis.edu/cs/news_and_events/colloquium.php
+11. doc_01327.txt  score=0.2331  https://www.memphis.edu/cs/career_opportunities/index.php
+12. doc_02238.txt  score=0.2322  https://www.memphis.edu/eece/programs/cpe.php
+13. doc_09373.txt  score=0.2254  https://www.memphis.edu/cs/news_and_events/news/2017_instructor.php
+14. doc_00071.txt  score=0.2245  https://www.memphis.edu/cs/programs/index.php
+15. doc_01329.txt  score=0.2229  https://www.memphis.edu/cs/contact/index.php
+16. doc_09360.txt  score=0.2228  https://www.memphis.edu/cs/news_and_events/news/2018_newsletter_spring.php
+17. doc_09236.txt  score=0.2214  https://www.memphis.edu/cs/about/rankings.php
+18. doc_09300.txt  score=0.2189  https://www.memphis.edu/cs/news_and_events/news/2020_cfia_research_asst_prof.php
+19. doc_09510.txt  score=0.2178  https://www.memphis.edu/cs/courses/online.php
+20. doc_00072.txt  score=0.2160  https://www.memphis.edu/cs/programs/bs_conc_cyber_security.php
+21. doc_09562.txt  score=0.2152  https://www.memphis.edu/cs/cs_capstone/spring_25_project_pages/showcase.php
+22. doc_09446.txt  score=0.2138  https://www.memphis.edu/cs/news_and_events/news/2016_newsletter_fall_2015.php
+23. doc_09434.txt  score=0.2135  https://www.memphis.edu/cs/news_and_events/news/2016_newsletter_spring_2016.php
+24. doc_09369.txt  score=0.2133  https://www.memphis.edu/cs/news_and_events/news/2018_newsletter_winter.php
+25. doc_09486.txt  score=0.2128  https://www.memphis.edu/cs/people/faculty_pages/kathryn-bridson.php
+============================================================
+q7: What is the mascot of the University of Memphis?
+ 1. doc_00505.txt  score=0.1082  https://www.memphis.edu/about/umhistory.php
+ 2. doc_02893.txt  score=0.0844  https://www.memphis.edu/scheidtcenter/about/index.php
+ 3. doc_04316.txt  score=0.0631  https://www.memphis.edu/umparents/resources/voc.php
+ 4. doc_00504.txt  score=0.0432  https://www.memphis.edu/archive/centennial-uofm_centennial_news-university_of_memphis.pdf
+ 5. doc_00002.txt  score=0.0395  https://www.memphis.edu/search/
+ 6. doc_07858.txt  score=0.0359  https://www.memphis.edu/uofmmagazine/publications/2023/index.php
+ 7. doc_06854.txt  score=0.0358  https://www.memphis.edu/artsandhealth/events/index.php
+ 8. doc_07595.txt  score=0.0354  https://digitalcommons.memphis.edu/speccoll-ua-msu_um_mag/
+ 9. doc_03343.txt  score=0.0353  https://www.memphis.edu/universityschools/calendar/index.php
+10. doc_07859.txt  score=0.0348  https://www.memphis.edu/uofmmagazine/publications/2022/index.php
+11. doc_03921.txt  score=0.0345  https://www.memphis.edu/careerservices/events/calendar.php
+12. doc_03603.txt  score=0.0343  https://www.memphis.edu/accounting/links.php
+13. doc_03049.txt  score=0.0343  https://www.memphis.edu/planning/future.php
+14. doc_07861.txt  score=0.0343  https://www.memphis.edu/uofmmagazine/publications/2020/index.php
+15. doc_01307.txt  score=0.0342  https://www.memphis.edu/earthsciences/apply_here.php
+16. doc_02458.txt  score=0.0340  https://www.memphis.edu/financialaid/contact/index.php
+17. doc_02128.txt  score=0.0338  https://www.memphis.edu/fcbe/calendar/index.php
+18. doc_02640.txt  score=0.0337  https://www.memphis.edu/conferences/contactus/index.php
+19. doc_02878.txt  score=0.0336  https://www.memphis.edu/psi/events/index.php
+20. doc_04033.txt  score=0.0335  https://www.memphis.edu/fellowships/workshops/index.php
+21. doc_07862.txt  score=0.0334  https://www.memphis.edu/uofmmagazine/publications/2019/index.php
+22. doc_08531.txt  score=0.0333  https://www.memphis.edu/history/newsletter/pdfs/newsletter2012feb.pdf
+23. doc_01135.txt  score=0.0332  https://www.memphis.edu/intl/news/index.php
+24. doc_03600.txt  score=0.0332  https://www.memphis.edu/accounting/areas.php
+25. doc_04208.txt  score=0.0332  https://www.memphis.edu/ieaaa/institutional_effectiveness/
+============================================================
+q8: College of Arts and Sciences Dean
+ 1. doc_03323.txt  score=0.2811  https://www.memphis.edu/supportcas/dean-enrichment-fund/index.php
+ 2. doc_09394.txt  score=0.1978  https://www.memphis.edu/cs/news_and_events/news/2017_rush_deans_award.php
+ 3. doc_03019.txt  score=0.1950  https://www.memphis.edu/cas/about/index.php
+ 4. doc_03325.txt  score=0.1889  https://www.memphis.edu/supportcas/contact.php
+ 5. doc_00368.txt  score=0.1865  https://www.memphis.edu/supportcas/index.php
+ 6. doc_03712.txt  score=0.1843  https://www.memphis.edu/registrar/faculty/authsig.php
+ 7. doc_03290.txt  score=0.1819  https://www.memphis.edu/cas/dean-contact.php
+ 8. doc_02547.txt  score=0.1788  https://www.memphis.edu/aa/directory/index.php
+ 9. doc_02773.txt  score=0.1684  https://www.memphis.edu/law/registrar/academic-regulations.php
+10. doc_09292.txt  score=0.1608  https://www.memphis.edu/cs/news_and_events/news/2021_smothers_cas_award.php
+11. doc_06236.txt  score=0.1607  https://www.memphis.edu/law/giving-and-support/strategic-initiative.php
+12. doc_03321.txt  score=0.1592  https://www.memphis.edu/supportcas/student-support/index.php
+13. doc_01629.txt  score=0.1550  https://www.memphis.edu/artanddesign/news/index.php
+14. doc_03322.txt  score=0.1541  https://www.memphis.edu/supportcas/faculty-support/index.php
+15. doc_00461.txt  score=0.1538  https://www.memphis.edu/deanofstudents/index.php
+16. doc_07915.txt  score=0.1527  https://www.memphis.edu/cas/photos.php
+17. doc_06373.txt  score=0.1502  https://www.memphis.edu/hr/pdf/fac_status_change_form.pdf
+18. doc_02463.txt  score=0.1487  https://www.memphis.edu/aa/about/
+19. doc_02955.txt  score=0.1480  https://www.memphis.edu/uuc/members/index.php
+20. doc_02216.txt  score=0.1476  https://www.memphis.edu/herff/departments/kirbi-robinson-bio.php
+21. doc_02425.txt  score=0.1450  https://www.memphis.edu/publichealth/about/contact.php
+22. doc_06190.txt  score=0.1448  https://www.memphis.edu/law/faculty-staff/strickland.php
+23. doc_09398.txt  score=0.1404  https://www.memphis.edu/cs/news_and_events/news/2017_malasri_dta.php
+24. doc_02692.txt  score=0.1394  https://www.memphis.edu/accolades/index.php
+25. doc_04284.txt  score=0.1392  https://www.memphis.edu/deanofstudents/crisis/housingsearch.php
+============================================================
+q9: Guidelines for Generative AI use for learning
+ 1. doc_07155.txt  score=0.3821  https://www.memphis.edu/um3d/resources/genairesources.php
+ 2. doc_07084.txt  score=0.2467  https://libguides.memphis.edu/ai
+ 3. doc_07157.txt  score=0.2376  https://www.memphis.edu/um3d/course_catalog/index.php
+ 4. doc_00907.txt  score=0.2316  https://memphis.edu/um3d/
+ 5. doc_09275.txt  score=0.2161  https://www.memphis.edu/cs/people/faculty_pages/vinhthuy-phan.php
+ 6. doc_07988.txt  score=0.2148  https://www.memphis.edu/um3d/resources/aicommunity.php
+ 7. doc_07337.txt  score=0.2021  https://digitalcommons.memphis.edu/research-computing-seminar-series/
+ 8. doc_02480.txt  score=0.1922  https://www.memphis.edu/law/events/ai_week.php
+ 9. doc_06465.txt  score=0.1907  https://www.memphis.edu/mediaroom/releases/2023/september/ai-study-by-uofm-dr-j-elliot-casal.php
+10. doc_09546.txt  score=0.1870  https://www.memphis.edu/cs/courses/syllabi/4745.pdf
+11. doc_07993.txt  score=0.1802  https://www.memphis.edu/english/pdfs/community-page-pdfs/workshop-presentations-2024/compose-yourself-nov-5-2024.pdf
+12. doc_07154.txt  score=0.1777  https://www.memphis.edu/um3d/instructionalsupport/index.php
+13. doc_06789.txt  score=0.1688  https://www.memphis.edu/fedex/events/ai_security_conference.php
+14. doc_07314.txt  score=0.1686  https://digitalcommons.memphis.edu/oer-presentations/
+15. doc_08109.txt  score=0.1663  https://www.memphis.edu/aiforall/courses.php
+16. doc_06721.txt  score=0.1630  https://www.memphis.edu/fedex/research/certain.php
+17. doc_07913.txt  score=0.1567  https://www.memphis.edu/english/people/staff/emily-gillo.php
+18. doc_06792.txt  score=0.1567  https://www.memphis.edu/cfia/ai_enhanced_iot_security_workshop.pdf
+19. doc_07939.txt  score=0.1553  https://www.memphis.edu/english/people/comp_studies/shiva-mainaly.php
+20. doc_07991.txt  score=0.1533  https://www.memphis.edu/english/pdfs/community-page-pdfs/workshop-presentations-2025/talbot-summer-2025-student-perspective.pdf
+21. doc_05031.txt  score=0.1379  https://catalog.memphis.edu/preview_program.php?catoid=34&poid=14960&returnto=2099
+22. doc_05179.txt  score=0.1366  https://catalog.memphis.edu/preview_program.php?catoid=34&poid=14960&returnto=2186
+23. doc_05281.txt  score=0.1363  https://catalog.memphis.edu/preview_program.php?catoid=34&poid=14960&returnto=2181
+24. doc_08046.txt  score=0.1297  https://www.memphis.edu/english/pdfs/course-descriptions-pdfs/spring_2026/3327-britt.pdf
+25. doc_09489.txt  score=0.1294  https://www.memphis.edu/cs/people/faculty_pages/haomiao-ni.php
+============================================================
+q10: to be or not to be

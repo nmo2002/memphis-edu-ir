@@ -1,0 +1,901 @@
+qid,rank,doc_id,score,body_hits,body_terms,url_hits,url_terms,body_pct,url_pct,contains_all,bigram_hit,window_hit,relevant,url
+q1,1,doc_09319.txt,0.1812,3,"['center', 'data', 'scienc']",1,"['data']",75.0,25.0,0,1,0,1,https://www.memphis.edu/cs/news_and_events/news/2020_memphis_data.php
+q1,2,doc_04201.txt,0.1728,4,"['center', 'data', 'director', 'scienc']",0,"[]",100.0,0.0,1,1,0,1,https://www.memphis.edu/fedex/research/cast/leadership.php
+q1,3,doc_04187.txt,0.1708,3,"['center', 'data', 'scienc']",1,"['data']",75.0,25.0,0,1,0,1,https://www.memphis.edu/fedex/research/data_science/datascience.php
+q1,4,doc_01592.txt,0.1705,3,"['center', 'data', 'scienc']",0,"[]",75.0,0.0,0,1,0,1,https://www.memphis.edu/datascience/
+q1,5,doc_09502.txt,0.1698,2,"['data', 'scienc']",0,"[]",50.0,0.0,0,1,0,1,https://www.memphis.edu/cs/pdfs/2021_flyer_grad_cert_ds.pdf
+q1,6,doc_09475.txt,0.1659,3,"['center', 'director', 'scienc']",0,"[]",75.0,0.0,0,0,0,0,https://www.memphis.edu/cs/research/research_groups.php
+q1,7,doc_03185.txt,0.1640,3,"['center', 'director', 'scienc']",0,"[]",75.0,0.0,0,0,0,0,https://www.memphis.edu/indium/leadership/
+q1,8,doc_00094.txt,0.1624,3,"['center', 'data', 'scienc']",0,"[]",75.0,0.0,0,1,0,1,https://www.memphis.edu/bioinformatics/index.php
+q1,9,doc_00606.txt,0.1617,2,"['data', 'scienc']",0,"[]",50.0,0.0,0,1,0,1,https://www.memphis.edu/uofmglobal/degrees/graduate/graduate-computing.php
+q1,10,doc_01325.txt,0.1608,3,"['center', 'data', 'scienc']",1,"['data']",75.0,25.0,0,1,0,1,https://www.memphis.edu/cs/programs/grad_cert_data_science.php
+q1,11,doc_09495.txt,0.1603,3,"['center', 'data', 'scienc']",0,"[]",75.0,0.0,0,1,0,1,https://www.memphis.edu/cs/outreach/ds_workshops.php
+q1,12,doc_09372.txt,0.1593,3,"['center', 'data', 'scienc']",0,"[]",75.0,0.0,0,1,0,1,https://www.memphis.edu/cs/news_and_events/news/2017_python_workshop.php
+q1,13,doc_00292.txt,0.1565,4,"['center', 'data', 'director', 'scienc']",0,"[]",100.0,0.0,1,0,0,1,https://www.memphis.edu/psi/index.php
+q1,14,doc_06517.txt,0.1547,4,"['center', 'data', 'director', 'scienc']",0,"[]",100.0,0.0,1,0,0,1,https://www.memphis.edu/mediaroom/releases/2020/august/ccre.php
+q1,15,doc_09615.txt,0.1541,3,"['center', 'data', 'scienc']",0,"[]",75.0,0.0,0,1,0,1,https://catalog.memphis.edu/preview_course_nopop.php?catoid=34&coid=246981
+q1,16,doc_09651.txt,0.1541,3,"['center', 'data', 'scienc']",0,"[]",75.0,0.0,0,1,0,1,https://catalog.memphis.edu/preview_course_nopop.php?catoid=33&coid=238497
+q1,17,doc_09689.txt,0.1541,3,"['center', 'data', 'scienc']",0,"[]",75.0,0.0,0,1,0,1,https://catalog.memphis.edu/preview_course_nopop.php?catoid=30&coid=213766
+q1,18,doc_09851.txt,0.1531,3,"['center', 'data', 'scienc']",0,"[]",75.0,0.0,0,1,0,1,https://catalog.memphis.edu/preview_course_nopop.php?catoid=17&coid=114751
+q1,19,doc_09299.txt,0.1528,3,"['center', 'data', 'scienc']",0,"[]",75.0,0.0,0,1,0,1,https://www.memphis.edu/cs/news_and_events/news/2020_python_workshops_virtual.php
+q1,20,doc_09731.txt,0.1528,3,"['center', 'data', 'scienc']",0,"[]",75.0,0.0,0,1,0,1,https://catalog.memphis.edu/preview_course_nopop.php?catoid=26&coid=188968
+q1,21,doc_09768.txt,0.1519,3,"['center', 'data', 'scienc']",0,"[]",75.0,0.0,0,1,0,1,https://catalog.memphis.edu/preview_course_nopop.php?catoid=22&coid=155934
+q1,22,doc_09892.txt,0.1517,3,"['center', 'data', 'scienc']",0,"[]",75.0,0.0,0,1,0,1,https://catalog.memphis.edu/preview_course_nopop.php?catoid=14&coid=94123
+q1,23,doc_06715.txt,0.1517,3,"['center', 'data', 'director']",0,"[]",75.0,0.0,0,0,0,0,https://www.memphis.edu/research/researchers/proposal/cayuse_access_roles_and_permissions.pdf
+q1,24,doc_04615.txt,0.1507,2,"['data', 'scienc']",1,"['data']",50.0,25.0,0,1,0,1,https://www.memphis.edu/uofmglobal/degrees/graduate/certificate-data-science.php
+q1,25,doc_01326.txt,0.1501,3,"['center', 'data', 'scienc']",0,"[]",75.0,0.0,0,1,0,1,https://www.memphis.edu/cs/programs/online.php
+q1,26,doc_09423.txt,0.1488,3,"['center', 'data', 'scienc']",0,"[]",75.0,0.0,0,1,0,1,https://www.memphis.edu/cs/news_and_events/news/2016_python_workshop.php
+q1,27,doc_06695.txt,0.1484,3,"['center', 'data', 'director']",0,"[]",75.0,0.0,0,0,0,0,https://www.memphis.edu/research/researchers/compliance/irb/hsdata.php
+q1,28,doc_06768.txt,0.1482,4,"['center', 'data', 'director', 'scienc']",0,"[]",100.0,0.0,1,1,0,1,https://www.memphis.edu/ccre/people/index.php
+q1,29,doc_09357.txt,0.1469,3,"['center', 'data', 'scienc']",1,"['data']",75.0,25.0,0,1,0,1,https://www.memphis.edu/cs/news_and_events/news/2018_data_science_workshops.php
+q1,30,doc_09510.txt,0.1411,3,"['center', 'data', 'scienc']",0,"[]",75.0,0.0,0,1,0,1,https://www.memphis.edu/cs/courses/online.php
+q1,31,doc_03199.txt,0.1402,3,"['center', 'director', 'scienc']",0,"[]",75.0,0.0,0,0,0,0,https://www.memphis.edu/isc/graduate-certificates.php
+q1,32,doc_00838.txt,0.1391,3,"['center', 'data', 'director']",0,"[]",75.0,0.0,0,0,0,0,https://www.memphis.edu/research/researchers/compliance/researchdatasecurity.php
+q1,33,doc_01134.txt,0.1385,3,"['center', 'director', 'scienc']",0,"[]",75.0,0.0,0,0,0,0,https://www.memphis.edu/intl/people/index.php
+q1,34,doc_03198.txt,0.1384,4,"['center', 'data', 'director', 'scienc']",0,"[]",100.0,0.0,1,1,0,1,https://www.memphis.edu/isc/academic-programs.php
+q1,35,doc_09393.txt,0.1378,4,"['center', 'data', 'director', 'scienc']",0,"[]",100.0,0.0,1,0,0,1,https://www.memphis.edu/cs/news_and_events/news/2017_cfia_local24.php
+q1,36,doc_03201.txt,0.1372,4,"['center', 'data', 'director', 'scienc']",0,"[]",100.0,0.0,1,1,0,1,https://www.memphis.edu/isc/contact.php
+q1,37,doc_09302.txt,0.1367,3,"['center', 'director', 'scienc']",0,"[]",75.0,0.0,0,0,0,0,https://www.memphis.edu/cs/news_and_events/news/2020_lee_usm.php
+q1,38,doc_03693.txt,0.1366,4,"['center', 'data', 'director', 'scienc']",0,"[]",100.0,0.0,1,0,0,1,https://www.memphis.edu/hr/staff.php
+q1,39,doc_04297.txt,0.1360,3,"['center', 'data', 'scienc']",0,"[]",75.0,0.0,0,1,0,1,https://www.memphis.edu/datascience/admissions/index.php
+q1,40,doc_09350.txt,0.1359,4,"['center', 'data', 'director', 'scienc']",0,"[]",100.0,0.0,1,0,0,1,https://www.memphis.edu/cs/news_and_events/news/2018_dasgupta_mit_workshop.php
+q1,41,doc_00071.txt,0.1330,3,"['center', 'data', 'scienc']",0,"[]",75.0,0.0,0,1,0,1,https://www.memphis.edu/cs/programs/index.php
+q1,42,doc_04754.txt,0.1330,3,"['center', 'data', 'scienc']",0,"[]",75.0,0.0,0,0,0,0,https://catalog.memphis.edu/preview_course_nopop.php?catoid=34&coid=247336
+q1,43,doc_03031.txt,0.1321,3,"['center', 'data', 'scienc']",0,"[]",75.0,0.0,0,1,0,1,https://www.memphis.edu/cas/departments/divisions.php
+q1,44,doc_02955.txt,0.1298,4,"['center', 'data', 'director', 'scienc']",0,"[]",100.0,0.0,1,0,0,1,https://www.memphis.edu/uuc/members/index.php
+q1,45,doc_01372.txt,0.1292,4,"['center', 'data', 'director', 'scienc']",0,"[]",100.0,0.0,1,1,0,1,https://www.memphis.edu/msci/ugrad/index.php
+q1,46,doc_04502.txt,0.1289,2,"['data', 'scienc']",0,"[]",50.0,0.0,0,1,0,1,https://www.memphis.edu/uofmglobal/degrees/graduate/graduate-stem.php
+q1,47,doc_08015.txt,0.1247,1,"['director']",0,"[]",25.0,0.0,0,0,0,0,https://www.memphis.edu/english/pdfs/honors-pdfs/honors-thesis-accept-2020-fillable.pdf
+q1,48,doc_09275.txt,0.1228,3,"['center', 'data', 'scienc']",0,"[]",75.0,0.0,0,1,0,1,https://www.memphis.edu/cs/people/faculty_pages/vinhthuy-phan.php
+q1,49,doc_01394.txt,0.1228,3,"['center', 'director', 'scienc']",0,"[]",75.0,0.0,0,0,0,0,https://www.memphis.edu/envr/contact.php
+q1,50,doc_06339.txt,0.1224,2,"['data', 'director']",0,"[]",50.0,0.0,0,0,0,0,https://www.memphis.edu/cpd/pdf/projectapproval.pdf
+q1,51,doc_06818.txt,0.1219,4,"['center', 'data', 'director', 'scienc']",0,"[]",100.0,0.0,1,0,0,1,https://www.memphis.edu/crep/staff/bios/current/zoblotsky.php
+q1,52,doc_09240.txt,0.1218,4,"['center', 'data', 'director', 'scienc']",0,"[]",100.0,0.0,1,1,0,1,https://www.memphis.edu/cs/people/faculty_pages/santosh-kumar.php
+q1,53,doc_09274.txt,0.1217,4,"['center', 'data', 'director', 'scienc']",0,"[]",100.0,0.0,1,0,0,1,https://www.memphis.edu/cs/news_and_events/news/2022_phan_edm.php
+q1,54,doc_08627.txt,0.1215,2,"['center', 'director']",0,"[]",50.0,0.0,0,0,0,0,https://www.memphis.edu/govschool/contact.php
+q1,55,doc_03664.txt,0.1213,2,"['center', 'data']",1,"['data']",50.0,25.0,0,0,0,0,https://www.memphis.edu/its/about/data-admin-services.php
+q1,56,doc_08617.txt,0.1210,4,"['center', 'data', 'director', 'scienc']",0,"[]",100.0,0.0,1,0,0,1,https://catalog.memphis.edu/preview_course_nopop.php?catoid=26&coid=185439
+q1,57,doc_03923.txt,0.1206,3,"['center', 'director', 'scienc']",0,"[]",75.0,0.0,0,0,0,0,https://www.memphis.edu/careerservices/contact.php
+q1,58,doc_03200.txt,0.1205,2,"['center', 'director']",0,"[]",50.0,0.0,0,0,0,0,https://www.memphis.edu/isc/centers-institutes.php
+q1,59,doc_01464.txt,0.1199,3,"['center', 'director', 'scienc']",0,"[]",75.0,0.0,0,0,0,0,https://www.memphis.edu/polisci/graduate/thesis_policy.php
+q1,60,doc_05706.txt,0.1197,3,"['center', 'data', 'scienc']",0,"[]",75.0,0.0,0,1,0,1,https://catalog.memphis.edu/preview_entity.php?catoid=34&ent_oid=1997&returnto=2106
+q1,61,doc_03479.txt,0.1191,3,"['center', 'data', 'director']",0,"[]",75.0,0.0,0,0,0,0,https://www.memphis.edu/mlche/policies/index.php
+q1,62,doc_04256.txt,0.1181,1,"['director']",0,"[]",25.0,0.0,0,0,0,0,https://www.memphis.edu/police/pdf/securityreq.pdf
+q1,63,doc_02420.txt,0.1181,4,"['center', 'data', 'director', 'scienc']",0,"[]",100.0,0.0,1,1,0,1,https://www.memphis.edu/publichealth/programs/archive/gradcert-ha.php
+q1,64,doc_04767.txt,0.1176,3,"['center', 'director', 'scienc']",0,"[]",75.0,0.0,0,0,0,0,https://catalog.memphis.edu/preview_course_nopop.php?catoid=34&coid=244046
+q1,65,doc_09250.txt,0.1172,3,"['center', 'director', 'scienc']",0,"[]",75.0,0.0,0,1,0,1,https://www.memphis.edu/cs/news_and_events/news/2024_cfia_training_grant.php
+q1,66,doc_09245.txt,0.1172,4,"['center', 'data', 'director', 'scienc']",0,"[]",100.0,0.0,1,1,0,1,https://www.memphis.edu/cs/people/faculty_pages/max-garzon.php
+q1,67,doc_04564.txt,0.1170,2,"['director', 'scienc']",0,"[]",50.0,0.0,0,0,0,0,https://www.memphis.edu/uofmglobal/degrees/graduate/edd-instructional-design-technology.php
+q1,68,doc_06739.txt,0.1167,3,"['center', 'director', 'scienc']",0,"[]",75.0,0.0,0,0,0,0,https://www.memphis.edu/foodandagriculture/contact/contact.php
+q1,69,doc_09503.txt,0.1161,3,"['center', 'data', 'scienc']",0,"[]",75.0,0.0,0,1,0,1,https://catalog.memphis.edu/preview_program.php?catoid=35&poid=14488&returnto=2233
+q1,70,doc_02364.txt,0.1159,4,"['center', 'data', 'director', 'scienc']",0,"[]",100.0,0.0,1,0,0,1,https://www.memphis.edu/csd/about/index.php
+q1,71,doc_08632.txt,0.1157,1,"['director']",0,"[]",25.0,0.0,0,0,0,0,https://www.memphis.edu/aaas/pdfs/independent_study_enrollment.pdf
+q1,72,doc_09260.txt,0.1147,3,"['center', 'director', 'scienc']",0,"[]",75.0,0.0,0,0,0,0,https://www.memphis.edu/cs/news_and_events/news/2023_cfia_fema_dhs.php
+q1,73,doc_05763.txt,0.1147,3,"['center', 'data', 'scienc']",0,"[]",75.0,0.0,0,1,0,1,https://catalog.memphis.edu/preview_program.php?catoid=34&poid=14190&returnto=2106
+q1,74,doc_01320.txt,0.1147,4,"['center', 'data', 'director', 'scienc']",0,"[]",100.0,0.0,1,1,0,1,https://www.memphis.edu/cs/people/index.php
+q1,75,doc_04956.txt,0.1141,3,"['center', 'data', 'scienc']",0,"[]",75.0,0.0,0,1,0,1,https://catalog.memphis.edu/preview_program.php?catoid=34&poid=14190&returnto=2099
+q1,76,doc_09256.txt,0.1140,4,"['center', 'data', 'director', 'scienc']",0,"[]",100.0,0.0,1,1,0,1,https://www.memphis.edu/cs/news_and_events/news/2024_kumar_nih_ai_wearables.php
+q1,77,doc_05452.txt,0.1139,3,"['center', 'data', 'scienc']",0,"[]",75.0,0.0,0,1,0,1,https://catalog.memphis.edu/preview_program.php?catoid=34&poid=14190&returnto=2181
+q1,78,doc_09507.txt,0.1139,3,"['center', 'data', 'scienc']",0,"[]",75.0,0.0,0,1,0,1,https://www.memphis.edu/cs/courses/graduate.php
+q1,79,doc_03325.txt,0.1138,3,"['center', 'director', 'scienc']",0,"[]",75.0,0.0,0,0,0,0,https://www.memphis.edu/supportcas/contact.php
+q1,80,doc_01143.txt,0.1127,2,"['center', 'director']",0,"[]",50.0,0.0,0,0,0,0,https://www.memphis.edu/intl/contact.php
+q1,81,doc_06834.txt,0.1126,2,"['center', 'director']",0,"[]",50.0,0.0,0,0,0,0,https://www.memphis.edu/ctier/contact_us/index.php
+q1,82,doc_06535.txt,0.1123,3,"['center', 'data', 'scienc']",0,"[]",75.0,0.0,0,1,0,1,https://www.memphis.edu/mediaroom/releases/2020/january/olneygrant.php
+q1,83,doc_09318.txt,0.1120,3,"['center', 'data', 'scienc']",0,"[]",75.0,0.0,0,1,0,1,https://www.memphis.edu/cs/news_and_events/news/2020_rus_fleming_nsf_iuse.php
+q1,84,doc_09033.txt,0.1120,3,"['center', 'director', 'scienc']",0,"[]",75.0,0.0,0,0,0,0,https://www.memphis.edu/biology/people/faculty/jennifer-benford.php
+q1,85,doc_01328.txt,0.1118,3,"['center', 'data', 'scienc']",0,"[]",75.0,0.0,0,1,0,1,https://www.memphis.edu/cs/courses/index.php
+q1,86,doc_00032.txt,0.1117,2,"['center', 'data']",0,"[]",50.0,0.0,0,0,0,0,https://www.memphis.edu/oir/index.php
+q1,87,doc_01364.txt,0.1110,2,"['data', 'scienc']",1,"['data']",50.0,25.0,0,1,0,1,https://www.memphis.edu/cs/pdfs/forms_ug_flowchart_data_f25.pdf
+q1,88,doc_01305.txt,0.1098,4,"['center', 'data', 'director', 'scienc']",0,"[]",100.0,0.0,1,0,0,1,https://www.memphis.edu/earthsciences/programs/sage.php
+q1,89,doc_09262.txt,0.1094,3,"['center', 'data', 'scienc']",0,"[]",75.0,0.0,0,0,0,0,https://www.memphis.edu/cs/news_and_events/news/2023_papadopoulos_pimawat.php
+q1,90,doc_00889.txt,0.1090,3,"['center', 'data', 'director']",0,"[]",75.0,0.0,0,0,0,0,https://www.memphis.edu/oir/about/staff.php
+q1,91,doc_09837.txt,0.1081,3,"['center', 'data', 'scienc']",0,"[]",75.0,0.0,0,0,0,0,https://catalog.memphis.edu/preview_course_nopop.php?catoid=17&coid=110858
+q1,92,doc_00888.txt,0.1081,2,"['center', 'data']",0,"[]",50.0,0.0,0,0,0,0,https://www.memphis.edu/oir/about/index.php
+q1,93,doc_09298.txt,0.1080,3,"['center', 'director', 'scienc']",0,"[]",75.0,0.0,0,0,0,0,https://www.memphis.edu/cs/news_and_events/news/2020_dasgupta_innovate_it.php
+q1,94,doc_09718.txt,0.1076,3,"['center', 'data', 'scienc']",0,"[]",75.0,0.0,0,0,0,0,https://catalog.memphis.edu/preview_course_nopop.php?catoid=26&coid=185082
+q1,95,doc_02416.txt,0.1076,3,"['center', 'data', 'scienc']",0,"[]",75.0,0.0,0,1,0,1,https://www.memphis.edu/publichealth/programs/archive/ms-biostat-dsph.php
+q1,96,doc_05895.txt,0.1074,4,"['center', 'data', 'director', 'scienc']",0,"[]",100.0,0.0,1,1,0,1,https://catalog.memphis.edu/preview_entity.php?catoid=34&ent_oid=2034&returnto=2110
+q1,97,doc_01977.txt,0.1072,3,"['center', 'director', 'scienc']",0,"[]",75.0,0.0,0,0,0,0,https://www.memphis.edu/healthsciences/about/contact.php
+q1,98,doc_09754.txt,0.1071,3,"['center', 'data', 'scienc']",0,"[]",75.0,0.0,0,0,0,0,https://catalog.memphis.edu/preview_course_nopop.php?catoid=22&coid=152048
+q1,99,doc_09281.txt,0.1064,3,"['center', 'director', 'scienc']",0,"[]",75.0,0.0,0,0,0,0,https://www.memphis.edu/cs/news_and_events/news/2022_cae_cd.php
+q1,100,doc_02736.txt,0.1064,3,"['center', 'director', 'scienc']",0,"[]",75.0,0.0,0,1,0,1,https://www.memphis.edu/cs/news_and_events/news/2025_cfia_cae_r.php
+q2,1,doc_07291.txt,0.1701,2,"['president', 'univers']",1,"['president']",100.0,50.0,1,1,1,1,https://digitalcommons.memphis.edu/office-president/
+q2,2,doc_07855.txt,0.1510,2,"['president', 'univers']",0,"[]",100.0,0.0,1,0,0,1,https://www.memphis.edu/uofmmagazine/publications/index.php
+q2,3,doc_07859.txt,0.1327,2,"['president', 'univers']",0,"[]",100.0,0.0,1,0,1,1,https://www.memphis.edu/uofmmagazine/publications/2022/index.php
+q2,4,doc_07861.txt,0.1306,2,"['president', 'univers']",0,"[]",100.0,0.0,1,0,0,1,https://www.memphis.edu/uofmmagazine/publications/2020/index.php
+q2,5,doc_07290.txt,0.1299,2,"['president', 'univers']",0,"[]",100.0,0.0,1,0,1,1,https://digitalcommons.memphis.edu/university-administration/
+q2,6,doc_00002.txt,0.1260,2,"['president', 'univers']",0,"[]",100.0,0.0,1,0,0,1,https://www.memphis.edu/search/
+q2,7,doc_04306.txt,0.1203,2,"['president', 'univers']",1,"['president']",100.0,50.0,1,1,1,1,https://www.memphis.edu/president/contact/staff.php
+q2,8,doc_07856.txt,0.1196,2,"['president', 'univers']",0,"[]",100.0,0.0,1,0,0,1,https://www.memphis.edu/uofmmagazine/resources/index.php
+q2,9,doc_02627.txt,0.1185,2,"['president', 'univers']",1,"['president']",100.0,50.0,1,1,1,1,https://www.memphis.edu/president/student-success/index.php
+q2,10,doc_03343.txt,0.1174,2,"['president', 'univers']",0,"[]",100.0,0.0,1,0,0,1,https://www.memphis.edu/universityschools/calendar/index.php
+q2,11,doc_06854.txt,0.1163,2,"['president', 'univers']",0,"[]",100.0,0.0,1,0,0,1,https://www.memphis.edu/artsandhealth/events/index.php
+q2,12,doc_05655.txt,0.1154,2,"['president', 'univers']",0,"[]",100.0,0.0,1,0,0,1,https://catalog.memphis.edu/content.php?catoid=34&navoid=2146&print
+q2,13,doc_07858.txt,0.1150,2,"['president', 'univers']",0,"[]",100.0,0.0,1,0,0,1,https://www.memphis.edu/uofmmagazine/publications/2023/index.php
+q2,14,doc_00301.txt,0.1141,2,"['president', 'univers']",0,"[]",100.0,0.0,1,0,0,1,https://www.memphis.edu/uuc/index.php
+q2,15,doc_00657.txt,0.1138,2,"['president', 'univers']",0,"[]",100.0,0.0,1,0,0,1,https://catalog.memphis.edu/content.php?catoid=34&navoid=2146
+q2,16,doc_04701.txt,0.1137,2,"['president', 'univers']",0,"[]",100.0,0.0,1,0,0,1,https://catalog.memphis.edu/content.php?catoid=33&navoid=2029
+q2,17,doc_08281.txt,0.1137,2,"['president', 'univers']",0,"[]",100.0,0.0,1,0,0,1,https://catalog.memphis.edu/content.php?catoid=30&navoid=1794
+q2,18,doc_00245.txt,0.1132,2,"['president', 'univers']",1,"['president']",100.0,50.0,1,1,1,1,https://www.memphis.edu/president/index.php
+q2,19,doc_00680.txt,0.1126,2,"['president', 'univers']",0,"[]",100.0,0.0,1,0,0,1,https://catalog.memphis.edu/misc/catalog_list.php?catoid=34
+q2,20,doc_04724.txt,0.1125,2,"['president', 'univers']",0,"[]",100.0,0.0,1,0,0,1,https://catalog.memphis.edu/misc/catalog_list.php?catoid=33
+q2,21,doc_08310.txt,0.1125,2,"['president', 'univers']",0,"[]",100.0,0.0,1,0,0,1,https://catalog.memphis.edu/misc/catalog_list.php?catoid=30
+q2,22,doc_05657.txt,0.1125,2,"['president', 'univers']",0,"[]",100.0,0.0,1,0,0,1,https://catalog.memphis.edu/content.php?catoid=34&navoid=2135&print
+q2,23,doc_03921.txt,0.1123,2,"['president', 'univers']",0,"[]",100.0,0.0,1,0,0,1,https://www.memphis.edu/careerservices/events/calendar.php
+q2,24,doc_03603.txt,0.1122,2,"['president', 'univers']",0,"[]",100.0,0.0,1,0,0,1,https://www.memphis.edu/accounting/links.php
+q2,25,doc_02924.txt,0.1118,2,"['president', 'univers']",0,"[]",100.0,0.0,1,0,0,1,https://catalog.memphis.edu/content.php?catoid=14&navoid=611
+q2,26,doc_03049.txt,0.1115,2,"['president', 'univers']",0,"[]",100.0,0.0,1,0,0,1,https://www.memphis.edu/planning/future.php
+q2,27,doc_09793.txt,0.1113,2,"['president', 'univers']",0,"[]",100.0,0.0,1,0,0,1,https://catalog.memphis.edu/content.php?catoid=17&navoid=788
+q2,28,doc_01307.txt,0.1111,2,"['president', 'univers']",0,"[]",100.0,0.0,1,0,0,1,https://www.memphis.edu/earthsciences/apply_here.php
+q2,29,doc_08591.txt,0.1111,2,"['president', 'univers']",0,"[]",100.0,0.0,1,0,0,1,https://catalog.memphis.edu/content.php?catoid=26&navoid=1503
+q2,30,doc_02946.txt,0.1110,2,"['president', 'univers']",0,"[]",100.0,0.0,1,0,0,1,https://catalog.memphis.edu/misc/catalog_list.php?catoid=14
+q2,31,doc_00659.txt,0.1108,2,"['president', 'univers']",0,"[]",100.0,0.0,1,0,0,1,https://catalog.memphis.edu/content.php?catoid=34&navoid=2135
+q2,32,doc_05640.txt,0.1107,2,"['president', 'univers']",0,"[]",100.0,0.0,1,0,0,1,https://catalog.memphis.edu/content.php?catoid=34&navoid=2130&print
+q2,33,doc_04859.txt,0.1107,2,"['president', 'univers']",0,"[]",100.0,0.0,1,0,0,1,https://catalog.memphis.edu/content.php?catoid=34&navoid=2139&print
+q2,34,doc_04866.txt,0.1107,2,"['president', 'univers']",0,"[]",100.0,0.0,1,0,0,1,https://catalog.memphis.edu/content.php?catoid=34&navoid=2177&print
+q2,35,doc_04703.txt,0.1107,2,"['president', 'univers']",0,"[]",100.0,0.0,1,0,0,1,https://catalog.memphis.edu/content.php?catoid=33&navoid=2018
+q2,36,doc_08283.txt,0.1107,2,"['president', 'univers']",0,"[]",100.0,0.0,1,0,0,1,https://catalog.memphis.edu/content.php?catoid=30&navoid=1783
+q2,37,doc_05680.txt,0.1105,2,"['president', 'univers']",0,"[]",100.0,0.0,1,0,0,1,https://catalog.memphis.edu/content.php?catoid=34&navoid=2127&print
+q2,38,doc_09842.txt,0.1104,2,"['president', 'univers']",0,"[]",100.0,0.0,1,0,0,1,https://catalog.memphis.edu/misc/catalog_list.php?catoid=17
+q2,39,doc_08879.txt,0.1103,2,"['president', 'univers']",0,"[]",100.0,0.0,1,0,0,1,https://catalog.memphis.edu/content.php?catoid=22&navoid=1159
+q2,40,doc_08620.txt,0.1102,2,"['president', 'univers']",0,"[]",100.0,0.0,1,0,0,1,https://catalog.memphis.edu/misc/catalog_list.php?catoid=26
+q2,41,doc_06065.txt,0.1101,2,"['president', 'univers']",0,"[]",100.0,0.0,1,0,0,1,https://catalog.memphis.edu/content.php?catoid=34&navoid=2120&print
+q2,42,doc_02128.txt,0.1100,2,"['president', 'univers']",0,"[]",100.0,0.0,1,0,0,1,https://www.memphis.edu/fcbe/calendar/index.php
+q2,43,doc_02878.txt,0.1093,2,"['president', 'univers']",0,"[]",100.0,0.0,1,0,0,1,https://www.memphis.edu/psi/events/index.php
+q2,44,doc_02458.txt,0.1093,2,"['president', 'univers']",0,"[]",100.0,0.0,1,0,0,1,https://www.memphis.edu/financialaid/contact/index.php
+q2,45,doc_08959.txt,0.1092,2,"['president', 'univers']",0,"[]",100.0,0.0,1,0,0,1,https://catalog.memphis.edu/misc/catalog_list.php?catoid=22
+q2,46,doc_02927.txt,0.1092,2,"['president', 'univers']",0,"[]",100.0,0.0,1,0,0,1,https://catalog.memphis.edu/content.php?catoid=14&navoid=596
+q2,47,doc_00650.txt,0.1091,2,"['president', 'univers']",0,"[]",100.0,0.0,1,0,0,1,https://catalog.memphis.edu/content.php?catoid=34&navoid=2130
+q2,48,doc_00640.txt,0.1090,2,"['president', 'univers']",0,"[]",100.0,0.0,1,0,0,1,https://catalog.memphis.edu/content.php?catoid=34&navoid=2139
+q2,49,doc_04266.txt,0.1090,2,"['president', 'univers']",0,"[]",100.0,0.0,1,0,0,1,https://www.memphis.edu/development/resources/release.php
+q2,50,doc_00644.txt,0.1090,2,"['president', 'univers']",0,"[]",100.0,0.0,1,0,0,1,https://catalog.memphis.edu/content.php?catoid=34&navoid=2177
+q2,51,doc_04033.txt,0.1090,2,"['president', 'univers']",0,"[]",100.0,0.0,1,0,0,1,https://www.memphis.edu/fellowships/workshops/index.php
+q2,52,doc_04694.txt,0.1090,2,"['president', 'univers']",0,"[]",100.0,0.0,1,0,0,1,https://catalog.memphis.edu/content.php?catoid=33&navoid=2013
+q2,53,doc_08274.txt,0.1090,2,"['president', 'univers']",0,"[]",100.0,0.0,1,0,0,1,https://catalog.memphis.edu/content.php?catoid=30&navoid=1778
+q2,54,doc_04684.txt,0.1090,2,"['president', 'univers']",0,"[]",100.0,0.0,1,0,0,1,https://catalog.memphis.edu/content.php?catoid=33&navoid=2022
+q2,55,doc_08264.txt,0.1090,2,"['president', 'univers']",0,"[]",100.0,0.0,1,0,0,1,https://catalog.memphis.edu/content.php?catoid=30&navoid=1787
+q2,56,doc_04688.txt,0.1089,2,"['president', 'univers']",0,"[]",100.0,0.0,1,0,0,1,https://catalog.memphis.edu/content.php?catoid=33&navoid=2060
+q2,57,doc_08268.txt,0.1089,2,"['president', 'univers']",0,"[]",100.0,0.0,1,0,0,1,https://catalog.memphis.edu/content.php?catoid=30&navoid=1827
+q2,58,doc_00664.txt,0.1088,2,"['president', 'univers']",0,"[]",100.0,0.0,1,0,0,1,https://catalog.memphis.edu/content.php?catoid=34&navoid=2127
+q2,59,doc_04708.txt,0.1087,2,"['president', 'univers']",0,"[]",100.0,0.0,1,0,0,1,https://catalog.memphis.edu/content.php?catoid=33&navoid=2010
+q2,60,doc_08288.txt,0.1087,2,"['president', 'univers']",0,"[]",100.0,0.0,1,0,0,1,https://catalog.memphis.edu/content.php?catoid=30&navoid=1775
+q2,61,doc_09795.txt,0.1087,2,"['president', 'univers']",0,"[]",100.0,0.0,1,0,0,1,https://catalog.memphis.edu/content.php?catoid=17&navoid=777
+q2,62,doc_08594.txt,0.1084,2,"['president', 'univers']",0,"[]",100.0,0.0,1,0,0,1,https://catalog.memphis.edu/content.php?catoid=26&navoid=1492
+q2,63,doc_00678.txt,0.1084,2,"['president', 'univers']",0,"[]",100.0,0.0,1,0,0,1,https://catalog.memphis.edu/content.php?catoid=34&navoid=2120
+q2,64,doc_04722.txt,0.1083,2,"['president', 'univers']",0,"[]",100.0,0.0,1,0,0,1,https://catalog.memphis.edu/content.php?catoid=33&navoid=2003
+q2,65,doc_08302.txt,0.1083,2,"['president', 'univers']",0,"[]",100.0,0.0,1,0,0,1,https://catalog.memphis.edu/content.php?catoid=30&navoid=1768
+q2,66,doc_02640.txt,0.1081,2,"['president', 'univers']",0,"[]",100.0,0.0,1,0,0,1,https://www.memphis.edu/conferences/contactus/index.php
+q2,67,doc_03718.txt,0.1081,2,"['president', 'univers']",0,"[]",100.0,0.0,1,0,0,1,https://www.memphis.edu/fin/staff.php
+q2,68,doc_01135.txt,0.1080,2,"['president', 'univers']",0,"[]",100.0,0.0,1,0,0,1,https://www.memphis.edu/intl/news/index.php
+q2,69,doc_03600.txt,0.1080,2,"['president', 'univers']",0,"[]",100.0,0.0,1,0,0,1,https://www.memphis.edu/accounting/areas.php
+q2,70,doc_07860.txt,0.1080,2,"['president', 'univers']",0,"[]",100.0,0.0,1,0,0,1,https://www.memphis.edu/uofmmagazine/publications/2021/index.php
+q2,71,doc_04208.txt,0.1079,2,"['president', 'univers']",0,"[]",100.0,0.0,1,0,0,1,https://www.memphis.edu/ieaaa/institutional_effectiveness/
+q2,72,doc_07862.txt,0.1077,2,"['president', 'univers']",0,"[]",100.0,0.0,1,0,0,1,https://www.memphis.edu/uofmmagazine/publications/2019/index.php
+q2,73,doc_08881.txt,0.1076,2,"['president', 'univers']",0,"[]",100.0,0.0,1,0,0,1,https://catalog.memphis.edu/content.php?catoid=22&navoid=1148
+q2,74,doc_02917.txt,0.1074,2,"['president', 'univers']",0,"[]",100.0,0.0,1,0,0,1,https://catalog.memphis.edu/content.php?catoid=14&navoid=591
+q2,75,doc_02910.txt,0.1074,2,"['president', 'univers']",0,"[]",100.0,0.0,1,0,0,1,https://catalog.memphis.edu/content.php?catoid=14&navoid=603
+q2,76,doc_03719.txt,0.1072,2,"['president', 'univers']",0,"[]",100.0,0.0,1,0,0,1,https://www.memphis.edu/fin/depts.php
+q2,77,doc_02931.txt,0.1072,2,"['president', 'univers']",0,"[]",100.0,0.0,1,0,0,1,https://catalog.memphis.edu/content.php?catoid=14&navoid=588
+q2,78,doc_02682.txt,0.1072,2,"['president', 'univers']",0,"[]",100.0,0.0,1,0,0,1,https://www.memphis.edu/advising/contactus.php
+q2,79,doc_04402.txt,0.1069,2,"['president', 'univers']",0,"[]",100.0,0.0,1,0,0,1,https://www.memphis.edu/enrollment/calendars/index.php
+q2,80,doc_08301.txt,0.1069,2,"['president', 'univers']",0,"[]",100.0,0.0,1,0,0,1,https://catalog.memphis.edu/content.php?catoid=30&navoid=1811
+q2,81,doc_08273.txt,0.1069,2,"['president', 'univers']",0,"[]",100.0,0.0,1,0,0,1,https://catalog.memphis.edu/content.php?catoid=30&navoid=1888
+q2,82,doc_09786.txt,0.1069,2,"['president', 'univers']",0,"[]",100.0,0.0,1,0,0,1,https://catalog.memphis.edu/content.php?catoid=17&navoid=772
+q2,83,doc_09777.txt,0.1069,2,"['president', 'univers']",0,"[]",100.0,0.0,1,0,0,1,https://catalog.memphis.edu/content.php?catoid=17&navoid=781
+q2,84,doc_01630.txt,0.1067,2,"['president', 'univers']",0,"[]",100.0,0.0,1,0,0,1,https://www.memphis.edu/artanddesign/events/index.php
+q2,85,doc_06844.txt,0.1067,2,"['president', 'univers']",0,"[]",100.0,0.0,1,0,0,1,https://www.memphis.edu/crews/events/index.php
+q2,86,doc_08584.txt,0.1067,2,"['president', 'univers']",0,"[]",100.0,0.0,1,0,0,1,https://catalog.memphis.edu/content.php?catoid=26&navoid=1487
+q2,87,doc_08573.txt,0.1067,2,"['president', 'univers']",0,"[]",100.0,0.0,1,0,0,1,https://catalog.memphis.edu/content.php?catoid=26&navoid=1496
+q2,88,doc_09799.txt,0.1066,2,"['president', 'univers']",0,"[]",100.0,0.0,1,0,0,1,https://catalog.memphis.edu/content.php?catoid=17&navoid=769
+q2,89,doc_08579.txt,0.1066,2,"['president', 'univers']",0,"[]",100.0,0.0,1,0,0,1,https://catalog.memphis.edu/content.php?catoid=26&navoid=1536
+q2,90,doc_08599.txt,0.1064,2,"['president', 'univers']",0,"[]",100.0,0.0,1,0,0,1,https://catalog.memphis.edu/content.php?catoid=26&navoid=1484
+q2,91,doc_09813.txt,0.1063,2,"['president', 'univers']",0,"[]",100.0,0.0,1,0,0,1,https://catalog.memphis.edu/content.php?catoid=17&navoid=762
+q2,92,doc_06241.txt,0.1063,2,"['president', 'univers']",0,"[]",100.0,0.0,1,0,0,1,https://www.memphis.edu/law/events/
+q2,93,doc_04401.txt,0.1062,2,"['president', 'univers']",0,"[]",100.0,0.0,1,0,0,1,https://www.memphis.edu/enrollment/additional_links/
+q2,94,doc_08613.txt,0.1061,2,"['president', 'univers']",0,"[]",100.0,0.0,1,0,0,1,https://catalog.memphis.edu/content.php?catoid=26&navoid=1477
+q2,95,doc_01309.txt,0.1060,2,"['president', 'univers']",0,"[]",100.0,0.0,1,0,0,1,https://www.memphis.edu/earthsciences/field_opportunities.php
+q2,96,doc_01400.txt,0.1059,2,"['president', 'univers']",0,"[]",100.0,0.0,1,0,0,1,https://www.memphis.edu/wmst/contact.php
+q2,97,doc_02872.txt,0.1058,2,"['president', 'univers']",0,"[]",100.0,0.0,1,0,0,1,https://www.memphis.edu/aa/about/contact_us.php
+q2,98,doc_08872.txt,0.1058,2,"['president', 'univers']",0,"[]",100.0,0.0,1,0,0,1,https://catalog.memphis.edu/content.php?catoid=22&navoid=1143
+q2,99,doc_08861.txt,0.1058,2,"['president', 'univers']",0,"[]",100.0,0.0,1,0,0,1,https://catalog.memphis.edu/content.php?catoid=22&navoid=1152
+q2,100,doc_08867.txt,0.1057,2,"['president', 'univers']",0,"[]",100.0,0.0,1,0,0,1,https://catalog.memphis.edu/content.php?catoid=22&navoid=1253
+q3,1,doc_08024.txt,0.4065,2,"['plagiarism', 'polici']",1,"['plagiarism']",100.0,50.0,1,0,1,1,https://www.memphis.edu/english/pdfs/fyw-pdfs/plagiarism.pdf
+q3,2,doc_08371.txt,0.2025,2,"['plagiarism', 'polici']",0,"[]",100.0,0.0,1,0,0,1,https://www.memphis.edu/history/academic_misconduct_policy.php
+q3,3,doc_07070.txt,0.1699,1,"['plagiarism']",0,"[]",50.0,0.0,0,0,0,0,https://libguides.memphis.edu/citationguide
+q3,4,doc_09535.txt,0.1610,2,"['plagiarism', 'polici']",0,"[]",100.0,0.0,1,0,1,1,https://www.memphis.edu/cs/courses/syllabi/4310.pdf
+q3,5,doc_09532.txt,0.1607,2,"['plagiarism', 'polici']",0,"[]",100.0,0.0,1,0,0,1,https://www.memphis.edu/cs/courses/syllabi/4270.pdf
+q3,6,doc_09523.txt,0.1584,2,"['plagiarism', 'polici']",0,"[]",100.0,0.0,1,0,1,1,https://www.memphis.edu/cs/courses/syllabi/3825.pdf
+q3,7,doc_09513.txt,0.1495,2,"['plagiarism', 'polici']",0,"[]",100.0,0.0,1,0,1,1,https://www.memphis.edu/cs/courses/syllabi/1800.pdf
+q3,8,doc_09525.txt,0.1494,2,"['plagiarism', 'polici']",0,"[]",100.0,0.0,1,0,1,1,https://www.memphis.edu/cs/courses/syllabi/4005.pdf
+q3,9,doc_09530.txt,0.1395,2,"['plagiarism', 'polici']",0,"[]",100.0,0.0,1,0,1,1,https://www.memphis.edu/cs/courses/syllabi/4118.pdf
+q3,10,doc_09539.txt,0.1366,2,"['plagiarism', 'polici']",0,"[]",100.0,0.0,1,0,0,1,https://www.memphis.edu/cs/courses/syllabi/4432.pdf
+q3,11,doc_02518.txt,0.1357,2,"['plagiarism', 'polici']",0,"[]",100.0,0.0,1,0,0,1,https://www.memphis.edu/fcbe/resources/index.php
+q3,12,doc_09531.txt,0.1342,1,"['plagiarism']",0,"[]",50.0,0.0,0,0,0,0,https://www.memphis.edu/cs/courses/syllabi/4151.pdf
+q3,13,doc_09540.txt,0.1339,2,"['plagiarism', 'polici']",0,"[]",100.0,0.0,1,0,0,1,https://www.memphis.edu/cs/courses/syllabi/4480.pdf
+q3,14,doc_09537.txt,0.1334,2,"['plagiarism', 'polici']",0,"[]",100.0,0.0,1,0,1,1,https://www.memphis.edu/cs/courses/syllabi/4420.pdf
+q3,15,doc_07086.txt,0.1323,1,"['plagiarism']",0,"[]",50.0,0.0,0,0,0,0,https://libguides.memphis.edu/topicguides
+q3,16,doc_08372.txt,0.1310,2,"['plagiarism', 'polici']",0,"[]",100.0,0.0,1,0,1,1,https://www.memphis.edu/history/using_sources.php
+q3,17,doc_07991.txt,0.1308,1,"['plagiarism']",0,"[]",50.0,0.0,0,0,0,0,https://www.memphis.edu/english/pdfs/community-page-pdfs/workshop-presentations-2025/talbot-summer-2025-student-perspective.pdf
+q3,18,doc_09515.txt,0.1295,2,"['plagiarism', 'polici']",0,"[]",100.0,0.0,1,0,1,1,https://www.memphis.edu/cs/courses/syllabi/1950.pdf
+q3,19,doc_01114.txt,0.1287,2,"['plagiarism', 'polici']",0,"[]",100.0,0.0,1,0,0,1,https://www.memphis.edu/history/undergraduate/ba_history.php
+q3,20,doc_09526.txt,0.1272,1,"['plagiarism']",0,"[]",50.0,0.0,0,0,0,0,https://www.memphis.edu/cs/courses/syllabi/4019.pdf
+q3,21,doc_07084.txt,0.1206,2,"['plagiarism', 'polici']",0,"[]",100.0,0.0,1,0,0,1,https://libguides.memphis.edu/ai
+q3,22,doc_01012.txt,0.1187,2,"['plagiarism', 'polici']",0,"[]",100.0,0.0,1,1,1,1,https://www.memphis.edu/english/undergraduates/first_year_writing/fyw_resources.php
+q3,23,doc_09520.txt,0.1179,2,"['plagiarism', 'polici']",0,"[]",100.0,0.0,1,0,1,1,https://www.memphis.edu/cs/courses/syllabi/3150.pdf
+q3,24,doc_02077.txt,0.1098,2,"['plagiarism', 'polici']",0,"[]",100.0,0.0,1,0,0,1,https://www.memphis.edu/fcbe/resources/education-abroad.php
+q3,25,doc_00843.txt,0.1079,2,"['plagiarism', 'polici']",0,"[]",100.0,0.0,1,0,1,1,https://www.memphis.edu/research/researchers/compliance/responsibleconductofresearch.php
+q3,26,doc_09533.txt,0.1076,2,"['plagiarism', 'polici']",0,"[]",100.0,0.0,1,0,0,1,https://www.memphis.edu/cs/courses/syllabi/4272.pdf
+q3,27,doc_09536.txt,0.1069,2,"['plagiarism', 'polici']",0,"[]",100.0,0.0,1,0,1,1,https://www.memphis.edu/cs/courses/syllabi/4410.pdf
+q3,28,doc_09519.txt,0.1027,2,"['plagiarism', 'polici']",0,"[]",100.0,0.0,1,0,1,1,https://www.memphis.edu/cs/courses/syllabi/3115.pdf
+q3,29,doc_08320.txt,0.1019,2,"['plagiarism', 'polici']",0,"[]",100.0,0.0,1,0,0,1,https://www.memphis.edu/history/graduate/coursework.php
+q3,30,doc_03979.txt,0.1011,2,"['plagiarism', 'polici']",0,"[]",100.0,0.0,1,0,0,1,https://www.memphis.edu/casa/reachreferral/index.php
+q3,31,doc_08046.txt,0.0994,2,"['plagiarism', 'polici']",0,"[]",100.0,0.0,1,0,0,1,https://www.memphis.edu/english/pdfs/course-descriptions-pdfs/spring_2026/3327-britt.pdf
+q3,32,doc_02080.txt,0.0984,2,"['plagiarism', 'polici']",0,"[]",100.0,0.0,1,0,0,1,https://www.memphis.edu/economics/student_resources/index.php
+q3,33,doc_08026.txt,0.0983,2,"['plagiarism', 'polici']",0,"[]",100.0,0.0,1,1,1,1,https://www.memphis.edu/english/pdfs/fyw-pdfs/end_of_semester_update.pdf
+q3,34,doc_02095.txt,0.0971,2,"['plagiarism', 'polici']",0,"[]",100.0,0.0,1,0,0,1,https://www.memphis.edu/management/student_resources/index.php
+q3,35,doc_09542.txt,0.0968,1,"['plagiarism']",0,"[]",50.0,0.0,0,0,0,0,https://www.memphis.edu/cs/courses/syllabi/4601.pdf
+q3,36,doc_02104.txt,0.0967,2,"['plagiarism', 'polici']",0,"[]",100.0,0.0,1,0,0,1,https://www.memphis.edu/mis/student_resources/index.php
+q3,37,doc_02086.txt,0.0955,2,"['plagiarism', 'polici']",0,"[]",100.0,0.0,1,0,0,1,https://www.memphis.edu/finance/student_resources/index.php
+q3,38,doc_02072.txt,0.0927,2,"['plagiarism', 'polici']",0,"[]",100.0,0.0,1,0,0,1,https://www.memphis.edu/accountancy/student_resources/index.php
+q3,39,doc_02111.txt,0.0925,2,"['plagiarism', 'polici']",0,"[]",100.0,0.0,1,0,0,1,https://www.memphis.edu/mscm/student_resources/index.php
+q3,40,doc_09517.txt,0.0920,2,"['plagiarism', 'polici']",0,"[]",100.0,0.0,1,0,1,1,https://www.memphis.edu/cs/courses/syllabi/2700.pdf
+q3,41,doc_02176.txt,0.0895,2,"['plagiarism', 'polici']",0,"[]",100.0,0.0,1,0,0,1,https://www.memphis.edu/fcbegrad/phd/handbook/9-adt-resources.php
+q3,42,doc_09524.txt,0.0866,2,"['plagiarism', 'polici']",0,"[]",100.0,0.0,1,0,1,1,https://www.memphis.edu/cs/courses/syllabi/4001.pdf
+q3,43,doc_08022.txt,0.0866,2,"['plagiarism', 'polici']",0,"[]",100.0,0.0,1,1,1,1,https://www.memphis.edu/english/pdfs/fyw-pdfs/teaching_handbook_f17.pdf
+q3,44,doc_03171.txt,0.0852,2,"['plagiarism', 'polici']",0,"[]",100.0,0.0,1,0,1,1,https://www.memphis.edu/history/atozlist.php
+q3,45,doc_08333.txt,0.0846,2,"['plagiarism', 'polici']",0,"[]",100.0,0.0,1,0,0,1,https://www.memphis.edu/history/faculty/faculty_resources.php
+q3,46,doc_09538.txt,0.0835,2,"['plagiarism', 'polici']",0,"[]",100.0,0.0,1,0,1,1,https://www.memphis.edu/cs/courses/syllabi/4430.pdf
+q3,47,doc_08111.txt,0.0831,1,"['plagiarism']",0,"[]",50.0,0.0,0,0,0,0,https://www.memphis.edu/philosophy/graduate/seshat.pdf
+q3,48,doc_07075.txt,0.0735,1,"['plagiarism']",0,"[]",50.0,0.0,0,0,0,0,https://libguides.memphis.edu/business-economics
+q3,49,doc_07990.txt,0.0735,1,"['plagiarism']",0,"[]",50.0,0.0,0,0,0,0,https://www.memphis.edu/english/pdfs/community-page-pdfs/workshop-presentations-2025/talbot_teaching_perspective_presentation.pdf
+q3,50,doc_07076.txt,0.0725,1,"['plagiarism']",0,"[]",50.0,0.0,0,0,0,0,https://libguides.memphis.edu/humanities
+q3,51,doc_01466.txt,0.0712,2,"['plagiarism', 'polici']",0,"[]",100.0,0.0,1,1,1,1,https://www.memphis.edu/gradschool/current_students/td-prep.php
+q3,52,doc_07056.txt,0.0657,1,"['plagiarism']",0,"[]",50.0,0.0,0,0,0,0,https://libguides.memphis.edu/canvas-modules
+q3,53,doc_09518.txt,0.0654,2,"['plagiarism', 'polici']",0,"[]",100.0,0.0,1,0,0,1,https://www.memphis.edu/cs/courses/syllabi/3081.pdf
+q3,54,doc_01606.txt,0.0614,2,"['plagiarism', 'polici']",0,"[]",100.0,0.0,1,0,0,1,https://catalog.memphis.edu/preview_program.php?catoid=35&poid=14584&returnto=2229
+q3,55,doc_01602.txt,0.0597,2,"['plagiarism', 'polici']",0,"[]",100.0,0.0,1,0,0,1,https://catalog.memphis.edu/preview_program.php?catoid=35&poid=14457&returnto=2229
+q3,56,doc_02307.txt,0.0595,2,"['plagiarism', 'polici']",0,"[]",100.0,0.0,1,1,1,1,https://www.memphis.edu/me/program/document/mech_graduate_handbook_2020.pdf
+q3,57,doc_02781.txt,0.0592,2,"['plagiarism', 'polici']",0,"[]",100.0,0.0,1,0,1,1,https://catalog.memphis.edu/content.php?catoid=9&navoid=222
+q3,58,doc_01445.txt,0.0588,2,"['plagiarism', 'polici']",0,"[]",100.0,0.0,1,0,0,1,https://www.memphis.edu/history/phd_program/comp_exam.php
+q3,59,doc_09511.txt,0.0571,2,"['plagiarism', 'polici']",0,"[]",100.0,0.0,1,0,1,1,https://www.memphis.edu/cs/courses/syllabi/1000.pdf
+q3,60,doc_09534.txt,0.0570,2,"['plagiarism', 'polici']",0,"[]",100.0,0.0,1,0,1,1,https://www.memphis.edu/cs/courses/syllabi/4302.pdf
+q3,61,doc_06860.txt,0.0554,1,"['plagiarism']",0,"[]",50.0,0.0,0,0,0,0,https://iis.memphis.edu/events/
+q3,62,doc_04731.txt,0.0540,2,"['plagiarism', 'polici']",0,"[]",100.0,0.0,1,0,1,1,https://catalog.memphis.edu/content.php?catoid=32&navoid=1900
+q3,63,doc_09512.txt,0.0539,2,"['plagiarism', 'polici']",0,"[]",100.0,0.0,1,0,1,1,https://www.memphis.edu/cs/courses/syllabi/1100.pdf
+q3,64,doc_09529.txt,0.0538,2,"['plagiarism', 'polici']",0,"[]",100.0,0.0,1,0,0,1,https://www.memphis.edu/cs/courses/syllabi/4081.pdf
+q3,65,doc_01581.txt,0.0503,2,"['plagiarism', 'polici']",0,"[]",100.0,0.0,1,0,1,1,https://www.memphis.edu/socialwork/graduate/files/documents/2021-2022-msw-student-handbook-updated.pdf
+q3,66,doc_09521.txt,0.0498,2,"['plagiarism', 'polici']",0,"[]",100.0,0.0,1,0,1,1,https://www.memphis.edu/cs/courses/syllabi/3160.pdf
+q3,67,doc_09522.txt,0.0447,2,"['plagiarism', 'polici']",0,"[]",100.0,0.0,1,0,1,1,https://www.memphis.edu/cs/courses/syllabi/3410.pdf
+q3,68,doc_01703.txt,0.0432,2,"['plagiarism', 'polici']",0,"[]",100.0,0.0,1,0,0,1,https://www.memphis.edu/communication/pdfs/comm3003televisionandculture.pdf
+q3,69,doc_09514.txt,0.0417,2,"['plagiarism', 'polici']",0,"[]",100.0,0.0,1,0,1,1,https://www.memphis.edu/cs/courses/syllabi/1900.pdf
+q3,70,doc_02346.txt,0.0359,2,"['plagiarism', 'polici']",0,"[]",100.0,0.0,1,0,1,1,https://www.memphis.edu/nursing/pdfs/academic-bulletin-25-26.pdf
+q3,71,doc_01583.txt,0.0327,2,"['plagiarism', 'polici']",0,"[]",100.0,0.0,1,0,1,1,https://www.memphis.edu/socialwork/graduate/files/documents/msw_field_manual_2019-2020.pdf
+q3,72,doc_03533.txt,0.0283,2,"['plagiarism', 'polici']",0,"[]",100.0,0.0,1,0,0,1,https://www.memphis.edu/osa/students/code-of-rights.php
+q3,73,doc_04038.txt,0.0280,2,"['plagiarism', 'polici']",0,"[]",100.0,0.0,1,0,0,1,https://www.memphis.edu/osa/pdfs/student_code.pdf
+q3,74,doc_07288.txt,0.0240,1,"['polici']",0,"[]",50.0,0.0,0,0,0,0,https://digitalcommons.memphis.edu/health-systems-mgmt-policy-div/
+q3,75,doc_07234.txt,0.0233,1,"['polici']",0,"[]",50.0,0.0,0,0,0,0,https://digitalcommons.memphis.edu/cas-suapp/
+q3,76,doc_03832.txt,0.0222,1,"['polici']",0,"[]",50.0,0.0,0,0,0,0,https://www.memphis.edu/policies/recently-approved-policies.php
+q3,77,doc_04112.txt,0.0197,1,"['polici']",0,"[]",50.0,0.0,0,0,0,0,https://www.memphis.edu/studentemployment/policy.php
+q3,78,doc_02292.txt,0.0196,1,"['polici']",0,"[]",50.0,0.0,0,0,0,0,https://www.memphis.edu/et/current/policies.php
+q3,79,doc_03835.txt,0.0184,1,"['polici']",0,"[]",50.0,0.0,0,0,0,0,https://www.memphis.edu/policies/contact.php
+q3,80,doc_00945.txt,0.0180,1,"['polici']",0,"[]",50.0,0.0,0,0,0,0,https://www.memphis.edu/libraries/special-collections/instruction2.php
+q3,81,doc_07036.txt,0.0176,1,"['polici']",0,"[]",50.0,0.0,0,0,0,0,https://www.memphis.edu/libraries/about/policies/index.php
+q3,82,doc_02665.txt,0.0176,1,"['polici']",0,"[]",50.0,0.0,0,0,0,0,https://www.memphis.edu/oie/policies/index.php
+q3,83,doc_03836.txt,0.0168,1,"['polici']",0,"[]",50.0,0.0,0,0,0,0,https://www.memphis.edu/policies/public.php
+q3,84,doc_03444.txt,0.0165,1,"['polici']",0,"[]",50.0,0.0,0,0,0,0,https://www.memphis.edu/legal/policies/index.php
+q3,85,doc_01924.txt,0.0161,1,"['polici']",0,"[]",50.0,0.0,0,0,0,0,https://www.memphis.edu/lead/ldps/degrees_and_certificates/index.php
+q3,86,doc_00440.txt,0.0160,1,"['polici']",0,"[]",50.0,0.0,0,0,0,0,https://www.memphis.edu/policies/index.php
+q3,87,doc_03209.txt,0.0157,1,"['polici']",0,"[]",50.0,0.0,0,0,0,0,https://libguides.law.memphis.edu/libinfo
+q3,88,doc_01539.txt,0.0147,2,"['plagiarism', 'polici']",0,"[]",100.0,0.0,1,0,0,1,https://www.memphis.edu/psychology/graduate/pdfs/school-psych-doctoral-handbook25-26.pdf
+q3,89,doc_03235.txt,0.0146,1,"['polici']",0,"[]",50.0,0.0,0,0,0,0,https://www.memphis.edu/suapp/about/index.php
+q3,90,doc_00301.txt,0.0145,1,"['polici']",0,"[]",50.0,0.0,0,0,0,0,https://www.memphis.edu/uuc/index.php
+q3,91,doc_03216.txt,0.0145,1,"['polici']",0,"[]",50.0,0.0,0,0,0,0,https://libguides.law.memphis.edu/libinfo/publicaccess
+q3,92,doc_03806.txt,0.0143,1,"['polici']",0,"[]",50.0,0.0,0,0,0,0,https://www.memphis.edu/hr/links.php
+q3,93,doc_01864.txt,0.0142,1,"['polici']",0,"[]",50.0,0.0,0,0,0,0,https://www.memphis.edu/lead/programs/index.php
+q3,94,doc_03232.txt,0.0136,1,"['polici']",0,"[]",50.0,0.0,0,0,0,0,https://www.memphis.edu/suapp/publications/
+q3,95,doc_00138.txt,0.0135,1,"['polici']",0,"[]",50.0,0.0,0,0,0,0,https://www.memphis.edu/lead/ldps/
+q3,96,doc_06378.txt,0.0134,1,"['polici']",0,"[]",50.0,0.0,0,0,0,0,https://www.memphis.edu/hr/pdf/reqoutemp.pdf
+q3,97,doc_02244.txt,0.0134,1,"['polici']",0,"[]",50.0,0.0,0,0,0,0,https://www.memphis.edu/et/current/index.php
+q3,98,doc_01258.txt,0.0134,1,"['polici']",0,"[]",50.0,0.0,0,0,0,0,https://www.memphis.edu/biology/undergraduate/grade-policy.php
+q3,99,doc_03700.txt,0.0133,2,"['plagiarism', 'polici']",0,"[]",100.0,0.0,1,0,0,1,https://www.memphis.edu/faculty_handbook/faculty_handbook_docs/2025_faculty-handbook_final_10.27.25.pdf
+q3,100,doc_00355.txt,0.0133,1,"['polici']",0,"[]",50.0,0.0,0,0,0,0,https://www.memphis.edu/suapp/index.php
+q4,1,doc_09319.txt,0.2253,3,"['data', 'institut', 'learn']",1,"['data']",100.0,33.3,1,0,0,1,https://www.memphis.edu/cs/news_and_events/news/2020_memphis_data.php
+q4,2,doc_00606.txt,0.2155,3,"['data', 'institut', 'learn']",0,"[]",100.0,0.0,1,0,0,1,https://www.memphis.edu/uofmglobal/degrees/graduate/graduate-computing.php
+q4,3,doc_04187.txt,0.2146,3,"['data', 'institut', 'learn']",1,"['data']",100.0,33.3,1,1,0,1,https://www.memphis.edu/fedex/research/data_science/datascience.php
+q4,4,doc_01592.txt,0.2131,3,"['data', 'institut', 'learn']",0,"[]",100.0,0.0,1,0,0,1,https://www.memphis.edu/datascience/
+q4,5,doc_09502.txt,0.2060,2,"['data', 'learn']",0,"[]",66.7,0.0,0,0,0,0,https://www.memphis.edu/cs/pdfs/2021_flyer_grad_cert_ds.pdf
+q4,6,doc_00094.txt,0.2040,3,"['data', 'institut', 'learn']",0,"[]",100.0,0.0,1,0,0,1,https://www.memphis.edu/bioinformatics/index.php
+q4,7,doc_09495.txt,0.1962,3,"['data', 'institut', 'learn']",0,"[]",100.0,0.0,1,0,0,1,https://www.memphis.edu/cs/outreach/ds_workshops.php
+q4,8,doc_01325.txt,0.1949,3,"['data', 'institut', 'learn']",1,"['data']",100.0,33.3,1,0,0,1,https://www.memphis.edu/cs/programs/grad_cert_data_science.php
+q4,9,doc_04615.txt,0.1946,3,"['data', 'institut', 'learn']",1,"['data']",100.0,33.3,1,1,0,1,https://www.memphis.edu/uofmglobal/degrees/graduate/certificate-data-science.php
+q4,10,doc_09372.txt,0.1897,3,"['data', 'institut', 'learn']",0,"[]",100.0,0.0,1,0,0,1,https://www.memphis.edu/cs/news_and_events/news/2017_python_workshop.php
+q4,11,doc_09615.txt,0.1881,3,"['data', 'institut', 'learn']",0,"[]",100.0,0.0,1,0,0,1,https://catalog.memphis.edu/preview_course_nopop.php?catoid=34&coid=246981
+q4,12,doc_09651.txt,0.1880,3,"['data', 'institut', 'learn']",0,"[]",100.0,0.0,1,0,0,1,https://catalog.memphis.edu/preview_course_nopop.php?catoid=33&coid=238497
+q4,13,doc_09689.txt,0.1880,3,"['data', 'institut', 'learn']",0,"[]",100.0,0.0,1,0,0,1,https://catalog.memphis.edu/preview_course_nopop.php?catoid=30&coid=213766
+q4,14,doc_09892.txt,0.1874,3,"['data', 'institut', 'learn']",0,"[]",100.0,0.0,1,0,0,1,https://catalog.memphis.edu/preview_course_nopop.php?catoid=14&coid=94123
+q4,15,doc_09851.txt,0.1868,3,"['data', 'institut', 'learn']",0,"[]",100.0,0.0,1,0,0,1,https://catalog.memphis.edu/preview_course_nopop.php?catoid=17&coid=114751
+q4,16,doc_09731.txt,0.1864,3,"['data', 'institut', 'learn']",0,"[]",100.0,0.0,1,0,0,1,https://catalog.memphis.edu/preview_course_nopop.php?catoid=26&coid=188968
+q4,17,doc_03664.txt,0.1860,3,"['data', 'institut', 'learn']",1,"['data']",100.0,33.3,1,0,0,1,https://www.memphis.edu/its/about/data-admin-services.php
+q4,18,doc_00032.txt,0.1856,3,"['data', 'institut', 'learn']",0,"[]",100.0,0.0,1,0,0,1,https://www.memphis.edu/oir/index.php
+q4,19,doc_09768.txt,0.1854,3,"['data', 'institut', 'learn']",0,"[]",100.0,0.0,1,0,0,1,https://catalog.memphis.edu/preview_course_nopop.php?catoid=22&coid=155934
+q4,20,doc_09357.txt,0.1807,3,"['data', 'institut', 'learn']",1,"['data']",100.0,33.3,1,0,0,1,https://www.memphis.edu/cs/news_and_events/news/2018_data_science_workshops.php
+q4,21,doc_09423.txt,0.1792,3,"['data', 'institut', 'learn']",0,"[]",100.0,0.0,1,0,0,1,https://www.memphis.edu/cs/news_and_events/news/2016_python_workshop.php
+q4,22,doc_09299.txt,0.1751,3,"['data', 'institut', 'learn']",0,"[]",100.0,0.0,1,0,0,1,https://www.memphis.edu/cs/news_and_events/news/2020_python_workshops_virtual.php
+q4,23,doc_00888.txt,0.1746,3,"['data', 'institut', 'learn']",0,"[]",100.0,0.0,1,0,0,1,https://www.memphis.edu/oir/about/index.php
+q4,24,doc_04297.txt,0.1744,3,"['data', 'institut', 'learn']",0,"[]",100.0,0.0,1,0,0,1,https://www.memphis.edu/datascience/admissions/index.php
+q4,25,doc_09510.txt,0.1721,3,"['data', 'institut', 'learn']",0,"[]",100.0,0.0,1,0,0,1,https://www.memphis.edu/cs/courses/online.php
+q4,26,doc_04754.txt,0.1676,3,"['data', 'institut', 'learn']",0,"[]",100.0,0.0,1,0,0,1,https://catalog.memphis.edu/preview_course_nopop.php?catoid=34&coid=247336
+q4,27,doc_04502.txt,0.1650,3,"['data', 'institut', 'learn']",0,"[]",100.0,0.0,1,0,0,1,https://www.memphis.edu/uofmglobal/degrees/graduate/graduate-stem.php
+q4,28,doc_04211.txt,0.1630,3,"['data', 'institut', 'learn']",0,"[]",100.0,0.0,1,0,0,1,https://www.memphis.edu/ieaaa/sacscoc.php
+q4,29,doc_01326.txt,0.1608,3,"['data', 'institut', 'learn']",0,"[]",100.0,0.0,1,0,0,1,https://www.memphis.edu/cs/programs/online.php
+q4,30,doc_06695.txt,0.1572,3,"['data', 'institut', 'learn']",0,"[]",100.0,0.0,1,0,0,1,https://www.memphis.edu/research/researchers/compliance/irb/hsdata.php
+q4,31,doc_06697.txt,0.1556,2,"['data', 'institut']",1,"['data']",66.7,33.3,0,0,0,0,https://www.memphis.edu/research/researchers/compliance/images/research_data_security_agreement.pdf
+q4,32,doc_01196.txt,0.1548,3,"['data', 'institut', 'learn']",0,"[]",100.0,0.0,1,0,0,1,https://www.memphis.edu/psychology/undergraduate/thesisinformation.php
+q4,33,doc_06724.txt,0.1510,3,"['data', 'institut', 'learn']",1,"['data']",100.0,33.3,1,0,0,1,https://www.memphis.edu/fedex/research/data_science/about.php
+q4,34,doc_09275.txt,0.1500,3,"['data', 'institut', 'learn']",0,"[]",100.0,0.0,1,1,0,1,https://www.memphis.edu/cs/people/faculty_pages/vinhthuy-phan.php
+q4,35,doc_06099.txt,0.1494,2,"['data', 'institut']",0,"[]",66.7,0.0,0,0,0,0,https://www.memphis.edu/registrar/pdf-docs/forms/ferpa_stdt_research.pdf
+q4,36,doc_00838.txt,0.1480,3,"['data', 'institut', 'learn']",0,"[]",100.0,0.0,1,0,0,1,https://www.memphis.edu/research/researchers/compliance/researchdatasecurity.php
+q4,37,doc_06535.txt,0.1468,3,"['data', 'institut', 'learn']",0,"[]",100.0,0.0,1,1,0,1,https://www.memphis.edu/mediaroom/releases/2020/january/olneygrant.php
+q4,38,doc_06517.txt,0.1466,3,"['data', 'institut', 'learn']",0,"[]",100.0,0.0,1,0,0,1,https://www.memphis.edu/mediaroom/releases/2020/august/ccre.php
+q4,39,doc_09503.txt,0.1460,3,"['data', 'institut', 'learn']",0,"[]",100.0,0.0,1,0,0,1,https://catalog.memphis.edu/preview_program.php?catoid=35&poid=14488&returnto=2233
+q4,40,doc_06505.txt,0.1444,3,"['data', 'institut', 'learn']",0,"[]",100.0,0.0,1,1,0,1,https://www.memphis.edu/research/impact/press/cleverinsight_partnership.pdf
+q4,41,doc_09507.txt,0.1436,3,"['data', 'institut', 'learn']",0,"[]",100.0,0.0,1,0,0,1,https://www.memphis.edu/cs/courses/graduate.php
+q4,42,doc_00071.txt,0.1436,3,"['data', 'institut', 'learn']",0,"[]",100.0,0.0,1,0,0,1,https://www.memphis.edu/cs/programs/index.php
+q4,43,doc_01364.txt,0.1420,2,"['data', 'learn']",1,"['data']",66.7,33.3,0,0,0,0,https://www.memphis.edu/cs/pdfs/forms_ug_flowchart_data_f25.pdf
+q4,44,doc_04208.txt,0.1419,3,"['data', 'institut', 'learn']",0,"[]",100.0,0.0,1,0,0,1,https://www.memphis.edu/ieaaa/institutional_effectiveness/
+q4,45,doc_01328.txt,0.1415,3,"['data', 'institut', 'learn']",0,"[]",100.0,0.0,1,0,0,1,https://www.memphis.edu/cs/courses/index.php
+q4,46,doc_09544.txt,0.1404,2,"['data', 'learn']",0,"[]",66.7,0.0,0,0,0,0,https://www.memphis.edu/cs/courses/syllabi/4731.pdf
+q4,47,doc_09322.txt,0.1394,3,"['data', 'institut', 'learn']",0,"[]",100.0,0.0,1,1,1,1,https://www.memphis.edu/cs/news_and_events/news/2019_rus_ldi.php
+q4,48,doc_04956.txt,0.1377,3,"['data', 'institut', 'learn']",0,"[]",100.0,0.0,1,0,0,1,https://catalog.memphis.edu/preview_program.php?catoid=34&poid=14190&returnto=2099
+q4,49,doc_05763.txt,0.1377,3,"['data', 'institut', 'learn']",0,"[]",100.0,0.0,1,0,0,1,https://catalog.memphis.edu/preview_program.php?catoid=34&poid=14190&returnto=2106
+q4,50,doc_05452.txt,0.1375,3,"['data', 'institut', 'learn']",0,"[]",100.0,0.0,1,0,0,1,https://catalog.memphis.edu/preview_program.php?catoid=34&poid=14190&returnto=2181
+q4,51,doc_02416.txt,0.1366,3,"['data', 'institut', 'learn']",0,"[]",100.0,0.0,1,0,0,1,https://www.memphis.edu/publichealth/programs/archive/ms-biostat-dsph.php
+q4,52,doc_09262.txt,0.1355,3,"['data', 'institut', 'learn']",0,"[]",100.0,0.0,1,0,0,1,https://www.memphis.edu/cs/news_and_events/news/2023_papadopoulos_pimawat.php
+q4,53,doc_03031.txt,0.1354,3,"['data', 'institut', 'learn']",0,"[]",100.0,0.0,1,0,0,1,https://www.memphis.edu/cas/departments/divisions.php
+q4,54,doc_09955.txt,0.1347,3,"['data', 'institut', 'learn']",0,"[]",100.0,0.0,1,0,0,1,https://catalog.memphis.edu/preview_course_nopop.php?catoid=8&coid=44743
+q4,55,doc_00887.txt,0.1346,3,"['data', 'institut', 'learn']",0,"[]",100.0,0.0,1,0,0,1,https://www.memphis.edu/oir/external_reporting/index.php
+q4,56,doc_09837.txt,0.1327,3,"['data', 'institut', 'learn']",0,"[]",100.0,0.0,1,0,0,1,https://catalog.memphis.edu/preview_course_nopop.php?catoid=17&coid=110858
+q4,57,doc_09718.txt,0.1321,3,"['data', 'institut', 'learn']",0,"[]",100.0,0.0,1,0,0,1,https://catalog.memphis.edu/preview_course_nopop.php?catoid=26&coid=185082
+q4,58,doc_09754.txt,0.1315,3,"['data', 'institut', 'learn']",0,"[]",100.0,0.0,1,0,0,1,https://catalog.memphis.edu/preview_course_nopop.php?catoid=22&coid=152048
+q4,59,doc_09318.txt,0.1312,3,"['data', 'institut', 'learn']",0,"[]",100.0,0.0,1,1,0,1,https://www.memphis.edu/cs/news_and_events/news/2020_rus_fleming_nsf_iuse.php
+q4,60,doc_09879.txt,0.1310,3,"['data', 'institut', 'learn']",0,"[]",100.0,0.0,1,0,0,1,https://catalog.memphis.edu/preview_course_nopop.php?catoid=14&coid=90094
+q4,61,doc_06766.txt,0.1304,3,"['data', 'institut', 'learn']",0,"[]",100.0,0.0,1,1,0,1,https://www.memphis.edu/ccre/services/index.php
+q4,62,doc_06539.txt,0.1295,3,"['data', 'institut', 'learn']",0,"[]",100.0,0.0,1,1,1,1,https://www.memphis.edu/mediaroom/releases/2019/october/ldi.php
+q4,63,doc_09618.txt,0.1293,3,"['data', 'institut', 'learn']",0,"[]",100.0,0.0,1,0,0,1,https://catalog.memphis.edu/preview_course_nopop.php?catoid=34&coid=243541
+q4,64,doc_09654.txt,0.1293,3,"['data', 'institut', 'learn']",0,"[]",100.0,0.0,1,0,0,1,https://catalog.memphis.edu/preview_course_nopop.php?catoid=33&coid=235056
+q4,65,doc_09692.txt,0.1293,3,"['data', 'institut', 'learn']",0,"[]",100.0,0.0,1,0,0,1,https://catalog.memphis.edu/preview_course_nopop.php?catoid=30&coid=210322
+q4,66,doc_03667.txt,0.1292,3,"['data', 'institut', 'learn']",0,"[]",100.0,0.0,1,0,0,1,https://www.memphis.edu/its/about/network.php
+q4,67,doc_02149.txt,0.1291,3,"['data', 'institut', 'learn']",0,"[]",100.0,0.0,1,0,0,1,https://www.memphis.edu/fcbegrad/grad-certificates/index.php
+q4,68,doc_09895.txt,0.1289,3,"['data', 'institut', 'learn']",0,"[]",100.0,0.0,1,0,0,1,https://catalog.memphis.edu/preview_course_nopop.php?catoid=14&coid=90531
+q4,69,doc_09854.txt,0.1285,3,"['data', 'institut', 'learn']",0,"[]",100.0,0.0,1,0,0,1,https://catalog.memphis.edu/preview_course_nopop.php?catoid=17&coid=111295
+q4,70,doc_00845.txt,0.1284,3,"['data', 'institut', 'learn']",0,"[]",100.0,0.0,1,0,0,1,https://www.memphis.edu/fedex/training/index.php
+q4,71,doc_09734.txt,0.1282,3,"['data', 'institut', 'learn']",0,"[]",100.0,0.0,1,0,0,1,https://catalog.memphis.edu/preview_course_nopop.php?catoid=26&coid=185519
+q4,72,doc_02812.txt,0.1276,3,"['data', 'institut', 'learn']",0,"[]",100.0,0.0,1,0,0,1,https://www.memphis.edu/datascience/about/programrequirements.php
+q4,73,doc_09771.txt,0.1275,3,"['data', 'institut', 'learn']",0,"[]",100.0,0.0,1,0,0,1,https://catalog.memphis.edu/preview_course_nopop.php?catoid=22&coid=152485
+q4,74,doc_06768.txt,0.1270,3,"['data', 'institut', 'learn']",0,"[]",100.0,0.0,1,0,0,1,https://www.memphis.edu/ccre/people/index.php
+q4,75,doc_04194.txt,0.1268,3,"['data', 'institut', 'learn']",0,"[]",100.0,0.0,1,0,0,1,https://www.memphis.edu/fedex/research/dodcollaboration/adl_intiative.php
+q4,76,doc_04209.txt,0.1262,3,"['data', 'institut', 'learn']",1,"['data']",100.0,33.3,1,1,0,1,https://www.memphis.edu/ieaaa/assessment_data/
+q4,77,doc_06812.txt,0.1257,3,"['data', 'institut', 'learn']",0,"[]",100.0,0.0,1,0,0,1,https://www.memphis.edu/crep/services/index.php
+q4,78,doc_09617.txt,0.1255,3,"['data', 'institut', 'learn']",0,"[]",100.0,0.0,1,0,0,1,https://catalog.memphis.edu/preview_course_nopop.php?catoid=34&coid=243540
+q4,79,doc_09653.txt,0.1255,3,"['data', 'institut', 'learn']",0,"[]",100.0,0.0,1,0,0,1,https://catalog.memphis.edu/preview_course_nopop.php?catoid=33&coid=235055
+q4,80,doc_09691.txt,0.1255,3,"['data', 'institut', 'learn']",0,"[]",100.0,0.0,1,0,0,1,https://catalog.memphis.edu/preview_course_nopop.php?catoid=30&coid=210321
+q4,81,doc_09894.txt,0.1252,3,"['data', 'institut', 'learn']",0,"[]",100.0,0.0,1,0,0,1,https://catalog.memphis.edu/preview_course_nopop.php?catoid=14&coid=90530
+q4,82,doc_00292.txt,0.1248,3,"['data', 'institut', 'learn']",0,"[]",100.0,0.0,1,0,0,1,https://www.memphis.edu/psi/index.php
+q4,83,doc_09853.txt,0.1248,3,"['data', 'institut', 'learn']",0,"[]",100.0,0.0,1,0,0,1,https://catalog.memphis.edu/preview_course_nopop.php?catoid=17&coid=111294
+q4,84,doc_04834.txt,0.1245,3,"['data', 'institut', 'learn']",0,"[]",100.0,0.0,1,0,0,1,https://catalog.memphis.edu/preview_course_nopop.php?catoid=34&coid=242930
+q4,85,doc_09733.txt,0.1245,3,"['data', 'institut', 'learn']",0,"[]",100.0,0.0,1,0,0,1,https://catalog.memphis.edu/preview_course_nopop.php?catoid=26&coid=185518
+q4,86,doc_09770.txt,0.1239,3,"['data', 'institut', 'learn']",0,"[]",100.0,0.0,1,0,0,1,https://catalog.memphis.edu/preview_course_nopop.php?catoid=22&coid=152484
+q4,87,doc_09426.txt,0.1237,3,"['data', 'institut', 'learn']",0,"[]",100.0,0.0,1,0,0,1,https://www.memphis.edu/cs/news_and_events/news/2016_kumar_cyber_infrastructure.php
+q4,88,doc_06765.txt,0.1227,3,"['data', 'institut', 'learn']",0,"[]",100.0,0.0,1,0,0,1,https://www.memphis.edu/ccre/about/index.php
+q4,89,doc_04201.txt,0.1222,3,"['data', 'institut', 'learn']",0,"[]",100.0,0.0,1,0,0,1,https://www.memphis.edu/fedex/research/cast/leadership.php
+q4,90,doc_00438.txt,0.1221,3,"['data', 'institut', 'learn']",0,"[]",100.0,0.0,1,0,0,1,https://www.memphis.edu/payroll/index.php
+q4,91,doc_07018.txt,0.1220,2,"['data', 'institut']",1,"['data']",66.7,33.3,0,0,0,0,https://www.memphis.edu/oir/oirweb/WebReports/IPEDS/IPEDS_Graduation_Rates_200_Data_2223.pdf
+q4,92,doc_09333.txt,0.1216,3,"['data', 'institut', 'learn']",0,"[]",100.0,0.0,1,1,0,1,https://www.memphis.edu/cs/news_and_events/news/2018_asst_prof_iis.php
+q4,93,doc_04049.txt,0.1215,3,"['data', 'institut', 'learn']",0,"[]",100.0,0.0,1,0,0,1,https://www.memphis.edu/peerpower/about/index.php
+q4,94,doc_03850.txt,0.1213,3,"['data', 'institut', 'learn']",0,"[]",100.0,0.0,1,0,0,1,https://www.memphis.edu/sets/resources/index.php
+q4,95,doc_04435.txt,0.1212,3,"['data', 'institut', 'learn']",0,"[]",100.0,0.0,1,0,0,1,https://www.memphis.edu/publichealth/academics/degrees-programs/ebe-gradcert-ha.php
+q4,96,doc_06781.txt,0.1212,3,"['data', 'institut', 'learn']",0,"[]",100.0,0.0,1,0,0,1,https://www.memphis.edu/cfia/cae-programs/index.php
+q4,97,doc_09371.txt,0.1210,3,"['data', 'institut', 'learn']",0,"[]",100.0,0.0,1,0,0,1,https://www.memphis.edu/cs/news_and_events/news/2017_dasgupta_papers.php
+q4,98,doc_06818.txt,0.1209,3,"['data', 'institut', 'learn']",0,"[]",100.0,0.0,1,0,0,1,https://www.memphis.edu/crep/staff/bios/current/zoblotsky.php
+q4,99,doc_02617.txt,0.1205,3,"['data', 'institut', 'learn']",0,"[]",100.0,0.0,1,0,0,1,https://www.memphis.edu/ehs/sds/index.php
+q4,100,doc_00861.txt,0.1203,3,"['data', 'institut', 'learn']",0,"[]",100.0,0.0,1,0,0,1,https://www.memphis.edu/ccre/
+q5,1,doc_06257.txt,0.1676,2,"['intern', 'student']",0,"[]",66.7,0.0,0,1,0,1,https://www.memphis.edu/iss/international_admissions/index.php
+q5,2,doc_06142.txt,0.1646,2,"['intern', 'student']",0,"[]",66.7,0.0,0,1,0,1,https://www.memphis.edu/iss/new_international_students/arriving_to_memphis.php
+q5,3,doc_06258.txt,0.1587,2,"['intern', 'student']",0,"[]",66.7,0.0,0,1,0,1,https://www.memphis.edu/iss/new_international_students/index.php
+q5,4,doc_01135.txt,0.1565,2,"['intern', 'student']",0,"[]",66.7,0.0,0,0,0,0,https://www.memphis.edu/intl/news/index.php
+q5,5,doc_06140.txt,0.1548,2,"['intern', 'student']",0,"[]",66.7,0.0,0,1,0,1,https://www.memphis.edu/iss/current_international_students/scholarships.php
+q5,6,doc_03938.txt,0.1468,2,"['intern', 'student']",0,"[]",66.7,0.0,0,1,0,1,https://www.memphis.edu/cies/donate/index.php
+q5,7,doc_06260.txt,0.1408,2,"['intern', 'student']",0,"[]",66.7,0.0,0,1,0,1,https://www.memphis.edu/iss/resources/index.php
+q5,8,doc_01143.txt,0.1402,2,"['intern', 'student']",0,"[]",66.7,0.0,0,0,0,0,https://www.memphis.edu/intl/contact.php
+q5,9,doc_03747.txt,0.1394,2,"['intern', 'student']",0,"[]",66.7,0.0,0,0,0,0,https://www.memphis.edu/audit/newsletter.php
+q5,10,doc_06259.txt,0.1385,2,"['intern', 'student']",0,"[]",66.7,0.0,0,1,0,1,https://www.memphis.edu/iss/current_international_students/index.php
+q5,11,doc_09365.txt,0.1371,2,"['intern', 'student']",0,"[]",66.7,0.0,0,0,0,0,https://www.memphis.edu/cs/news_and_events/news/2018_study_international.php
+q5,12,doc_03936.txt,0.1366,2,"['intern', 'student']",0,"[]",66.7,0.0,0,0,0,0,https://www.memphis.edu/cies/resources/index.php
+q5,13,doc_00349.txt,0.1361,2,"['intern', 'student']",0,"[]",66.7,0.0,0,0,0,0,https://www.memphis.edu/intl/index.php
+q5,14,doc_03719.txt,0.1351,2,"['intern', 'student']",0,"[]",66.7,0.0,0,1,0,1,https://www.memphis.edu/fin/depts.php
+q5,15,doc_00765.txt,0.1348,2,"['intern', 'student']",0,"[]",66.7,0.0,0,1,0,1,https://www.memphis.edu/iss/
+q5,16,doc_00002.txt,0.1345,2,"['intern', 'student']",0,"[]",66.7,0.0,0,0,0,0,https://www.memphis.edu/search/
+q5,17,doc_04112.txt,0.1332,2,"['intern', 'student']",0,"[]",66.7,0.0,0,0,0,0,https://www.memphis.edu/studentemployment/policy.php
+q5,18,doc_04017.txt,0.1328,2,"['intern', 'student']",0,"[]",66.7,0.0,0,0,0,0,https://www.memphis.edu/iei/iei_students.php
+q5,19,doc_02156.txt,0.1326,2,"['intern', 'student']",1,"['student']",66.7,33.3,0,1,0,1,https://www.memphis.edu/fcbegrad/student_resources/admissions.php
+q5,20,doc_02640.txt,0.1324,2,"['intern', 'student']",0,"[]",66.7,0.0,0,0,0,0,https://www.memphis.edu/conferences/contactus/index.php
+q5,21,doc_02994.txt,0.1322,2,"['intern', 'student']",0,"[]",66.7,0.0,0,0,0,0,https://www.memphis.edu/nso/register/schedule.php
+q5,22,doc_03049.txt,0.1309,2,"['intern', 'student']",0,"[]",66.7,0.0,0,0,0,0,https://www.memphis.edu/planning/future.php
+q5,23,doc_01134.txt,0.1305,2,"['intern', 'student']",0,"[]",66.7,0.0,0,0,0,0,https://www.memphis.edu/intl/people/index.php
+q5,24,doc_03935.txt,0.1302,2,"['intern', 'student']",0,"[]",66.7,0.0,0,1,0,1,https://www.memphis.edu/cies/programs/index.php
+q5,25,doc_08556.txt,0.1301,2,"['intern', 'student']",0,"[]",66.7,0.0,0,0,0,0,https://www.memphis.edu/intl/career-opportunities/university-resources.php
+q5,26,doc_00227.txt,0.1300,2,"['intern', 'student']",0,"[]",66.7,0.0,0,0,0,0,https://www.memphis.edu/admissions/basics/int-apply.php
+q5,27,doc_02162.txt,0.1300,2,"['intern', 'student']",1,"['student']",66.7,33.3,0,1,0,1,https://www.memphis.edu/fcbegrad/student_resources/faq.php
+q5,28,doc_06854.txt,0.1299,2,"['intern', 'student']",0,"[]",66.7,0.0,0,0,0,0,https://www.memphis.edu/artsandhealth/events/index.php
+q5,29,doc_05986.txt,0.1295,2,"['intern', 'student']",0,"[]",66.7,0.0,0,0,0,0,https://catalog.memphis.edu/preview_entity.php?catoid=34&ent_oid=2049&returnto=2107
+q5,30,doc_07083.txt,0.1294,2,"['intern', 'student']",0,"[]",66.7,0.0,0,1,0,1,https://libguides.memphis.edu/is
+q5,31,doc_03921.txt,0.1289,2,"['intern', 'student']",0,"[]",66.7,0.0,0,0,0,0,https://www.memphis.edu/careerservices/events/calendar.php
+q5,32,doc_02292.txt,0.1286,2,"['intern', 'student']",0,"[]",66.7,0.0,0,0,0,0,https://www.memphis.edu/et/current/policies.php
+q5,33,doc_02458.txt,0.1283,2,"['intern', 'student']",0,"[]",66.7,0.0,0,0,0,0,https://www.memphis.edu/financialaid/contact/index.php
+q5,34,doc_03917.txt,0.1281,2,"['intern', 'student']",0,"[]",66.7,0.0,0,0,0,0,https://www.memphis.edu/careerservices/students-alumni/index.php
+q5,35,doc_01307.txt,0.1275,2,"['intern', 'student']",0,"[]",66.7,0.0,0,0,0,0,https://www.memphis.edu/earthsciences/apply_here.php
+q5,36,doc_04037.txt,0.1266,2,"['intern', 'student']",0,"[]",66.7,0.0,0,0,0,0,https://www.memphis.edu/osa/parents/index.php
+q5,37,doc_02150.txt,0.1264,2,"['intern', 'student']",1,"['student']",66.7,33.3,0,1,0,1,https://www.memphis.edu/fcbegrad/student_resources/index.php
+q5,38,doc_06081.txt,0.1263,2,"['intern', 'student']",0,"[]",66.7,0.0,0,0,0,0,https://www.memphis.edu/registrar/forms/lambuth.php
+q5,39,doc_02128.txt,0.1262,2,"['intern', 'student']",0,"[]",66.7,0.0,0,0,0,0,https://www.memphis.edu/fcbe/calendar/index.php
+q5,40,doc_01317.txt,0.1261,2,"['intern', 'student']",0,"[]",66.7,0.0,0,0,0,0,https://www.memphis.edu/cs/future_students/index.php
+q5,41,doc_07858.txt,0.1245,2,"['intern', 'student']",0,"[]",66.7,0.0,0,0,0,0,https://www.memphis.edu/uofmmagazine/publications/2023/index.php
+q5,42,doc_01858.txt,0.1242,2,"['intern', 'student']",0,"[]",66.7,0.0,0,0,0,0,https://www.memphis.edu/icl/integrative_studies/students/index.php
+q5,43,doc_02898.txt,0.1241,2,"['intern', 'student']",0,"[]",66.7,0.0,0,0,0,0,https://www.memphis.edu/sete/about/index.php
+q5,44,doc_04208.txt,0.1239,2,"['intern', 'student']",0,"[]",66.7,0.0,0,0,0,0,https://www.memphis.edu/ieaaa/institutional_effectiveness/
+q5,45,doc_03321.txt,0.1236,2,"['intern', 'student']",1,"['student']",66.7,33.3,0,0,0,0,https://www.memphis.edu/supportcas/student-support/index.php
+q5,46,doc_08551.txt,0.1234,2,"['intern', 'student']",1,"['student']",66.7,33.3,0,0,0,0,https://www.memphis.edu/intl/people/student-board-members.php
+q5,47,doc_03603.txt,0.1233,2,"['intern', 'student']",0,"[]",66.7,0.0,0,0,0,0,https://www.memphis.edu/accounting/links.php
+q5,48,doc_09334.txt,0.1233,2,"['intern', 'student']",0,"[]",66.7,0.0,0,0,0,0,https://www.memphis.edu/cs/news_and_events/news/2018_acm_ip.php
+q5,49,doc_02682.txt,0.1230,2,"['intern', 'student']",0,"[]",66.7,0.0,0,0,0,0,https://www.memphis.edu/advising/contactus.php
+q5,50,doc_08332.txt,0.1228,2,"['intern', 'student']",0,"[]",66.7,0.0,0,0,0,0,https://www.memphis.edu/history/faculty/grad_students.php
+q5,51,doc_00550.txt,0.1223,2,"['intern', 'student']",1,"['student']",66.7,33.3,0,0,0,0,https://www.memphis.edu/student-affairs/bookstores/index.php
+q5,52,doc_02293.txt,0.1223,2,"['intern', 'student']",0,"[]",66.7,0.0,0,0,0,0,https://www.memphis.edu/et/current/employment.php
+q5,53,doc_02878.txt,0.1221,2,"['intern', 'student']",0,"[]",66.7,0.0,0,0,0,0,https://www.memphis.edu/psi/events/index.php
+q5,54,doc_02454.txt,0.1221,2,"['intern', 'student']",0,"[]",66.7,0.0,0,0,0,0,https://www.memphis.edu/financialaid/law/index.php
+q5,55,doc_00508.txt,0.1220,2,"['intern', 'student']",0,"[]",66.7,0.0,0,1,0,1,https://www.memphis.edu/admissions/admitted/index.php
+q5,56,doc_06241.txt,0.1220,2,"['intern', 'student']",0,"[]",66.7,0.0,0,0,0,0,https://www.memphis.edu/law/events/
+q5,57,doc_04401.txt,0.1218,2,"['intern', 'student']",0,"[]",66.7,0.0,0,0,0,0,https://www.memphis.edu/enrollment/additional_links/
+q5,58,doc_04033.txt,0.1217,2,"['intern', 'student']",0,"[]",66.7,0.0,0,0,0,0,https://www.memphis.edu/fellowships/workshops/index.php
+q5,59,doc_01309.txt,0.1217,2,"['intern', 'student']",0,"[]",66.7,0.0,0,0,0,0,https://www.memphis.edu/earthsciences/field_opportunities.php
+q5,60,doc_08622.txt,0.1213,2,"['intern', 'student']",0,"[]",66.7,0.0,0,0,0,0,https://www.memphis.edu/intl/internships/index.php
+q5,61,doc_03028.txt,0.1212,2,"['intern', 'student']",0,"[]",66.7,0.0,0,0,0,0,https://www.memphis.edu/cas/events/index.php
+q5,62,doc_03343.txt,0.1211,2,"['intern', 'student']",0,"[]",66.7,0.0,0,0,0,0,https://www.memphis.edu/universityschools/calendar/index.php
+q5,63,doc_07859.txt,0.1209,2,"['intern', 'student']",0,"[]",66.7,0.0,0,0,0,0,https://www.memphis.edu/uofmmagazine/publications/2022/index.php
+q5,64,doc_03600.txt,0.1206,2,"['intern', 'student']",0,"[]",66.7,0.0,0,0,0,0,https://www.memphis.edu/accounting/areas.php
+q5,65,doc_09477.txt,0.1204,2,"['intern', 'student']",1,"['student']",66.7,33.3,0,0,0,0,https://www.memphis.edu/cs/research/student_research.php
+q5,66,doc_03682.txt,0.1198,2,"['intern', 'student']",0,"[]",66.7,0.0,0,0,0,0,https://www.memphis.edu/drs/lambuth/index.php
+q5,67,doc_03183.txt,0.1197,2,"['intern', 'student']",0,"[]",66.7,0.0,0,0,0,0,https://www.memphis.edu/indium/funding/
+q5,68,doc_03298.txt,0.1196,2,"['intern', 'student']",0,"[]",66.7,0.0,0,0,0,0,https://www.memphis.edu/publichealth/news/events.php
+q5,69,doc_04266.txt,0.1196,2,"['intern', 'student']",0,"[]",66.7,0.0,0,0,0,0,https://www.memphis.edu/development/resources/release.php
+q5,70,doc_04402.txt,0.1195,2,"['intern', 'student']",0,"[]",66.7,0.0,0,0,0,0,https://www.memphis.edu/enrollment/calendars/index.php
+q5,71,doc_06261.txt,0.1193,2,"['intern', 'student']",0,"[]",66.7,0.0,0,1,0,1,https://www.memphis.edu/iss/contact_us/index.php
+q5,72,doc_09197.txt,0.1193,2,"['intern', 'student']",0,"[]",66.7,0.0,0,1,0,1,https://www.memphis.edu/graduateadmissions/international/add_requirements.php
+q5,73,doc_01630.txt,0.1192,2,"['intern', 'student']",0,"[]",66.7,0.0,0,0,0,0,https://www.memphis.edu/artanddesign/events/index.php
+q5,74,doc_06844.txt,0.1192,2,"['intern', 'student']",0,"[]",66.7,0.0,0,0,0,0,https://www.memphis.edu/crews/events/index.php
+q5,75,doc_08327.txt,0.1191,2,"['intern', 'student']",0,"[]",66.7,0.0,0,0,0,0,https://www.memphis.edu/history/online/forms_apps.php
+q5,76,doc_00570.txt,0.1191,2,"['intern', 'student']",0,"[]",66.7,0.0,0,0,0,0,https://www.memphis.edu/veterans/resources/campus.php
+q5,77,doc_02218.txt,0.1190,2,"['intern', 'student']",0,"[]",66.7,0.0,0,1,0,1,https://www.memphis.edu/herff/departments/brochure.php
+q5,78,doc_07861.txt,0.1190,2,"['intern', 'student']",0,"[]",66.7,0.0,0,0,0,0,https://www.memphis.edu/uofmmagazine/publications/2020/index.php
+q5,79,doc_09360.txt,0.1190,2,"['intern', 'student']",0,"[]",66.7,0.0,0,0,0,0,https://www.memphis.edu/cs/news_and_events/news/2018_newsletter_spring.php
+q5,80,doc_01141.txt,0.1190,2,"['intern', 'student']",0,"[]",66.7,0.0,0,0,0,0,https://www.memphis.edu/intl/resources/index.php
+q5,81,doc_08621.txt,0.1189,2,"['intern', 'student']",0,"[]",66.7,0.0,0,0,0,0,https://www.memphis.edu/intl/scholarships/index.php
+q5,82,doc_02999.txt,0.1188,2,"['intern', 'student']",0,"[]",66.7,0.0,0,0,0,0,https://www.memphis.edu/icl/idt/students/index.php
+q5,83,doc_08505.txt,0.1186,2,"['intern', 'student']",0,"[]",66.7,0.0,0,0,0,0,https://www.memphis.edu/history/graduate/financial_aid.php
+q5,84,doc_00630.txt,0.1185,2,"['intern', 'student']",0,"[]",66.7,0.0,0,0,0,0,https://www.memphis.edu/lambuth/admissions/applynow.php
+q5,85,doc_07862.txt,0.1184,2,"['intern', 'student']",0,"[]",66.7,0.0,0,0,0,0,https://www.memphis.edu/uofmmagazine/publications/2019/index.php
+q5,86,doc_01400.txt,0.1183,2,"['intern', 'student']",0,"[]",66.7,0.0,0,0,0,0,https://www.memphis.edu/wmst/contact.php
+q5,87,doc_02872.txt,0.1182,2,"['intern', 'student']",0,"[]",66.7,0.0,0,0,0,0,https://www.memphis.edu/aa/about/contact_us.php
+q5,88,doc_03180.txt,0.1181,2,"['intern', 'student']",0,"[]",66.7,0.0,0,0,0,0,https://www.memphis.edu/indium/students/index.php
+q5,89,doc_04113.txt,0.1178,2,"['intern', 'student']",0,"[]",66.7,0.0,0,1,0,1,https://www.memphis.edu/studentemployment/contact.php
+q5,90,doc_06924.txt,0.1178,2,"['intern', 'student']",0,"[]",66.7,0.0,0,0,0,0,https://www.memphis.edu/fedex/emerging_tech/
+q5,91,doc_04400.txt,0.1178,2,"['intern', 'student']",0,"[]",66.7,0.0,0,0,0,0,https://www.memphis.edu/enrollment/contact_us.php
+q5,92,doc_02247.txt,0.1177,2,"['intern', 'student']",0,"[]",66.7,0.0,0,0,0,0,https://www.memphis.edu/et/about/index.php
+q5,93,doc_04159.txt,0.1176,2,"['intern', 'student']",0,"[]",66.7,0.0,0,0,0,0,https://www.memphis.edu/tigerlife/calendar.php
+q5,94,doc_00707.txt,0.1175,2,"['intern', 'student']",0,"[]",66.7,0.0,0,1,0,1,https://www.memphis.edu/graduateadmissions/international/index.php
+q5,95,doc_00457.txt,0.1174,2,"['intern', 'student']",0,"[]",66.7,0.0,0,1,0,1,https://www.memphis.edu/cies/index.php
+q5,96,doc_02410.txt,0.1174,2,"['intern', 'student']",0,"[]",66.7,0.0,0,1,0,1,https://www.memphis.edu/publichealth/resources/index.php
+q5,97,doc_02632.txt,0.1174,2,"['intern', 'student']",0,"[]",66.7,0.0,0,0,0,0,https://www.memphis.edu/bf/communications.php
+q5,98,doc_02462.txt,0.1173,2,"['intern', 'student']",0,"[]",66.7,0.0,0,0,0,0,https://www.memphis.edu/admissions/learn-more/
+q5,99,doc_03534.txt,0.1172,2,"['intern', 'student']",0,"[]",66.7,0.0,0,0,0,0,https://www.memphis.edu/report/contactus.php
+q5,100,doc_01616.txt,0.1171,2,"['intern', 'student']",0,"[]",66.7,0.0,0,0,0,0,https://www.memphis.edu/msci/grad/handbook.php
+q6,1,doc_07216.txt,0.3434,2,"['computer', 'scienc']",0,"[]",66.7,0.0,0,1,0,1,https://digitalcommons.memphis.edu/cas-cs/
+q6,2,doc_09471.txt,0.2802,3,"['admiss', 'computer', 'scienc']",0,"[]",100.0,0.0,1,1,1,1,https://www.memphis.edu/cs/financial_aid/index.php
+q6,3,doc_01326.txt,0.2743,3,"['admiss', 'computer', 'scienc']",0,"[]",100.0,0.0,1,1,0,1,https://www.memphis.edu/cs/programs/online.php
+q6,4,doc_07270.txt,0.2664,2,"['computer', 'scienc']",1,"['computer']",66.7,33.3,0,0,0,0,https://digitalcommons.memphis.edu/electrical-computer-engineering/
+q6,5,doc_00100.txt,0.2512,3,"['admiss', 'computer', 'scienc']",1,"['computer']",100.0,33.3,1,1,1,1,https://www.memphis.edu/cs/programs/ms_computer_science.php
+q6,6,doc_01317.txt,0.2507,3,"['admiss', 'computer', 'scienc']",0,"[]",100.0,0.0,1,1,0,1,https://www.memphis.edu/cs/future_students/index.php
+q6,7,doc_05706.txt,0.2452,3,"['admiss', 'computer', 'scienc']",0,"[]",100.0,0.0,1,1,0,1,https://catalog.memphis.edu/preview_entity.php?catoid=34&ent_oid=1997&returnto=2106
+q6,8,doc_09297.txt,0.2436,3,"['admiss', 'computer', 'scienc']",0,"[]",100.0,0.0,1,1,0,1,https://www.memphis.edu/cs/news_and_events/news/2021_nsf_cs_ed.php
+q6,9,doc_00099.txt,0.2430,3,"['admiss', 'computer', 'scienc']",1,"['computer']",100.0,33.3,1,1,0,1,https://www.memphis.edu/cs/programs/phd_computer_science.php
+q6,10,doc_09248.txt,0.2394,3,"['admiss', 'computer', 'scienc']",0,"[]",100.0,0.0,1,1,0,1,https://www.memphis.edu/cs/news_and_events/colloquium.php
+q6,11,doc_01327.txt,0.2331,3,"['admiss', 'computer', 'scienc']",0,"[]",100.0,0.0,1,1,0,1,https://www.memphis.edu/cs/career_opportunities/index.php
+q6,12,doc_02238.txt,0.2322,3,"['admiss', 'computer', 'scienc']",0,"[]",100.0,0.0,1,1,0,1,https://www.memphis.edu/eece/programs/cpe.php
+q6,13,doc_09373.txt,0.2254,3,"['admiss', 'computer', 'scienc']",0,"[]",100.0,0.0,1,1,0,1,https://www.memphis.edu/cs/news_and_events/news/2017_instructor.php
+q6,14,doc_00071.txt,0.2245,3,"['admiss', 'computer', 'scienc']",0,"[]",100.0,0.0,1,1,0,1,https://www.memphis.edu/cs/programs/index.php
+q6,15,doc_01329.txt,0.2229,3,"['admiss', 'computer', 'scienc']",0,"[]",100.0,0.0,1,1,0,1,https://www.memphis.edu/cs/contact/index.php
+q6,16,doc_09360.txt,0.2228,3,"['admiss', 'computer', 'scienc']",0,"[]",100.0,0.0,1,1,0,1,https://www.memphis.edu/cs/news_and_events/news/2018_newsletter_spring.php
+q6,17,doc_09236.txt,0.2214,3,"['admiss', 'computer', 'scienc']",0,"[]",100.0,0.0,1,1,0,1,https://www.memphis.edu/cs/about/rankings.php
+q6,18,doc_09300.txt,0.2189,3,"['admiss', 'computer', 'scienc']",0,"[]",100.0,0.0,1,1,0,1,https://www.memphis.edu/cs/news_and_events/news/2020_cfia_research_asst_prof.php
+q6,19,doc_09510.txt,0.2178,3,"['admiss', 'computer', 'scienc']",0,"[]",100.0,0.0,1,1,0,1,https://www.memphis.edu/cs/courses/online.php
+q6,20,doc_00072.txt,0.2160,3,"['admiss', 'computer', 'scienc']",0,"[]",100.0,0.0,1,1,0,1,https://www.memphis.edu/cs/programs/bs_conc_cyber_security.php
+q6,21,doc_09562.txt,0.2152,3,"['admiss', 'computer', 'scienc']",0,"[]",100.0,0.0,1,1,0,1,https://www.memphis.edu/cs/cs_capstone/spring_25_project_pages/showcase.php
+q6,22,doc_09446.txt,0.2138,3,"['admiss', 'computer', 'scienc']",0,"[]",100.0,0.0,1,1,0,1,https://www.memphis.edu/cs/news_and_events/news/2016_newsletter_fall_2015.php
+q6,23,doc_09434.txt,0.2135,3,"['admiss', 'computer', 'scienc']",0,"[]",100.0,0.0,1,1,0,1,https://www.memphis.edu/cs/news_and_events/news/2016_newsletter_spring_2016.php
+q6,24,doc_09369.txt,0.2133,3,"['admiss', 'computer', 'scienc']",0,"[]",100.0,0.0,1,1,0,1,https://www.memphis.edu/cs/news_and_events/news/2018_newsletter_winter.php
+q6,25,doc_09486.txt,0.2128,3,"['admiss', 'computer', 'scienc']",0,"[]",100.0,0.0,1,1,0,1,https://www.memphis.edu/cs/people/faculty_pages/kathryn-bridson.php
+q6,26,doc_09406.txt,0.2095,3,"['admiss', 'computer', 'scienc']",0,"[]",100.0,0.0,1,1,0,1,https://www.memphis.edu/cs/news_and_events/news/2017_newsletter_winter.php
+q6,27,doc_09473.txt,0.2092,3,"['admiss', 'computer', 'scienc']",0,"[]",100.0,0.0,1,1,0,1,https://www.memphis.edu/cs/current_students/tutoring.php
+q6,28,doc_09241.txt,0.2089,3,"['admiss', 'computer', 'scienc']",0,"[]",100.0,0.0,1,1,1,1,https://www.memphis.edu/cs/people/faculty_pages/christos-papadopoulos.php
+q6,29,doc_09491.txt,0.2088,3,"['admiss', 'computer', 'scienc']",0,"[]",100.0,0.0,1,1,1,1,https://www.memphis.edu/cs/people/faculty_pages/brodrick-stigall.php
+q6,30,doc_09392.txt,0.2082,3,"['admiss', 'computer', 'scienc']",0,"[]",100.0,0.0,1,1,0,1,https://www.memphis.edu/cs/news_and_events/news/2017_instructor_position_2.php
+q6,31,doc_09416.txt,0.2061,3,"['admiss', 'computer', 'scienc']",0,"[]",100.0,0.0,1,1,0,1,https://www.memphis.edu/cs/news_and_events/news/2016_scholarship_apps.php
+q6,32,doc_09487.txt,0.2041,3,"['admiss', 'computer', 'scienc']",0,"[]",100.0,0.0,1,1,0,1,https://www.memphis.edu/cs/people/faculty_pages/amy-cook.php
+q6,33,doc_00193.txt,0.2040,3,"['admiss', 'computer', 'scienc']",0,"[]",100.0,0.0,1,0,0,1,https://www.memphis.edu/eece/programs/index.php
+q6,34,doc_09480.txt,0.2021,3,"['admiss', 'computer', 'scienc']",0,"[]",100.0,0.0,1,1,0,1,https://www.memphis.edu/cs/people/staff.php
+q6,35,doc_09328.txt,0.2011,3,"['admiss', 'computer', 'scienc']",0,"[]",100.0,0.0,1,1,0,1,https://www.memphis.edu/cs/news_and_events/news/2019_alumni_assoc_dra_wang.php
+q6,36,doc_09303.txt,0.2002,3,"['admiss', 'computer', 'scienc']",0,"[]",100.0,0.0,1,1,0,1,https://www.memphis.edu/cs/news_and_events/news/2020_fall_faculty_accolades.php
+q6,37,doc_02688.txt,0.1998,3,"['admiss', 'computer', 'scienc']",0,"[]",100.0,0.0,1,1,0,1,https://www.memphis.edu/efiles/newsletters.php
+q6,38,doc_09439.txt,0.1998,3,"['admiss', 'computer', 'scienc']",0,"[]",100.0,0.0,1,1,0,1,https://www.memphis.edu/cs/news_and_events/news/2016_instructor_position.php
+q6,39,doc_09268.txt,0.1986,3,"['admiss', 'computer', 'scienc']",0,"[]",100.0,0.0,1,1,0,1,https://www.memphis.edu/cs/news_and_events/news/2023_502_project.php
+q6,40,doc_01324.txt,0.1982,3,"['admiss', 'computer', 'scienc']",0,"[]",100.0,0.0,1,1,0,1,https://www.memphis.edu/cs/programs/grad_cert.php
+q6,41,doc_09365.txt,0.1971,3,"['admiss', 'computer', 'scienc']",0,"[]",100.0,0.0,1,1,0,1,https://www.memphis.edu/cs/news_and_events/news/2018_study_international.php
+q6,42,doc_09477.txt,0.1971,3,"['admiss', 'computer', 'scienc']",0,"[]",100.0,0.0,1,1,0,1,https://www.memphis.edu/cs/research/student_research.php
+q6,43,doc_09478.txt,0.1963,3,"['admiss', 'computer', 'scienc']",0,"[]",100.0,0.0,1,1,0,1,https://www.memphis.edu/cs/people/affiliates.php
+q6,44,doc_09319.txt,0.1956,3,"['admiss', 'computer', 'scienc']",0,"[]",100.0,0.0,1,1,0,1,https://www.memphis.edu/cs/news_and_events/news/2020_memphis_data.php
+q6,45,doc_09496.txt,0.1954,3,"['admiss', 'computer', 'scienc']",0,"[]",100.0,0.0,1,1,0,1,https://www.memphis.edu/cs/outreach/game_design_camp.php
+q6,46,doc_02735.txt,0.1943,3,"['admiss', 'computer', 'scienc']",0,"[]",100.0,0.0,1,1,0,1,https://www.memphis.edu/cs/news_and_events/news/2025_faculty_recognition.php
+q6,47,doc_09235.txt,0.1937,3,"['admiss', 'computer', 'scienc']",0,"[]",100.0,0.0,1,1,0,1,https://www.memphis.edu/cs/about/chairs_message.php
+q6,48,doc_09443.txt,0.1932,3,"['admiss', 'computer', 'scienc']",0,"[]",100.0,0.0,1,1,0,1,https://www.memphis.edu/cs/news_and_events/news/2016_research_asst_prof.php
+q6,49,doc_09458.txt,0.1928,3,"['admiss', 'computer', 'scienc']",0,"[]",100.0,0.0,1,1,0,1,https://www.memphis.edu/cs/news_and_events/news/2015_new_grants.php
+q6,50,doc_01318.txt,0.1920,3,"['admiss', 'computer', 'scienc']",0,"[]",100.0,0.0,1,1,0,1,https://www.memphis.edu/cs/current_students/index.php
+q6,51,doc_09317.txt,0.1917,3,"['admiss', 'computer', 'scienc']",0,"[]",100.0,0.0,1,1,0,1,https://www.memphis.edu/cs/news_and_events/news/2020_watson_nsf_career.php
+q6,52,doc_09481.txt,0.1914,3,"['admiss', 'computer', 'scienc']",0,"[]",100.0,0.0,1,1,0,1,https://www.memphis.edu/cs/people/postdoc_researchers.php
+q6,53,doc_09299.txt,0.1909,3,"['admiss', 'computer', 'scienc']",0,"[]",100.0,0.0,1,1,0,1,https://www.memphis.edu/cs/news_and_events/news/2020_python_workshops_virtual.php
+q6,54,doc_05132.txt,0.1901,3,"['admiss', 'computer', 'scienc']",0,"[]",100.0,0.0,1,0,0,1,https://catalog.memphis.edu/preview_program.php?catoid=34&poid=13958&returnto=2099
+q6,55,doc_09323.txt,0.1895,3,"['admiss', 'computer', 'scienc']",0,"[]",100.0,0.0,1,1,0,1,https://www.memphis.edu/cs/news_and_events/news/2019_map901_gcn.php
+q6,56,doc_01325.txt,0.1892,3,"['admiss', 'computer', 'scienc']",0,"[]",100.0,0.0,1,1,0,1,https://www.memphis.edu/cs/programs/grad_cert_data_science.php
+q6,57,doc_02234.txt,0.1891,3,"['admiss', 'computer', 'scienc']",0,"[]",100.0,0.0,1,0,0,1,https://www.memphis.edu/eece/about/index.php
+q6,58,doc_09372.txt,0.1883,3,"['admiss', 'computer', 'scienc']",0,"[]",100.0,0.0,1,1,0,1,https://www.memphis.edu/cs/news_and_events/news/2017_python_workshop.php
+q6,59,doc_05554.txt,0.1877,3,"['admiss', 'computer', 'scienc']",0,"[]",100.0,0.0,1,0,0,1,https://catalog.memphis.edu/preview_program.php?catoid=34&poid=13958&returnto=2181
+q6,60,doc_06016.txt,0.1877,3,"['admiss', 'computer', 'scienc']",0,"[]",100.0,0.0,1,0,0,1,https://catalog.memphis.edu/preview_program.php?catoid=34&poid=13958&returnto=2111
+q6,61,doc_05604.txt,0.1855,3,"['admiss', 'computer', 'scienc']",0,"[]",100.0,0.0,1,0,0,1,https://catalog.memphis.edu/preview_program.php?catoid=34&poid=13958&returnto=2187
+q6,62,doc_09600.txt,0.1841,3,"['admiss', 'computer', 'scienc']",0,"[]",100.0,0.0,1,1,0,1,https://catalog.memphis.edu/preview_course_nopop.php?catoid=34&coid=246665
+q6,63,doc_02185.txt,0.1840,2,"['computer', 'scienc']",0,"[]",66.7,0.0,0,1,0,1,https://international.memphis.edu/
+q6,64,doc_09636.txt,0.1840,3,"['admiss', 'computer', 'scienc']",0,"[]",100.0,0.0,1,1,0,1,https://catalog.memphis.edu/preview_course_nopop.php?catoid=33&coid=238181
+q6,65,doc_09672.txt,0.1840,3,"['admiss', 'computer', 'scienc']",0,"[]",100.0,0.0,1,1,0,1,https://catalog.memphis.edu/preview_course_nopop.php?catoid=30&coid=213450
+q6,66,doc_09334.txt,0.1839,3,"['admiss', 'computer', 'scienc']",0,"[]",100.0,0.0,1,1,0,1,https://www.memphis.edu/cs/news_and_events/news/2018_acm_ip.php
+q6,67,doc_09490.txt,0.1838,3,"['admiss', 'computer', 'scienc']",0,"[]",100.0,0.0,1,1,0,1,https://www.memphis.edu/cs/people/faculty_pages/fatih-sen.php
+q6,68,doc_09342.txt,0.1837,3,"['admiss', 'computer', 'scienc']",0,"[]",100.0,0.0,1,1,0,1,https://www.memphis.edu/cs/news_and_events/news/2018_wreg_mosakheil.php
+q6,69,doc_09463.txt,0.1835,3,"['admiss', 'computer', 'scienc']",0,"[]",100.0,0.0,1,1,0,1,https://www.memphis.edu/cs/news_and_events/news/2015_fleming_ecra.php
+q6,70,doc_09711.txt,0.1824,3,"['admiss', 'computer', 'scienc']",0,"[]",100.0,0.0,1,1,0,1,https://catalog.memphis.edu/preview_course_nopop.php?catoid=26&coid=188649
+q6,71,doc_09489.txt,0.1822,3,"['admiss', 'computer', 'scienc']",0,"[]",100.0,0.0,1,1,0,1,https://www.memphis.edu/cs/people/faculty_pages/haomiao-ni.php
+q6,72,doc_09747.txt,0.1814,3,"['admiss', 'computer', 'scienc']",0,"[]",100.0,0.0,1,1,0,1,https://catalog.memphis.edu/preview_course_nopop.php?catoid=22&coid=155615
+q6,73,doc_09495.txt,0.1813,3,"['admiss', 'computer', 'scienc']",0,"[]",100.0,0.0,1,1,0,1,https://www.memphis.edu/cs/outreach/ds_workshops.php
+q6,74,doc_09485.txt,0.1808,3,"['admiss', 'computer', 'scienc']",0,"[]",100.0,0.0,1,1,0,1,https://www.memphis.edu/cs/people/faculty_pages/brandon-booth.php
+q6,75,doc_09349.txt,0.1806,3,"['admiss', 'computer', 'scienc']",0,"[]",100.0,0.0,1,1,0,1,https://www.memphis.edu/cs/news_and_events/news/2018_rus_fleming_nsf.php
+q6,76,doc_09275.txt,0.1803,3,"['admiss', 'computer', 'scienc']",0,"[]",100.0,0.0,1,1,0,1,https://www.memphis.edu/cs/people/faculty_pages/vinhthuy-phan.php
+q6,77,doc_09956.txt,0.1800,3,"['admiss', 'computer', 'scienc']",0,"[]",100.0,0.0,1,1,0,1,https://catalog.memphis.edu/preview_course_nopop.php?catoid=8&coid=44770
+q6,78,doc_09466.txt,0.1793,3,"['admiss', 'computer', 'scienc']",0,"[]",100.0,0.0,1,1,0,1,https://www.memphis.edu/cs/news_and_events/news/2015_cyber_defense_research.php
+q6,79,doc_09290.txt,0.1793,3,"['admiss', 'computer', 'scienc']",0,"[]",100.0,0.0,1,1,0,1,https://www.memphis.edu/cs/news_and_events/news/2021_fall_faculty_accolades.php
+q6,80,doc_09325.txt,0.1792,3,"['admiss', 'computer', 'scienc']",0,"[]",100.0,0.0,1,1,0,1,https://www.memphis.edu/cs/news_and_events/news/2019_summer_camps.php
+q6,81,doc_09250.txt,0.1790,3,"['admiss', 'computer', 'scienc']",0,"[]",100.0,0.0,1,1,0,1,https://www.memphis.edu/cs/news_and_events/news/2024_cfia_training_grant.php
+q6,82,doc_09239.txt,0.1786,3,"['admiss', 'computer', 'scienc']",0,"[]",100.0,0.0,1,1,0,1,https://www.memphis.edu/cs/news_and_events/newsletters.php
+q6,83,doc_09352.txt,0.1784,3,"['admiss', 'computer', 'scienc']",0,"[]",100.0,0.0,1,1,0,1,https://www.memphis.edu/cs/news_and_events/news/2018_watson_ecra.php
+q6,84,doc_09943.txt,0.1779,3,"['admiss', 'computer', 'scienc']",0,"[]",100.0,0.0,1,1,0,1,https://catalog.memphis.edu/preview_course_nopop.php?catoid=8&coid=44740
+q6,85,doc_09351.txt,0.1776,3,"['admiss', 'computer', 'scienc']",0,"[]",100.0,0.0,1,1,1,1,https://www.memphis.edu/cs/news_and_events/news/2018_dasgupta_tech_camp.php
+q6,86,doc_05711.txt,0.1775,3,"['admiss', 'computer', 'scienc']",0,"[]",100.0,0.0,1,1,0,1,https://catalog.memphis.edu/preview_program.php?catoid=34&poid=13960&returnto=2106
+q6,87,doc_09302.txt,0.1774,3,"['admiss', 'computer', 'scienc']",0,"[]",100.0,0.0,1,1,0,1,https://www.memphis.edu/cs/news_and_events/news/2020_lee_usm.php
+q6,88,doc_09280.txt,0.1773,3,"['admiss', 'computer', 'scienc']",0,"[]",100.0,0.0,1,1,0,1,https://www.memphis.edu/cs/news_and_events/news/2022_fall_faculty_accolades.php
+q6,89,doc_09965.txt,0.1770,3,"['admiss', 'computer', 'scienc']",0,"[]",100.0,0.0,1,1,0,1,https://catalog.memphis.edu/preview_program.php?catoid=33&poid=13410&returnto=2069&print
+q6,90,doc_09379.txt,0.1770,3,"['admiss', 'computer', 'scienc']",0,"[]",100.0,0.0,1,1,0,1,https://www.memphis.edu/cs/news_and_events/news/2017_national_rankings.php
+q6,91,doc_09401.txt,0.1767,3,"['admiss', 'computer', 'scienc']",0,"[]",100.0,0.0,1,1,0,1,https://www.memphis.edu/cs/news_and_events/news/2017_interdisciplinary_innovation_awards.php
+q6,92,doc_02730.txt,0.1767,3,"['admiss', 'computer', 'scienc']",0,"[]",100.0,0.0,1,1,0,1,https://www.memphis.edu/cs/current_students/student_orgs.php
+q6,93,doc_09382.txt,0.1767,3,"['admiss', 'computer', 'scienc']",0,"[]",100.0,0.0,1,1,0,1,https://www.memphis.edu/cs/news_and_events/news/2017_dasgupta_mmm_acns.php
+q6,94,doc_09320.txt,0.1766,3,"['admiss', 'computer', 'scienc']",0,"[]",100.0,0.0,1,1,0,1,https://www.memphis.edu/cs/news_and_events/news/2020_ncwit_grant.php
+q6,95,doc_09964.txt,0.1765,3,"['admiss', 'computer', 'scienc']",0,"[]",100.0,0.0,1,1,0,1,https://catalog.memphis.edu/preview_program.php?catoid=33&poid=13410&returnto=2064&print
+q6,96,doc_09476.txt,0.1763,3,"['admiss', 'computer', 'scienc']",0,"[]",100.0,0.0,1,1,0,1,https://www.memphis.edu/cs/research/tech_reports.php
+q6,97,doc_02239.txt,0.1762,3,"['admiss', 'computer', 'scienc']",0,"[]",100.0,0.0,1,1,0,1,https://www.memphis.edu/eece/programs/dual.php
+q6,98,doc_09602.txt,0.1762,3,"['admiss', 'computer', 'scienc']",0,"[]",100.0,0.0,1,1,0,1,https://catalog.memphis.edu/preview_course_nopop.php?catoid=34&coid=243101
+q6,99,doc_09638.txt,0.1761,3,"['admiss', 'computer', 'scienc']",0,"[]",100.0,0.0,1,1,0,1,https://catalog.memphis.edu/preview_course_nopop.php?catoid=33&coid=234616
+q6,100,doc_09674.txt,0.1761,3,"['admiss', 'computer', 'scienc']",0,"[]",100.0,0.0,1,1,0,1,https://catalog.memphis.edu/preview_course_nopop.php?catoid=30&coid=209882
+q7,1,doc_00505.txt,0.1082,3,"['mascot', 'memphi', 'univers']",0,"[]",100.0,0.0,1,1,0,1,https://www.memphis.edu/about/umhistory.php
+q7,2,doc_02893.txt,0.0844,3,"['mascot', 'memphi', 'univers']",0,"[]",100.0,0.0,1,1,0,1,https://www.memphis.edu/scheidtcenter/about/index.php
+q7,3,doc_04316.txt,0.0631,3,"['mascot', 'memphi', 'univers']",0,"[]",100.0,0.0,1,1,1,1,https://www.memphis.edu/umparents/resources/voc.php
+q7,4,doc_00504.txt,0.0432,3,"['mascot', 'memphi', 'univers']",0,"[]",100.0,0.0,1,1,0,1,https://www.memphis.edu/archive/centennial-uofm_centennial_news-university_of_memphis.pdf
+q7,5,doc_00002.txt,0.0395,2,"['memphi', 'univers']",0,"[]",66.7,0.0,0,1,0,1,https://www.memphis.edu/search/
+q7,6,doc_07858.txt,0.0359,2,"['memphi', 'univers']",0,"[]",66.7,0.0,0,1,0,1,https://www.memphis.edu/uofmmagazine/publications/2023/index.php
+q7,7,doc_06854.txt,0.0358,2,"['memphi', 'univers']",0,"[]",66.7,0.0,0,1,0,1,https://www.memphis.edu/artsandhealth/events/index.php
+q7,8,doc_07595.txt,0.0354,2,"['memphi', 'univers']",0,"[]",66.7,0.0,0,1,0,1,https://digitalcommons.memphis.edu/speccoll-ua-msu_um_mag/
+q7,9,doc_03343.txt,0.0353,2,"['memphi', 'univers']",0,"[]",66.7,0.0,0,1,0,1,https://www.memphis.edu/universityschools/calendar/index.php
+q7,10,doc_07859.txt,0.0348,2,"['memphi', 'univers']",0,"[]",66.7,0.0,0,1,0,1,https://www.memphis.edu/uofmmagazine/publications/2022/index.php
+q7,11,doc_03921.txt,0.0345,2,"['memphi', 'univers']",0,"[]",66.7,0.0,0,1,0,1,https://www.memphis.edu/careerservices/events/calendar.php
+q7,12,doc_03603.txt,0.0343,2,"['memphi', 'univers']",0,"[]",66.7,0.0,0,1,0,1,https://www.memphis.edu/accounting/links.php
+q7,13,doc_03049.txt,0.0343,2,"['memphi', 'univers']",0,"[]",66.7,0.0,0,1,0,1,https://www.memphis.edu/planning/future.php
+q7,14,doc_07861.txt,0.0343,2,"['memphi', 'univers']",0,"[]",66.7,0.0,0,1,0,1,https://www.memphis.edu/uofmmagazine/publications/2020/index.php
+q7,15,doc_01307.txt,0.0342,2,"['memphi', 'univers']",0,"[]",66.7,0.0,0,1,0,1,https://www.memphis.edu/earthsciences/apply_here.php
+q7,16,doc_02458.txt,0.0340,2,"['memphi', 'univers']",0,"[]",66.7,0.0,0,1,0,1,https://www.memphis.edu/financialaid/contact/index.php
+q7,17,doc_02128.txt,0.0338,2,"['memphi', 'univers']",0,"[]",66.7,0.0,0,1,0,1,https://www.memphis.edu/fcbe/calendar/index.php
+q7,18,doc_02640.txt,0.0337,2,"['memphi', 'univers']",0,"[]",66.7,0.0,0,1,0,1,https://www.memphis.edu/conferences/contactus/index.php
+q7,19,doc_02878.txt,0.0336,2,"['memphi', 'univers']",0,"[]",66.7,0.0,0,1,0,1,https://www.memphis.edu/psi/events/index.php
+q7,20,doc_04033.txt,0.0335,2,"['memphi', 'univers']",0,"[]",66.7,0.0,0,1,0,1,https://www.memphis.edu/fellowships/workshops/index.php
+q7,21,doc_07862.txt,0.0334,2,"['memphi', 'univers']",0,"[]",66.7,0.0,0,1,0,1,https://www.memphis.edu/uofmmagazine/publications/2019/index.php
+q7,22,doc_08531.txt,0.0333,3,"['mascot', 'memphi', 'univers']",0,"[]",100.0,0.0,1,1,0,1,https://www.memphis.edu/history/newsletter/pdfs/newsletter2012feb.pdf
+q7,23,doc_01135.txt,0.0332,2,"['memphi', 'univers']",0,"[]",66.7,0.0,0,1,0,1,https://www.memphis.edu/intl/news/index.php
+q7,24,doc_03600.txt,0.0332,2,"['memphi', 'univers']",0,"[]",66.7,0.0,0,1,0,1,https://www.memphis.edu/accounting/areas.php
+q7,25,doc_04208.txt,0.0332,2,"['memphi', 'univers']",0,"[]",66.7,0.0,0,1,0,1,https://www.memphis.edu/ieaaa/institutional_effectiveness/
+q7,26,doc_06241.txt,0.0331,2,"['memphi', 'univers']",0,"[]",66.7,0.0,0,1,0,1,https://www.memphis.edu/law/events/
+q7,27,doc_04266.txt,0.0331,2,"['memphi', 'univers']",0,"[]",66.7,0.0,0,1,0,1,https://www.memphis.edu/development/resources/release.php
+q7,28,doc_02872.txt,0.0330,2,"['memphi', 'univers']",0,"[]",66.7,0.0,0,1,0,1,https://www.memphis.edu/aa/about/contact_us.php
+q7,29,doc_02682.txt,0.0330,2,"['memphi', 'univers']",0,"[]",66.7,0.0,0,1,0,1,https://www.memphis.edu/advising/contactus.php
+q7,30,doc_04402.txt,0.0329,2,"['memphi', 'univers']",0,"[]",66.7,0.0,0,1,0,1,https://www.memphis.edu/enrollment/calendars/index.php
+q7,31,doc_01630.txt,0.0328,2,"['memphi', 'univers']",0,"[]",66.7,0.0,0,1,0,1,https://www.memphis.edu/artanddesign/events/index.php
+q7,32,doc_06844.txt,0.0328,2,"['memphi', 'univers']",0,"[]",66.7,0.0,0,1,0,1,https://www.memphis.edu/crews/events/index.php
+q7,33,doc_03719.txt,0.0328,2,"['memphi', 'univers']",0,"[]",66.7,0.0,0,1,0,1,https://www.memphis.edu/fin/depts.php
+q7,34,doc_02462.txt,0.0327,2,"['memphi', 'univers']",0,"[]",66.7,0.0,0,1,0,1,https://www.memphis.edu/admissions/learn-more/
+q7,35,doc_04401.txt,0.0326,2,"['memphi', 'univers']",0,"[]",66.7,0.0,0,1,0,1,https://www.memphis.edu/enrollment/additional_links/
+q7,36,doc_01309.txt,0.0326,2,"['memphi', 'univers']",0,"[]",66.7,0.0,0,1,0,1,https://www.memphis.edu/earthsciences/field_opportunities.php
+q7,37,doc_01400.txt,0.0326,2,"['memphi', 'univers']",0,"[]",66.7,0.0,0,1,0,1,https://www.memphis.edu/wmst/contact.php
+q7,38,doc_00222.txt,0.0325,2,"['memphi', 'univers']",0,"[]",66.7,0.0,0,1,0,1,https://www.memphis.edu/admissions/learn-more/request.php
+q7,39,doc_06068.txt,0.0325,2,"['memphi', 'univers']",0,"[]",66.7,0.0,0,1,0,1,https://catalog.memphis.edu/index.php?catoid=7
+q7,40,doc_03028.txt,0.0325,2,"['memphi', 'univers']",0,"[]",66.7,0.0,0,1,0,1,https://www.memphis.edu/cas/events/index.php
+q7,41,doc_06924.txt,0.0324,2,"['memphi', 'univers']",0,"[]",66.7,0.0,0,1,0,1,https://www.memphis.edu/fedex/emerging_tech/
+q7,42,doc_04400.txt,0.0324,2,"['memphi', 'univers']",0,"[]",66.7,0.0,0,1,0,1,https://www.memphis.edu/enrollment/contact_us.php
+q7,43,doc_03472.txt,0.0324,2,"['memphi', 'univers']",0,"[]",66.7,0.0,0,1,0,1,https://www.memphis.edu/memphis-massacre/calendar/index.php
+q7,44,doc_04159.txt,0.0324,2,"['memphi', 'univers']",0,"[]",66.7,0.0,0,1,0,1,https://www.memphis.edu/tigerlife/calendar.php
+q7,45,doc_02791.txt,0.0323,2,"['memphi', 'univers']",0,"[]",66.7,0.0,0,1,0,1,https://catalog.memphis.edu/misc/catalog_list.php?catoid=9
+q7,46,doc_03917.txt,0.0323,2,"['memphi', 'univers']",0,"[]",66.7,0.0,0,1,0,1,https://www.memphis.edu/careerservices/students-alumni/index.php
+q7,47,doc_06142.txt,0.0323,2,"['memphi', 'univers']",0,"[]",66.7,0.0,0,1,0,1,https://www.memphis.edu/iss/new_international_students/arriving_to_memphis.php
+q7,48,doc_04112.txt,0.0321,2,"['memphi', 'univers']",0,"[]",66.7,0.0,0,1,0,1,https://www.memphis.edu/studentemployment/policy.php
+q7,49,doc_03183.txt,0.0321,2,"['memphi', 'univers']",0,"[]",66.7,0.0,0,1,0,1,https://www.memphis.edu/indium/funding/
+q7,50,doc_03298.txt,0.0321,2,"['memphi', 'univers']",0,"[]",66.7,0.0,0,1,0,1,https://www.memphis.edu/publichealth/news/events.php
+q7,51,doc_06921.txt,0.0320,2,"['memphi', 'univers']",0,"[]",66.7,0.0,0,1,0,1,https://www.memphis.edu/umid/life_ball_for_all/index.php
+q7,52,doc_01075.txt,0.0320,2,"['memphi', 'univers']",0,"[]",66.7,0.0,0,1,0,1,https://www.memphis.edu/polisci/contact.php
+q7,53,doc_02861.txt,0.0319,2,"['memphi', 'univers']",0,"[]",66.7,0.0,0,1,0,1,https://www.memphis.edu/pace/programs/index.php
+q7,54,doc_01317.txt,0.0319,2,"['memphi', 'univers']",0,"[]",66.7,0.0,0,1,0,1,https://www.memphis.edu/cs/future_students/index.php
+q7,55,doc_02292.txt,0.0319,2,"['memphi', 'univers']",0,"[]",66.7,0.0,0,1,0,1,https://www.memphis.edu/et/current/policies.php
+q7,56,doc_07857.txt,0.0319,2,"['memphi', 'univers']",0,"[]",66.7,0.0,0,1,0,1,https://www.memphis.edu/uofmmagazine/contact/index.php
+q7,57,doc_02994.txt,0.0319,2,"['memphi', 'univers']",0,"[]",66.7,0.0,0,1,0,1,https://www.memphis.edu/nso/register/schedule.php
+q7,58,doc_03204.txt,0.0319,2,"['memphi', 'univers']",0,"[]",66.7,0.0,0,1,0,1,https://www.memphis.edu/jdst/faculty.php
+q7,59,doc_04737.txt,0.0318,2,"['memphi', 'univers']",0,"[]",66.7,0.0,0,1,0,1,https://catalog.memphis.edu/misc/catalog_list.php?catoid=32
+q7,60,doc_02749.txt,0.0317,2,"['memphi', 'univers']",0,"[]",66.7,0.0,0,1,0,1,https://www.memphis.edu/emgt/resources.php
+q7,61,doc_00945.txt,0.0317,2,"['memphi', 'univers']",0,"[]",66.7,0.0,0,1,0,1,https://www.memphis.edu/libraries/special-collections/instruction2.php
+q7,62,doc_07855.txt,0.0317,2,"['memphi', 'univers']",0,"[]",66.7,0.0,0,1,0,1,https://www.memphis.edu/uofmmagazine/publications/index.php
+q7,63,doc_04037.txt,0.0316,2,"['memphi', 'univers']",0,"[]",66.7,0.0,0,1,0,1,https://www.memphis.edu/osa/parents/index.php
+q7,64,doc_02958.txt,0.0316,2,"['memphi', 'univers']",0,"[]",66.7,0.0,0,1,0,1,https://www.memphis.edu/uuc/contact_information.php
+q7,65,doc_03747.txt,0.0315,2,"['memphi', 'univers']",0,"[]",66.7,0.0,0,1,0,1,https://www.memphis.edu/audit/newsletter.php
+q7,66,doc_02632.txt,0.0315,2,"['memphi', 'univers']",0,"[]",66.7,0.0,0,1,0,1,https://www.memphis.edu/bf/communications.php
+q7,67,doc_02833.txt,0.0314,2,"['memphi', 'univers']",0,"[]",66.7,0.0,0,1,0,1,https://www.memphis.edu/mshc/research/index.php
+q7,68,doc_00630.txt,0.0314,2,"['memphi', 'univers']",0,"[]",66.7,0.0,0,1,0,1,https://www.memphis.edu/lambuth/admissions/applynow.php
+q7,69,doc_02663.txt,0.0313,2,"['memphi', 'univers']",0,"[]",66.7,0.0,0,1,0,1,https://www.memphis.edu/web-accessibility-assistance/contact_us/index.php
+q7,70,doc_07856.txt,0.0313,2,"['memphi', 'univers']",0,"[]",66.7,0.0,0,1,0,1,https://www.memphis.edu/uofmmagazine/resources/index.php
+q7,71,doc_01858.txt,0.0313,2,"['memphi', 'univers']",0,"[]",66.7,0.0,0,1,0,1,https://www.memphis.edu/icl/integrative_studies/students/index.php
+q7,72,doc_03832.txt,0.0313,2,"['memphi', 'univers']",0,"[]",66.7,0.0,0,1,0,1,https://www.memphis.edu/policies/recently-approved-policies.php
+q7,73,doc_02898.txt,0.0313,2,"['memphi', 'univers']",0,"[]",66.7,0.0,0,1,0,1,https://www.memphis.edu/sete/about/index.php
+q7,74,doc_08327.txt,0.0312,2,"['memphi', 'univers']",0,"[]",66.7,0.0,0,1,0,1,https://www.memphis.edu/history/online/forms_apps.php
+q7,75,doc_01710.txt,0.0312,2,"['memphi', 'univers']",0,"[]",66.7,0.0,0,1,0,1,https://www.memphis.edu/music/upcoming/calendar.php
+q7,76,doc_09360.txt,0.0312,2,"['memphi', 'univers']",0,"[]",66.7,0.0,0,1,0,1,https://www.memphis.edu/cs/news_and_events/news/2018_newsletter_spring.php
+q7,77,doc_03453.txt,0.0311,2,"['memphi', 'univers']",0,"[]",66.7,0.0,0,1,0,1,https://www.memphis.edu/letstalk/events.php
+q7,78,doc_00426.txt,0.0311,2,"['memphi', 'univers']",0,"[]",66.7,0.0,0,1,0,1,https://www.memphis.edu/faculty_handbook/index.php
+q7,79,doc_03822.txt,0.0310,2,"['memphi', 'univers']",0,"[]",66.7,0.0,0,1,0,1,https://www.memphis.edu/payroll/presentations.php
+q7,80,doc_03534.txt,0.0310,2,"['memphi', 'univers']",0,"[]",66.7,0.0,0,1,0,1,https://www.memphis.edu/report/contactus.php
+q7,81,doc_02668.txt,0.0310,2,"['memphi', 'univers']",0,"[]",66.7,0.0,0,1,0,1,https://www.memphis.edu/oie/events/index.php
+q7,82,doc_00550.txt,0.0310,2,"['memphi', 'univers']",0,"[]",66.7,0.0,0,1,0,1,https://www.memphis.edu/student-affairs/bookstores/index.php
+q7,83,doc_09961.txt,0.0310,2,"['memphi', 'univers']",0,"[]",66.7,0.0,0,1,0,1,https://catalog.memphis.edu/misc/catalog_list.php?catoid=8
+q7,84,doc_08332.txt,0.0310,2,"['memphi', 'univers']",0,"[]",66.7,0.0,0,1,0,1,https://www.memphis.edu/history/faculty/grad_students.php
+q7,85,doc_01084.txt,0.0309,2,"['memphi', 'univers']",0,"[]",66.7,0.0,0,1,0,1,https://www.memphis.edu/rlgn/resources.php
+q7,86,doc_06081.txt,0.0309,2,"['memphi', 'univers']",0,"[]",66.7,0.0,0,1,0,1,https://www.memphis.edu/registrar/forms/lambuth.php
+q7,87,doc_03701.txt,0.0309,2,"['memphi', 'univers']",0,"[]",66.7,0.0,0,1,0,1,https://www.memphis.edu/faculty_handbook/archives.php
+q7,88,doc_00008.txt,0.0309,2,"['memphi', 'univers']",0,"[]",66.7,0.0,0,1,0,1,https://www.memphis.edu/contact/index.php
+q7,89,doc_01180.txt,0.0309,2,"['memphi', 'univers']",0,"[]",66.7,0.0,0,1,0,1,https://www.memphis.edu/cjustice/courses/index.php
+q7,90,doc_02247.txt,0.0308,2,"['memphi', 'univers']",0,"[]",66.7,0.0,0,1,0,1,https://www.memphis.edu/et/about/index.php
+q7,91,doc_00538.txt,0.0308,2,"['memphi', 'univers']",0,"[]",66.7,0.0,0,1,0,1,https://www.memphis.edu/suggestions/index.php
+q7,92,doc_04147.txt,0.0308,2,"['memphi', 'univers']",0,"[]",66.7,0.0,0,1,0,1,https://www.memphis.edu/step/contact/index.php
+q7,93,doc_01684.txt,0.0308,2,"['memphi', 'univers']",0,"[]",66.7,0.0,0,1,0,1,https://www.memphis.edu/communication/events/
+q7,94,doc_06432.txt,0.0308,2,"['memphi', 'univers']",0,"[]",66.7,0.0,0,1,0,1,https://www.memphis.edu/research/about/committees/index.php
+q7,95,doc_04213.txt,0.0307,2,"['memphi', 'univers']",0,"[]",66.7,0.0,0,1,0,1,https://www.memphis.edu/space/process.php
+q7,96,doc_02799.txt,0.0307,2,"['memphi', 'univers']",0,"[]",66.7,0.0,0,1,0,1,https://www.memphis.edu/dualenrollment/de_apps.php
+q7,97,doc_02633.txt,0.0307,2,"['memphi', 'univers']",0,"[]",66.7,0.0,0,1,0,1,https://www.memphis.edu/bf/orgcharts.php
+q7,98,doc_01864.txt,0.0307,2,"['memphi', 'univers']",0,"[]",66.7,0.0,0,1,0,1,https://www.memphis.edu/lead/programs/index.php
+q7,99,doc_02326.txt,0.0306,2,"['memphi', 'univers']",0,"[]",66.7,0.0,0,1,0,1,https://www.memphis.edu/wilson/hospitality/hprm_minor.php
+q7,100,doc_01158.txt,0.0306,2,"['memphi', 'univers']",0,"[]",66.7,0.0,0,1,0,1,https://www.memphis.edu/anthropology/undergraduate/upcoming-classes.php
+q8,1,doc_03323.txt,0.2811,3,"['art', 'dean', 'scienc']",1,"['dean']",75.0,25.0,0,1,0,1,https://www.memphis.edu/supportcas/dean-enrichment-fund/index.php
+q8,2,doc_09394.txt,0.1978,3,"['art', 'dean', 'scienc']",0,"[]",75.0,0.0,0,1,0,1,https://www.memphis.edu/cs/news_and_events/news/2017_rush_deans_award.php
+q8,3,doc_03019.txt,0.1950,3,"['art', 'dean', 'scienc']",0,"[]",75.0,0.0,0,1,0,1,https://www.memphis.edu/cas/about/index.php
+q8,4,doc_03325.txt,0.1889,3,"['art', 'dean', 'scienc']",0,"[]",75.0,0.0,0,1,0,1,https://www.memphis.edu/supportcas/contact.php
+q8,5,doc_00368.txt,0.1865,3,"['art', 'dean', 'scienc']",0,"[]",75.0,0.0,0,1,0,1,https://www.memphis.edu/supportcas/index.php
+q8,6,doc_03712.txt,0.1843,3,"['art', 'dean', 'scienc']",0,"[]",75.0,0.0,0,1,0,1,https://www.memphis.edu/registrar/faculty/authsig.php
+q8,7,doc_03290.txt,0.1819,3,"['art', 'dean', 'scienc']",1,"['dean']",75.0,25.0,0,1,0,1,https://www.memphis.edu/cas/dean-contact.php
+q8,8,doc_02547.txt,0.1788,3,"['art', 'dean', 'scienc']",0,"[]",75.0,0.0,0,1,0,1,https://www.memphis.edu/aa/directory/index.php
+q8,9,doc_02773.txt,0.1684,1,"['dean']",0,"[]",25.0,0.0,0,0,0,0,https://www.memphis.edu/law/registrar/academic-regulations.php
+q8,10,doc_09292.txt,0.1608,3,"['art', 'dean', 'scienc']",0,"[]",75.0,0.0,0,1,0,1,https://www.memphis.edu/cs/news_and_events/news/2021_smothers_cas_award.php
+q8,11,doc_06236.txt,0.1607,1,"['dean']",0,"[]",25.0,0.0,0,0,0,0,https://www.memphis.edu/law/giving-and-support/strategic-initiative.php
+q8,12,doc_03321.txt,0.1592,3,"['art', 'dean', 'scienc']",0,"[]",75.0,0.0,0,1,0,1,https://www.memphis.edu/supportcas/student-support/index.php
+q8,13,doc_01629.txt,0.1550,2,"['art', 'dean']",0,"[]",50.0,0.0,0,0,0,0,https://www.memphis.edu/artanddesign/news/index.php
+q8,14,doc_03322.txt,0.1541,3,"['art', 'dean', 'scienc']",0,"[]",75.0,0.0,0,1,0,1,https://www.memphis.edu/supportcas/faculty-support/index.php
+q8,15,doc_00461.txt,0.1538,1,"['dean']",0,"[]",25.0,0.0,0,0,0,0,https://www.memphis.edu/deanofstudents/index.php
+q8,16,doc_07915.txt,0.1527,3,"['art', 'dean', 'scienc']",0,"[]",75.0,0.0,0,1,0,1,https://www.memphis.edu/cas/photos.php
+q8,17,doc_06373.txt,0.1502,1,"['dean']",0,"[]",25.0,0.0,0,0,0,0,https://www.memphis.edu/hr/pdf/fac_status_change_form.pdf
+q8,18,doc_02463.txt,0.1487,3,"['art', 'dean', 'scienc']",0,"[]",75.0,0.0,0,1,0,1,https://www.memphis.edu/aa/about/
+q8,19,doc_02955.txt,0.1480,3,"['art', 'dean', 'scienc']",0,"[]",75.0,0.0,0,1,0,1,https://www.memphis.edu/uuc/members/index.php
+q8,20,doc_02216.txt,0.1476,2,"['art', 'dean']",0,"[]",50.0,0.0,0,0,0,0,https://www.memphis.edu/herff/departments/kirbi-robinson-bio.php
+q8,21,doc_02425.txt,0.1450,1,"['dean']",0,"[]",25.0,0.0,0,0,0,0,https://www.memphis.edu/publichealth/about/contact.php
+q8,22,doc_06190.txt,0.1448,1,"['dean']",0,"[]",25.0,0.0,0,0,0,0,https://www.memphis.edu/law/faculty-staff/strickland.php
+q8,23,doc_09398.txt,0.1404,2,"['dean', 'scienc']",0,"[]",50.0,0.0,0,0,0,0,https://www.memphis.edu/cs/news_and_events/news/2017_malasri_dta.php
+q8,24,doc_02692.txt,0.1394,3,"['art', 'dean', 'scienc']",0,"[]",75.0,0.0,0,1,0,1,https://www.memphis.edu/accolades/index.php
+q8,25,doc_04284.txt,0.1392,1,"['dean']",0,"[]",25.0,0.0,0,0,0,0,https://www.memphis.edu/deanofstudents/crisis/housingsearch.php
+q8,26,doc_06502.txt,0.1379,3,"['art', 'dean', 'scienc']",0,"[]",75.0,0.0,0,0,0,0,https://www.memphis.edu/mediaroom/releases/2021/february/instituteforartsheath.php
+q8,27,doc_05655.txt,0.1376,3,"['art', 'dean', 'scienc']",0,"[]",75.0,0.0,0,1,0,1,https://catalog.memphis.edu/content.php?catoid=34&navoid=2146&print
+q8,28,doc_03030.txt,0.1375,3,"['art', 'dean', 'scienc']",0,"[]",75.0,0.0,0,1,0,1,https://www.memphis.edu/cas/contact/index.php
+q8,29,doc_02548.txt,0.1369,3,"['art', 'dean', 'scienc']",0,"[]",75.0,0.0,0,1,0,1,https://www.memphis.edu/aa/portfolio/index.php
+q8,30,doc_00657.txt,0.1357,3,"['art', 'dean', 'scienc']",0,"[]",75.0,0.0,0,1,0,1,https://catalog.memphis.edu/content.php?catoid=34&navoid=2146
+q8,31,doc_04219.txt,0.1356,3,"['art', 'dean', 'scienc']",0,"[]",75.0,0.0,0,1,0,1,https://www.memphis.edu/sri/governance/index.php
+q8,32,doc_04701.txt,0.1356,3,"['art', 'dean', 'scienc']",0,"[]",75.0,0.0,0,1,0,1,https://catalog.memphis.edu/content.php?catoid=33&navoid=2029
+q8,33,doc_08281.txt,0.1356,3,"['art', 'dean', 'scienc']",0,"[]",75.0,0.0,0,1,0,1,https://catalog.memphis.edu/content.php?catoid=30&navoid=1794
+q8,34,doc_09910.txt,0.1338,3,"['art', 'dean', 'scienc']",0,"[]",75.0,0.0,0,1,0,1,https://catalog.memphis.edu/content.php?catoid=8&navoid=210
+q8,35,doc_08354.txt,0.1337,3,"['art', 'dean', 'scienc']",0,"[]",75.0,0.0,0,1,0,1,https://www.memphis.edu/history/faculty/faculty/amanda-savage.php
+q8,36,doc_09793.txt,0.1337,3,"['art', 'dean', 'scienc']",0,"[]",75.0,0.0,0,1,0,1,https://catalog.memphis.edu/content.php?catoid=17&navoid=788
+q8,37,doc_03324.txt,0.1335,3,"['art', 'dean', 'scienc']",0,"[]",75.0,0.0,0,1,0,1,https://www.memphis.edu/supportcas/ways-to-give.php
+q8,38,doc_08591.txt,0.1334,3,"['art', 'dean', 'scienc']",0,"[]",75.0,0.0,0,1,0,1,https://catalog.memphis.edu/content.php?catoid=26&navoid=1503
+q8,39,doc_03801.txt,0.1331,1,"['dean']",0,"[]",25.0,0.0,0,0,0,0,https://www.memphis.edu/hr/fas_ptf.php
+q8,40,doc_08879.txt,0.1325,3,"['art', 'dean', 'scienc']",0,"[]",75.0,0.0,0,1,0,1,https://catalog.memphis.edu/content.php?catoid=22&navoid=1159
+q8,41,doc_02924.txt,0.1284,3,"['art', 'dean', 'scienc']",0,"[]",75.0,0.0,0,1,0,1,https://catalog.memphis.edu/content.php?catoid=14&navoid=611
+q8,42,doc_03309.txt,0.1282,1,"['dean']",0,"[]",25.0,0.0,0,0,0,0,https://www.memphis.edu/publichealth/news/2025/1024-dgr-ayman.php
+q8,43,doc_04285.txt,0.1279,1,"['dean']",0,"[]",25.0,0.0,0,0,0,0,https://www.memphis.edu/deanofstudents/crisis/legalservices.php
+q8,44,doc_03088.txt,0.1262,2,"['dean', 'scienc']",0,"[]",50.0,0.0,0,0,0,0,https://www.memphis.edu/education/about/deans_office/index.php
+q8,45,doc_01100.txt,0.1260,3,"['art', 'dean', 'scienc']",0,"[]",75.0,0.0,0,1,0,1,https://www.memphis.edu/sociology/people/faculty_and_staff/kendra-murphy.php
+q8,46,doc_02926.txt,0.1254,3,"['art', 'dean', 'scienc']",0,"[]",75.0,0.0,0,1,0,1,https://catalog.memphis.edu/content.php?catoid=14&navoid=620
+q8,47,doc_03308.txt,0.1244,1,"['dean']",0,"[]",25.0,0.0,0,0,0,0,https://www.memphis.edu/publichealth/about/cahme.php
+q8,48,doc_03086.txt,0.1239,1,"['dean']",0,"[]",25.0,0.0,0,0,0,0,https://www.memphis.edu/education/contact/contacts.php
+q8,49,doc_07239.txt,0.1236,2,"['art', 'scienc']",1,"['art']",50.0,25.0,0,0,0,0,https://digitalcommons.memphis.edu/art/
+q8,50,doc_03025.txt,0.1231,3,"['art', 'dean', 'scienc']",0,"[]",75.0,0.0,0,1,0,1,https://www.memphis.edu/cas/resources/index.php
+q8,51,doc_09794.txt,0.1216,3,"['art', 'dean', 'scienc']",0,"[]",75.0,0.0,0,1,0,1,https://catalog.memphis.edu/content.php?catoid=17&navoid=789
+q8,52,doc_08593.txt,0.1215,3,"['art', 'dean', 'scienc']",0,"[]",75.0,0.0,0,1,0,1,https://catalog.memphis.edu/content.php?catoid=26&navoid=1504
+q8,53,doc_02229.txt,0.1215,2,"['dean', 'scienc']",0,"[]",50.0,0.0,0,0,0,0,https://www.memphis.edu/herff/connect/directory.php
+q8,54,doc_06169.txt,0.1214,1,"['dean']",0,"[]",25.0,0.0,0,0,0,0,https://www.memphis.edu/law/student-affairs/study-abroad.php
+q8,55,doc_08880.txt,0.1212,3,"['art', 'dean', 'scienc']",0,"[]",75.0,0.0,0,1,0,1,https://catalog.memphis.edu/content.php?catoid=22&navoid=1160
+q8,56,doc_06216.txt,0.1205,1,"['dean']",0,"[]",25.0,0.0,0,0,0,0,https://www.memphis.edu/law/2526serviceslides.pdf
+q8,57,doc_03063.txt,0.1200,2,"['art', 'dean']",0,"[]",50.0,0.0,0,0,0,0,https://www.memphis.edu/ccfa/resources/resources-student-ambassador-program.php
+q8,58,doc_05656.txt,0.1198,3,"['art', 'dean', 'scienc']",0,"[]",75.0,0.0,0,1,0,1,https://catalog.memphis.edu/content.php?catoid=34&navoid=2147&print
+q8,59,doc_00658.txt,0.1192,3,"['art', 'dean', 'scienc']",0,"[]",75.0,0.0,0,1,0,1,https://catalog.memphis.edu/content.php?catoid=34&navoid=2147
+q8,60,doc_04702.txt,0.1192,3,"['art', 'dean', 'scienc']",0,"[]",75.0,0.0,0,1,0,1,https://catalog.memphis.edu/content.php?catoid=33&navoid=2030
+q8,61,doc_08282.txt,0.1192,3,"['art', 'dean', 'scienc']",0,"[]",75.0,0.0,0,1,0,1,https://catalog.memphis.edu/content.php?catoid=30&navoid=1795
+q8,62,doc_06187.txt,0.1188,1,"['dean']",0,"[]",25.0,0.0,0,0,0,0,https://www.memphis.edu/law/faculty-staff/david-romantz.php
+q8,63,doc_01679.txt,0.1187,3,"['art', 'dean', 'scienc']",0,"[]",75.0,0.0,0,0,0,0,https://www.memphis.edu/mediaroom/releases/2019/september/dancerank.php
+q8,64,doc_02401.txt,0.1177,2,"['dean', 'scienc']",0,"[]",50.0,0.0,0,0,0,0,https://www.memphis.edu/publichealth/about/index.php
+q8,65,doc_04283.txt,0.1177,1,"['dean']",0,"[]",25.0,0.0,0,0,0,0,https://www.memphis.edu/deanofstudents/crisis/healthcareservices.php
+q8,66,doc_00925.txt,0.1176,2,"['dean', 'scienc']",0,"[]",50.0,0.0,0,0,0,0,https://digitalcommons.memphis.edu/datasets/
+q8,67,doc_02930.txt,0.1171,3,"['art', 'dean', 'scienc']",0,"[]",75.0,0.0,0,1,0,1,https://catalog.memphis.edu/content.php?catoid=14&navoid=541
+q8,68,doc_07944.txt,0.1171,1,"['dean']",1,"['dean']",25.0,25.0,0,0,0,0,https://www.memphis.edu/english/people/instructors/dean_clement.php
+q8,69,doc_02399.txt,0.1169,2,"['dean', 'scienc']",0,"[]",50.0,0.0,0,0,0,0,https://www.memphis.edu/csd/about/contactcsd.php
+q8,70,doc_06850.txt,0.1163,3,"['art', 'dean', 'scienc']",0,"[]",75.0,0.0,0,0,0,0,https://www.memphis.edu/artsandhealth/leadership/index.php
+q8,71,doc_02724.txt,0.1156,2,"['dean', 'scienc']",0,"[]",50.0,0.0,0,0,0,0,https://www.memphis.edu/healthsciences/about/faculty/richardbloomer.php
+q8,72,doc_03054.txt,0.1156,2,"['art', 'dean']",0,"[]",50.0,0.0,0,0,0,0,https://www.memphis.edu/ccfa/people/index.php
+q8,73,doc_00537.txt,0.1150,3,"['art', 'dean', 'scienc']",0,"[]",75.0,0.0,0,1,0,1,https://www.memphis.edu/president/governance/keyadministrators.php
+q8,74,doc_09290.txt,0.1141,3,"['art', 'dean', 'scienc']",0,"[]",75.0,0.0,0,1,0,1,https://www.memphis.edu/cs/news_and_events/news/2021_fall_faculty_accolades.php
+q8,75,doc_03907.txt,0.1130,1,"['dean']",0,"[]",25.0,0.0,0,0,0,0,https://www.memphis.edu/bit/members.php
+q8,76,doc_05815.txt,0.1127,3,"['art', 'dean', 'scienc']",0,"[]",75.0,0.0,0,1,0,1,https://catalog.memphis.edu/preview_entity.php?catoid=34&ent_oid=2023&returnto=2108
+q8,77,doc_05990.txt,0.1127,3,"['art', 'dean', 'scienc']",0,"[]",75.0,0.0,0,1,0,1,https://catalog.memphis.edu/preview_entity.php?catoid=34&ent_oid=2035&returnto=2111
+q8,78,doc_07211.txt,0.1127,2,"['art', 'scienc']",0,"[]",50.0,0.0,0,1,0,1,https://digitalcommons.memphis.edu/cas/
+q8,79,doc_01134.txt,0.1125,3,"['art', 'dean', 'scienc']",0,"[]",75.0,0.0,0,1,0,1,https://www.memphis.edu/intl/people/index.php
+q8,80,doc_09798.txt,0.1124,3,"['art', 'dean', 'scienc']",0,"[]",75.0,0.0,0,1,0,1,https://catalog.memphis.edu/content.php?catoid=17&navoid=757
+q8,81,doc_00927.txt,0.1120,2,"['art', 'scienc']",0,"[]",50.0,0.0,0,1,0,1,https://digitalcommons.memphis.edu/colleges_schools/
+q8,82,doc_03968.txt,0.1118,1,"['dean']",0,"[]",25.0,0.0,0,0,0,0,https://www.memphis.edu/deanofstudents/sos/tigerpantry.php
+q8,83,doc_04676.txt,0.1117,3,"['art', 'dean', 'scienc']",0,"[]",75.0,0.0,0,0,0,0,https://www.memphis.edu/mediaroom/releases/2020/june/yarbrough.php
+q8,84,doc_08597.txt,0.1110,3,"['art', 'dean', 'scienc']",0,"[]",75.0,0.0,0,1,0,1,https://catalog.memphis.edu/content.php?catoid=26&navoid=1472
+q8,85,doc_04060.txt,0.1109,3,"['art', 'dean', 'scienc']",0,"[]",75.0,0.0,0,1,0,1,https://catalog.memphis.edu/content.php?catoid=22&navoid=1128
+q8,86,doc_03307.txt,0.1099,1,"['dean']",0,"[]",25.0,0.0,0,0,0,0,https://www.memphis.edu/publichealth/about/ceph.php
+q8,87,doc_04282.txt,0.1095,1,"['dean']",0,"[]",25.0,0.0,0,0,0,0,https://www.memphis.edu/deanofstudents/crisis/financialmanagement.php
+q8,88,doc_03080.txt,0.1094,2,"['art', 'dean']",0,"[]",50.0,0.0,0,0,0,0,https://www.memphis.edu/education/about/
+q8,89,doc_03854.txt,0.1089,3,"['art', 'dean', 'scienc']",0,"[]",75.0,0.0,0,1,0,1,https://www.memphis.edu/staffsenate/senatorsweb.php
+q8,90,doc_07480.txt,0.1086,2,"['art', 'scienc']",0,"[]",50.0,0.0,0,0,0,0,https://digitalcommons.memphis.edu/speccoll-mss-memphisperformingarts/
+q8,91,doc_03973.txt,0.1067,1,"['dean']",0,"[]",25.0,0.0,0,0,0,0,https://www.memphis.edu/deanofstudents/crisis/clothing.php
+q8,92,doc_08286.txt,0.1066,3,"['art', 'dean', 'scienc']",0,"[]",75.0,0.0,0,1,0,1,https://catalog.memphis.edu/content.php?catoid=30&navoid=1763
+q8,93,doc_01963.txt,0.1059,2,"['dean', 'scienc']",0,"[]",50.0,0.0,0,0,0,0,https://www.memphis.edu/healthsciences/students/index.php
+q8,94,doc_07278.txt,0.1059,2,"['art', 'scienc']",0,"[]",50.0,0.0,0,0,0,0,https://digitalcommons.memphis.edu/culinary-arts/
+q8,95,doc_09089.txt,0.1059,3,"['art', 'dean', 'scienc']",0,"[]",75.0,0.0,0,1,0,1,https://www.memphis.edu/chem/research/chemed.php
+q8,96,doc_05820.txt,0.1058,3,"['art', 'dean', 'scienc']",0,"[]",75.0,0.0,0,1,0,1,https://catalog.memphis.edu/preview_entity.php?catoid=34&ent_oid=2025&returnto=2108
+q8,97,doc_01822.txt,0.1058,3,"['art', 'dean', 'scienc']",0,"[]",75.0,0.0,0,1,0,1,https://catalog.memphis.edu/preview_entity.php?catoid=33&ent_oid=1962&returnto=1991
+q8,98,doc_03970.txt,0.1049,1,"['dean']",0,"[]",25.0,0.0,0,0,0,0,https://www.memphis.edu/deanofstudents/crisis/academicandlibrary.php
+q8,99,doc_03101.txt,0.1048,1,"['dean']",0,"[]",25.0,0.0,0,0,0,0,https://www.memphis.edu/education/news/2025/umid.krolik.deansoffice.php
+q8,100,doc_01042.txt,0.1046,3,"['art', 'dean', 'scienc']",0,"[]",75.0,0.0,0,1,0,1,https://www.memphis.edu/wll/undergrad.php
+q9,1,doc_07155.txt,0.3821,4,"['ai', 'gener', 'guidelin', 'learn']",0,"[]",100.0,0.0,1,1,0,1,https://www.memphis.edu/um3d/resources/genairesources.php
+q9,2,doc_07084.txt,0.2467,4,"['ai', 'gener', 'guidelin', 'learn']",1,"['ai']",100.0,25.0,1,1,0,1,https://libguides.memphis.edu/ai
+q9,3,doc_07157.txt,0.2376,3,"['ai', 'gener', 'learn']",0,"[]",75.0,0.0,0,1,0,1,https://www.memphis.edu/um3d/course_catalog/index.php
+q9,4,doc_00907.txt,0.2316,3,"['ai', 'gener', 'learn']",0,"[]",75.0,0.0,0,1,0,1,https://memphis.edu/um3d/
+q9,5,doc_09275.txt,0.2161,3,"['ai', 'gener', 'learn']",0,"[]",75.0,0.0,0,1,0,1,https://www.memphis.edu/cs/people/faculty_pages/vinhthuy-phan.php
+q9,6,doc_07988.txt,0.2148,3,"['ai', 'gener', 'learn']",0,"[]",75.0,0.0,0,1,0,1,https://www.memphis.edu/um3d/resources/aicommunity.php
+q9,7,doc_07337.txt,0.2021,2,"['ai', 'gener']",0,"[]",50.0,0.0,0,1,0,1,https://digitalcommons.memphis.edu/research-computing-seminar-series/
+q9,8,doc_02480.txt,0.1922,3,"['ai', 'gener', 'learn']",1,"['ai']",75.0,25.0,0,1,0,1,https://www.memphis.edu/law/events/ai_week.php
+q9,9,doc_06465.txt,0.1907,3,"['ai', 'gener', 'learn']",1,"['ai']",75.0,25.0,0,1,0,1,https://www.memphis.edu/mediaroom/releases/2023/september/ai-study-by-uofm-dr-j-elliot-casal.php
+q9,10,doc_09546.txt,0.1870,3,"['ai', 'gener', 'learn']",0,"[]",75.0,0.0,0,1,0,1,https://www.memphis.edu/cs/courses/syllabi/4745.pdf
+q9,11,doc_07993.txt,0.1802,3,"['ai', 'gener', 'learn']",0,"[]",75.0,0.0,0,1,0,1,https://www.memphis.edu/english/pdfs/community-page-pdfs/workshop-presentations-2024/compose-yourself-nov-5-2024.pdf
+q9,12,doc_07154.txt,0.1777,3,"['ai', 'gener', 'learn']",0,"[]",75.0,0.0,0,1,0,1,https://www.memphis.edu/um3d/instructionalsupport/index.php
+q9,13,doc_06789.txt,0.1688,3,"['ai', 'gener', 'learn']",1,"['ai']",75.0,25.0,0,1,0,1,https://www.memphis.edu/fedex/events/ai_security_conference.php
+q9,14,doc_07314.txt,0.1686,3,"['ai', 'gener', 'learn']",0,"[]",75.0,0.0,0,1,0,1,https://digitalcommons.memphis.edu/oer-presentations/
+q9,15,doc_08109.txt,0.1663,2,"['ai', 'learn']",0,"[]",50.0,0.0,0,0,0,0,https://www.memphis.edu/aiforall/courses.php
+q9,16,doc_06721.txt,0.1630,3,"['ai', 'gener', 'learn']",0,"[]",75.0,0.0,0,1,0,1,https://www.memphis.edu/fedex/research/certain.php
+q9,17,doc_07913.txt,0.1567,3,"['ai', 'gener', 'learn']",0,"[]",75.0,0.0,0,1,0,1,https://www.memphis.edu/english/people/staff/emily-gillo.php
+q9,18,doc_06792.txt,0.1567,2,"['ai', 'learn']",1,"['ai']",50.0,25.0,0,0,0,0,https://www.memphis.edu/cfia/ai_enhanced_iot_security_workshop.pdf
+q9,19,doc_07939.txt,0.1553,3,"['ai', 'gener', 'learn']",0,"[]",75.0,0.0,0,0,0,0,https://www.memphis.edu/english/people/comp_studies/shiva-mainaly.php
+q9,20,doc_07991.txt,0.1533,3,"['ai', 'gener', 'learn']",0,"[]",75.0,0.0,0,1,0,1,https://www.memphis.edu/english/pdfs/community-page-pdfs/workshop-presentations-2025/talbot-summer-2025-student-perspective.pdf
+q9,21,doc_05031.txt,0.1379,2,"['ai', 'learn']",0,"[]",50.0,0.0,0,0,0,0,https://catalog.memphis.edu/preview_program.php?catoid=34&poid=14960&returnto=2099
+q9,22,doc_05179.txt,0.1366,2,"['ai', 'learn']",0,"[]",50.0,0.0,0,0,0,0,https://catalog.memphis.edu/preview_program.php?catoid=34&poid=14960&returnto=2186
+q9,23,doc_05281.txt,0.1363,2,"['ai', 'learn']",0,"[]",50.0,0.0,0,0,0,0,https://catalog.memphis.edu/preview_program.php?catoid=34&poid=14960&returnto=2181
+q9,24,doc_08046.txt,0.1297,4,"['ai', 'gener', 'guidelin', 'learn']",0,"[]",100.0,0.0,1,1,0,1,https://www.memphis.edu/english/pdfs/course-descriptions-pdfs/spring_2026/3327-britt.pdf
+q9,25,doc_09489.txt,0.1294,3,"['ai', 'gener', 'learn']",0,"[]",75.0,0.0,0,1,0,1,https://www.memphis.edu/cs/people/faculty_pages/haomiao-ni.php
+q9,26,doc_08661.txt,0.1285,2,"['ai', 'learn']",1,"['ai']",50.0,25.0,0,0,0,0,https://www.memphis.edu/anthropology/research-focus/critical_ai.php
+q9,27,doc_01628.txt,0.1263,3,"['ai', 'gener', 'learn']",0,"[]",75.0,0.0,0,1,0,1,https://www.memphis.edu/artanddesign/resources/index.php
+q9,28,doc_09476.txt,0.1233,2,"['ai', 'learn']",0,"[]",50.0,0.0,0,0,0,0,https://www.memphis.edu/cs/research/tech_reports.php
+q9,29,doc_07135.txt,0.1232,3,"['ai', 'gener', 'learn']",0,"[]",75.0,0.0,0,1,0,1,https://libguides.memphis.edu/c.php?g=821331&p=11108727
+q9,30,doc_09293.txt,0.1215,2,"['ai', 'learn']",1,"['ai']",50.0,25.0,0,0,0,0,https://www.memphis.edu/cs/news_and_events/news/2021_dmello_ai_institute.php
+q9,31,doc_09536.txt,0.1179,3,"['ai', 'gener', 'learn']",0,"[]",75.0,0.0,0,1,0,1,https://www.memphis.edu/cs/courses/syllabi/4410.pdf
+q9,32,doc_07036.txt,0.1177,2,"['guidelin', 'learn']",0,"[]",50.0,0.0,0,0,0,0,https://www.memphis.edu/libraries/about/policies/index.php
+q9,33,doc_07056.txt,0.1166,3,"['ai', 'gener', 'learn']",0,"[]",75.0,0.0,0,1,0,1,https://libguides.memphis.edu/canvas-modules
+q9,34,doc_06604.txt,0.1142,4,"['ai', 'gener', 'guidelin', 'learn']",0,"[]",100.0,0.0,1,1,0,1,https://www.memphis.edu/research/impact/pdf/research_innovation_newsletter_november_2023.pdf
+q9,35,doc_06925.txt,0.1127,2,"['ai', 'learn']",0,"[]",50.0,0.0,0,0,0,0,https://www.memphis.edu/fedex/events/artificialintelligence.php
+q9,36,doc_06448.txt,0.1123,2,"['ai', 'learn']",1,"['ai']",50.0,25.0,0,0,0,0,https://www.memphis.edu/mediaroom/releases/2024/august/fedex-host-inaugural-ai-conference.php
+q9,37,doc_03616.txt,0.1095,2,"['guidelin', 'learn']",0,"[]",50.0,0.0,0,0,0,0,https://www.memphis.edu/communications/brand/writingguidelines.php
+q9,38,doc_00882.txt,0.1054,2,"['ai', 'learn']",0,"[]",50.0,0.0,0,0,0,0,https://www.memphis.edu/fedex/events/index.php
+q9,39,doc_07992.txt,0.1029,2,"['ai', 'learn']",0,"[]",50.0,0.0,0,0,0,0,https://www.memphis.edu/english/pdfs/community-page-pdfs/workshop-presentations-2025/institutional-perspective-talbot-2025.pdf
+q9,40,doc_09554.txt,0.1026,2,"['ai', 'learn']",1,"['ai']",50.0,25.0,0,0,0,0,https://www.memphis.edu/cs/cs_capstone/spring_25_project_pages/ai_advisory.php
+q9,41,doc_06455.txt,0.1009,2,"['ai', 'learn']",0,"[]",50.0,0.0,0,0,0,0,https://www.memphis.edu/mediaroom/releases/2024/june/uofm-investment-to-enhance-further-enhance-technologly-innovation-ecosystem.php
+q9,42,doc_01004.txt,0.1008,3,"['ai', 'gener', 'learn']",0,"[]",75.0,0.0,0,1,0,1,https://www.memphis.edu/english/community/index.php
+q9,43,doc_08108.txt,0.1007,2,"['guidelin', 'learn']",0,"[]",50.0,0.0,0,0,0,0,https://www.memphis.edu/philosophy/resources/faculty-resources.php
+q9,44,doc_02177.txt,0.0999,3,"['ai', 'gener', 'learn']",0,"[]",75.0,0.0,0,1,0,1,https://www.memphis.edu/accountancy/faculty_research/faculty-directory/raddatz-nirmalee.php
+q9,45,doc_02407.txt,0.0985,3,"['ai', 'guidelin', 'learn']",0,"[]",75.0,0.0,0,0,0,0,https://www.memphis.edu/publichealth/research/index.php
+q9,46,doc_09256.txt,0.0950,2,"['ai', 'learn']",1,"['ai']",50.0,25.0,0,0,0,0,https://www.memphis.edu/cs/news_and_events/news/2024_kumar_nih_ai_wearables.php
+q9,47,doc_06802.txt,0.0947,4,"['ai', 'gener', 'guidelin', 'learn']",0,"[]",100.0,0.0,1,1,0,1,https://www.memphis.edu/cfia/pdfs/2024_1108-tentative_workshop_speakers_revised3.pdf
+q9,48,doc_02550.txt,0.0946,2,"['guidelin', 'learn']",0,"[]",50.0,0.0,0,0,0,0,https://www.memphis.edu/aa/forms/index.php
+q9,49,doc_06457.txt,0.0938,4,"['ai', 'gener', 'guidelin', 'learn']",0,"[]",100.0,0.0,1,1,0,1,https://www.memphis.edu/research/impact/newsletter_2024/june24_stories/mbj_table_of_experts.pdf
+q9,50,doc_09307.txt,0.0932,2,"['ai', 'learn']",0,"[]",50.0,0.0,0,0,0,0,https://www.memphis.edu/cs/news_and_events/news/2020_md2k_mdot.php
+q9,51,doc_03150.txt,0.0897,2,"['ai', 'learn']",0,"[]",50.0,0.0,0,0,0,0,https://catalog.memphis.edu/preview_program.php?catoid=32&poid=13884&returnto=1926
+q9,52,doc_04742.txt,0.0880,2,"['guidelin', 'learn']",0,"[]",50.0,0.0,0,0,0,0,https://www.memphis.edu/currproc/course-resources/special_topics_guidelines.php
+q9,53,doc_06860.txt,0.0871,2,"['ai', 'learn']",0,"[]",50.0,0.0,0,0,0,0,https://iis.memphis.edu/events/
+q9,54,doc_09261.txt,0.0861,2,"['ai', 'learn']",0,"[]",50.0,0.0,0,0,0,0,https://www.memphis.edu/cs/news_and_events/news/2023_huang_gpu.php
+q9,55,doc_09569.txt,0.0853,2,"['ai', 'learn']",1,"['ai']",50.0,25.0,0,0,0,0,https://www.memphis.edu/cs/cs_capstone/fall_24_project_pages/sloth_ai.php
+q9,56,doc_03584.txt,0.0852,2,"['guidelin', 'learn']",0,"[]",50.0,0.0,0,0,0,0,https://www.memphis.edu/webdev/
+q9,57,doc_00415.txt,0.0832,2,"['guidelin', 'learn']",0,"[]",50.0,0.0,0,0,0,0,https://www.memphis.edu/communications/brand/index.php
+q9,58,doc_03620.txt,0.0827,2,"['guidelin', 'learn']",0,"[]",50.0,0.0,0,0,0,0,https://www.memphis.edu/communications/brand/positioningstatement.php
+q9,59,doc_03037.txt,0.0818,3,"['ai', 'gener', 'learn']",0,"[]",75.0,0.0,0,1,0,1,https://www.memphis.edu/fcbe/research/index.php
+q9,60,doc_00809.txt,0.0817,3,"['ai', 'guidelin', 'learn']",0,"[]",75.0,0.0,0,0,0,0,https://www.memphis.edu/research/resources_for_researchers.php
+q9,61,doc_05068.txt,0.0807,2,"['ai', 'learn']",0,"[]",50.0,0.0,0,0,0,0,https://catalog.memphis.edu/preview_program.php?catoid=34&poid=14944&returnto=2099
+q9,62,doc_01030.txt,0.0804,3,"['ai', 'gener', 'learn']",0,"[]",75.0,0.0,0,1,0,1,https://www.memphis.edu/philosophy/semester-course-offerings/index.php
+q9,63,doc_06594.txt,0.0803,3,"['ai', 'gener', 'learn']",0,"[]",75.0,0.0,0,0,0,0,https://www.memphis.edu/research/impact/pdf/research_innovation_newsletter_october_2024.pdf
+q9,64,doc_06803.txt,0.0800,1,"['ai']",1,"['ai']",25.0,25.0,0,0,0,0,https://www.memphis.edu/cfia/pdfs/agenda-ai_in_cybersecurity_workshop3.pdf
+q9,65,doc_05892.txt,0.0800,2,"['ai', 'learn']",0,"[]",50.0,0.0,0,0,0,0,https://catalog.memphis.edu/preview_program.php?catoid=34&poid=14944&returnto=2109
+q9,66,doc_05220.txt,0.0798,2,"['ai', 'learn']",0,"[]",50.0,0.0,0,0,0,0,https://catalog.memphis.edu/preview_program.php?catoid=34&poid=14944&returnto=2186
+q9,67,doc_05322.txt,0.0797,2,"['ai', 'learn']",0,"[]",50.0,0.0,0,0,0,0,https://catalog.memphis.edu/preview_program.php?catoid=34&poid=14944&returnto=2181
+q9,68,doc_03614.txt,0.0797,2,"['guidelin', 'learn']",0,"[]",50.0,0.0,0,0,0,0,https://www.memphis.edu/communications/brand/colors.php
+q9,69,doc_02886.txt,0.0796,2,"['guidelin', 'learn']",0,"[]",50.0,0.0,0,0,0,0,https://www.memphis.edu/quaesitum/submit_paper.php
+q9,70,doc_08709.txt,0.0793,2,"['gener', 'learn']",0,"[]",50.0,0.0,0,0,0,0,https://www.memphis.edu/psychology/people/faculty/shelbi-kuhlmann.php
+q9,71,doc_09545.txt,0.0787,3,"['ai', 'gener', 'learn']",0,"[]",75.0,0.0,0,0,0,0,https://www.memphis.edu/cs/courses/syllabi/4741.pdf
+q9,72,doc_07994.txt,0.0784,3,"['ai', 'guidelin', 'learn']",0,"[]",75.0,0.0,0,0,0,0,https://www.memphis.edu/english/pdfs/community-page-pdfs/workshop-presentations-2024/prompt-engineering-farmer-presentation.pdf
+q9,73,doc_06556.txt,0.0784,2,"['ai', 'learn']",0,"[]",50.0,0.0,0,0,0,0,https://www.memphis.edu/mediaroom/releases/2019/may/oneconcern.php
+q9,74,doc_06559.txt,0.0781,2,"['ai', 'learn']",0,"[]",50.0,0.0,0,0,0,0,https://www.memphis.edu/mediaroom/releases/2019/march/ceri.php
+q9,75,doc_03619.txt,0.0780,2,"['guidelin', 'learn']",0,"[]",50.0,0.0,0,0,0,0,https://www.memphis.edu/communications/brand/photostyle.php
+q9,76,doc_07990.txt,0.0776,2,"['ai', 'learn']",0,"[]",50.0,0.0,0,0,0,0,https://www.memphis.edu/english/pdfs/community-page-pdfs/workshop-presentations-2025/talbot_teaching_perspective_presentation.pdf
+q9,77,doc_04818.txt,0.0775,2,"['ai', 'learn']",0,"[]",50.0,0.0,0,0,0,0,https://catalog.memphis.edu/preview_course_nopop.php?catoid=34&coid=259513
+q9,78,doc_03612.txt,0.0769,2,"['guidelin', 'learn']",0,"[]",50.0,0.0,0,0,0,0,https://www.memphis.edu/communications/brand/departmentallogos.php
+q9,79,doc_09474.txt,0.0755,2,"['ai', 'learn']",0,"[]",50.0,0.0,0,0,0,0,https://www.memphis.edu/cs/current_students/forms.php
+q9,80,doc_07152.txt,0.0755,2,"['ai', 'learn']",0,"[]",50.0,0.0,0,0,0,0,https://www.memphis.edu/um3d/canvas/index.php
+q9,81,doc_03886.txt,0.0753,2,"['guidelin', 'learn']",0,"[]",50.0,0.0,0,0,0,0,https://www.memphis.edu/uc/building/events-calendar.php
+q9,82,doc_03593.txt,0.0747,2,"['guidelin', 'learn']",0,"[]",50.0,0.0,0,0,0,0,https://www.memphis.edu/its/security/web.php
+q9,83,doc_06596.txt,0.0746,2,"['ai', 'learn']",0,"[]",50.0,0.0,0,0,0,0,https://www.memphis.edu/research/impact/pdf/research_innovation_newsletter_august_2024.pdf
+q9,84,doc_00810.txt,0.0735,3,"['ai', 'gener', 'learn']",0,"[]",75.0,0.0,0,1,0,1,https://www.memphis.edu/research/impact/awards/corsawardees.php
+q9,85,doc_03636.txt,0.0733,2,"['guidelin', 'learn']",0,"[]",50.0,0.0,0,0,0,0,https://www.memphis.edu/coronavirusupdates/
+q9,86,doc_00863.txt,0.0731,3,"['ai', 'gener', 'learn']",0,"[]",75.0,0.0,0,1,0,1,https://www.memphis.edu/cfia/index.php
+q9,87,doc_04125.txt,0.0730,2,"['guidelin', 'learn']",0,"[]",50.0,0.0,0,0,0,0,https://www.memphis.edu/srf/preparation/index.php
+q9,88,doc_06597.txt,0.0725,2,"['ai', 'learn']",0,"[]",50.0,0.0,0,0,0,0,https://www.memphis.edu/research/impact/pdf/research_innovation_newsletter_july_2024.pdf
+q9,89,doc_03881.txt,0.0722,2,"['guidelin', 'learn']",0,"[]",50.0,0.0,0,0,0,0,https://www.memphis.edu/uc/building/index.php
+q9,90,doc_03611.txt,0.0722,2,"['guidelin', 'learn']",0,"[]",50.0,0.0,0,0,0,0,https://www.memphis.edu/communications/brand/lambuthmarks.php
+q9,91,doc_06598.txt,0.0719,2,"['ai', 'learn']",0,"[]",50.0,0.0,0,0,0,0,https://www.memphis.edu/research/impact/pdf/research_innovation_newsletter_june_2024.pdf
+q9,92,doc_09532.txt,0.0715,2,"['ai', 'learn']",0,"[]",50.0,0.0,0,0,0,0,https://www.memphis.edu/cs/courses/syllabi/4270.pdf
+q9,93,doc_02686.txt,0.0710,3,"['ai', 'gener', 'learn']",0,"[]",75.0,0.0,0,0,0,0,https://www.memphis.edu/efiles/kudos/index.php
+q9,94,doc_01430.txt,0.0702,3,"['ai', 'gener', 'learn']",0,"[]",75.0,0.0,0,1,0,1,https://www.memphis.edu/english/graduate/cldl-lab.php
+q9,95,doc_03613.txt,0.0697,2,"['guidelin', 'learn']",0,"[]",50.0,0.0,0,0,0,0,https://www.memphis.edu/communications/brand/clearances.php
+q9,96,doc_01003.txt,0.0694,2,"['ai', 'learn']",0,"[]",50.0,0.0,0,0,0,0,https://www.memphis.edu/english/news_and_events/news.php
+q9,97,doc_01500.txt,0.0683,2,"['guidelin', 'learn']",0,"[]",50.0,0.0,0,0,0,0,https://www.memphis.edu/philosophy/resources/graduate-resources.php
+q9,98,doc_07908.txt,0.0682,3,"['ai', 'gener', 'learn']",0,"[]",75.0,0.0,0,1,0,1,https://www.memphis.edu/english/people/graddirectory.php
+q9,99,doc_03885.txt,0.0680,2,"['guidelin', 'learn']",0,"[]",50.0,0.0,0,0,0,0,https://www.memphis.edu/uc/building/contact-us.php
+q9,100,doc_09242.txt,0.0675,2,"['ai', 'learn']",0,"[]",50.0,0.0,0,0,0,0,https://www.memphis.edu/cs/research/active_grants.php
